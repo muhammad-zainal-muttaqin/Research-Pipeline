@@ -46,7 +46,7 @@ issad2025real	For 20 common fruit classes, ByteTrack reached 75.33\% accuracy ag
 jiang2025neural	For cotton, plot-level NeRF with a modified FruitNeRF was tested with two acquisition modes.
 kemper2025performance	For grapes, YOLOv12 with BoT-SORT performed best, with 84.31\% relative counting accuracy.
 kutyrev2025uav	Apples were counted from UAV orthophotos, with an experimental correction coefficient for hidden fruit planned.
-lei2025spatio	For multi-session 4D apple mapping, position, visual and topology association gave 96.9\% counting accuracy (1,790 apples, 60 trees).
+lei2025spatio	On five apple trees, cross-session matching precision was 93.5\%. The separate 3D count on 60 trees was 1,846 against 1,790 reference fruit.
 louis2025automated	For greenhouse melons with an AGV, a counting line gave 2.74\% count error with front-row annotation.
 lu2025iot	For lychee, a gated association metric based on distance intersection over union and an area-based counting strategy were used.
 lyu2025counting	Mean counting accuracy was 80.0\%; HOTA, MOTA and IDF1 rose by 4.3, 2.2 and 2.5 points, and YOLOv9s parameters fell 29.6\%.
@@ -182,7 +182,7 @@ genemola2020fruit	For apples, multi-view LiDAR and forced airflow each added 6.5
 genemola2020fruitb	On 11 apple trees with 1,455 fruits, Mask R-CNN with SfM and SVM raised F1 from 0.816 (2D) to 0.881 (3D).
 genemola2020fuji	Fuji-SfM comprises 582 sequential images, 3D models of 11 trees and 1,455 apples with 3D locations.
 genemola2020lfuji	LFuji-air provides LiDAR point clouds of 11 apple trees with 8 scans per tree, multi-view and with airflow.
-hani2020comparative	Merged two-side row counts reached 95.56\%-97.83\% of harvested apples with the ResNet50 detector and 91.98\%-94.81\% with the GMM detector; summing per-side counts gave 103.86\%-147.81\% and 101.93\%-150\%, respectively.
+hani2020comparative	With ResNet50 cluster counting, summed counts were 103.86--147.81\% of harvest and merged counts were 95.56--97.83\%. With Gaussian mixture counting, the ranges were 101.93--150\% and 91.98--94.81\%.
 mekhalfi2020vision	Stitching kiwi canopy images with SURF, RANSAC and homography gave yield estimates 15\% and 6\% above post-harvest weights on two orchards.
 santos2020grape	Mask R-CNN reached instance segmentation F1 up to 0.91 on 408 grape bunches; SfM-based 3D association was shown only qualitatively.
 serafino2020detection	For lemons on a harvester, Kuhn-Munkres matching agreed over 95\% with visual counts.
@@ -221,11 +221,11 @@ meng2024real	Cherry tomatoes in stitched dual-camera greenhouse video were track
 dong2023three	Apples in UAV multi-view images were reconstructed by structure from motion and counted as 3D instances; against manual counts, R2 was 0.84 to 0.99 and WMAPE 3.41\% to 12.75\%.
 rong2023tomato	Tomato clusters in greenhouse robot video were detected from RGB-D input, tracked with ByteTrack, and counted in a tracking region; mean accuracy was 95.1\% against 529 manual counts.
 wu2023ndmfcs	Apples in tree-row video were given IDs by trunk tracking after thresholds removed back-row and ground detections; counting accuracy was 95.0\% and R2 0.97 on 10 videos.
-bellocchio2022novel	Mango and almond fruits were tracked across frames and placed in a 3D map by monocular depth and visual odometry; on 18 mango trees the mean absolute error was 33.80\%.
+bellocchio2022novel	Monocular depth and visual odometry placed fruit detections in a 3D map. On 18 mango trees, mean absolute percentage error against harvest was 33.80\%.
 lyu2022green	Green citrus was counted from walk-around video with YOLOv5-CS and DeepSORT, counting at a virtual region; average relative error was 8.75\% on real trees and 4.25\% on simulated trees.
 ripa2022orchard	Kiwifruit in under-canopy UAV video was detected with YOLOv7 and counted by SORT through a region of interest; the real-time half-row count was 84.3\% of the harvest-based reference.
 zabawa2022image	Grapevine berries in three vertically overlapping images were deduplicated by matching bunch patches; per-plant counts in vertical shoot positioned vines had a mean absolute error of 45 berries (6.9\%).
-zhang2022complete	Holly fruits on one tree were imaged by a circling UAV, stitched into a SIFT panorama, counted with YOLOX; statistical rate against actual count exceeded 96\% within 1.2 m radius.
+zhang2022complete	The holly panoramas contained 609 of 614 reported fruit at a flight radius of 0.6 m and 644 of 696 at 2.0 m.
 genemola2021field	Apples imaged from both tree-row sides were reconstructed as SfM-MVS point clouds and multi-detections merged manually; no count was reported, and diameter MAE was 3.7 mm (R2 0.91).
 genemola2021pfuji	Fuji apples on six trees were reconstructed as SfM-MVS point clouds, with image detections projected into 3D and multi-detections merged manually, giving 615 annotated apples; no counting result was reported.
 mirbod2021field	Apples were matched between monthly stereo sessions by SIFT features and camera pose; 74\% of fully visible fruit detected in September were matched in October.
@@ -247,3 +247,10 @@ anderson2019estimation	On 18 mango calibration trees, RMSE against harvest was 2
 koirala2019deep	Orchard factors fitted to summed opposing mango views ranged from 1.05 to 2.43 over five orchards. Estimates differed from packhouse totals by 4.6--15.2\%.
 linker2017procedure	Calibrated apple yield totals were usually within 10\% of the reference. Single-tree error dispersion remained above 25\% of the mean yield.
 xia2023lightweight	On 10 citrus trees filmed with a handheld smartphone, FairMOT with a lightweight backbone and Byte association reached a mean count accuracy of 91.61\% (R2 0.9858, RMSE 4.17 fruit) against counts verified manually in the video.
+yang2026yolo	On 66 blueberry plants, the linear yield model gave a mean absolute error of 10.25 g from front-view counts and 10.76 g when front and top counts were summed.
+subasinghe2026cocosense	The coconut yield module summed detections from opposite sides of a tree and reported 87.86\% accuracy. The method assumed that the two views did not overlap.
+devanna2023automated	On 15 grapevines, mean absolute error was 1.87 bunches per vine against the visible panorama count and 5.93 against the harvest count.
+sarron2023fruit	On mango trees, normalized RMSE fell from 20.1\% to 11.3\% when region, cropping system, and their interactions with detected count were included in an untransformed linear model.
+maheswari2025mangoyieldnet	Counts from opposite sides summed to 26,929 mangoes on 278 trees against a grower count of 28,345.
+sandi2026implementation	On two held-out pineapple mosaics, the model counted 644 against 706 manually counted fruit and 177 against 288.
+mejiashernandez2026automated	The ensemble returned 84,202 detections on the Lote Cerro pineapple mosaic against 36,852 for the baseline. Neither total is a field reference.
