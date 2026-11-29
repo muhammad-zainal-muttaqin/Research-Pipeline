@@ -173,7 +173,7 @@ def gambar_prisma():
     else:
         kotak_teks(60, 49, 36, 10, f"Reports not retrieved\nn = {tak:,}", abu)
     panah_(52, 54, 60, 54)
-    kotak_teks(8, 30, 44, 10, f"Reports assessed for eligibility\nn = {len(dinilai)}")
+    kotak_teks(8, 30, 44, 10, f"Reports assessed for eligibility\nn = {len(dinilai):,}")
     panah_(30, 49, 30, 40)
     kotak_teks(56, 26, 42, 18, f"Reports excluded, n = {sum(xt.values())}\n" + "\n".join(
         f"{nama}: {xt[e]}" for e, nama in ALASAN if xt[e]), abu, fs=FS_KECIL)
