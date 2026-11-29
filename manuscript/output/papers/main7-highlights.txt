@@ -1,0 +1,5 @@
+- Linked annotations and a field count show how many fruit no camera view captured.
+- Across three apple datasets, merged ResNet50 counts reached 96% to 98% of harvest.
+- The counting rule reversed two trackers' rankings on 30 strawberry videos.
+- On tomato videos, mean count error was 6.6% overall and 17.3% for unripe fruit.
+- In oil palm, human annotations identify the same bunch across views of a palm.
