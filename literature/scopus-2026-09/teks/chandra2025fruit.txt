@@ -83,6 +83,42 @@ processing techniques supported with machine learning or
 deep learning. This sort of technological solution reduces 
 human error in counting the fruits, improves time 
 management with more precision. This not only improves the 
+efficiency of the task, but also reduces the cost involved in 
+employing the daily labor. The agricultural field managers 
+can plan for the cost estimation based on the demand and 
+supply. The technological solution serves farms of various 
+sizes/volumes, and it offers a scalable solution for better fruit 
+yield prediction or tracking. 
+     The popular deep learning algorithm, i.e. convolutional 
+neural networks (CNNs) offer robustness in detecting the 
+objects under various illumination conditions, under different 
+types of occlusions, complex natural scenes in the 
+background and under varying weather conditions. Various 
+CNN architectures are good at identifying the intrinsic 
+underlying patterns in the image data. There many existing 
+CNN variant models for identifying the various fruits under 
+diverse backgrounds and environmental conditions. Some of 
+these models are robust in terms of rotation invariance, 
+scaling invariance, translation invariance, illumination 
+invariance and occlusion invariance. More practivally the 
+performance of the models depends on the fruits data set 
+containing the images taken with different weather 
+conditions, lighting conditions, varying sizes & shapes, 
+imaged with different backgrounds & complexity of them, 
+various colors of fruits for better generalizing to the near real 
+world situations. 
+     The various models are validated through the fruits of 
+various sets of fruits irrespective of the varying 
+environmental factors. To achieve optimal accuracy and 
+dependability, we apply the model to actual videos and 
+images and fine-tuning it accordingly. This iterative 
+optimization allows for compensation of residual inaccuracy 
+and tweaks the model to deliver best-in-class performance. 
+2025 Eighth International Conference on Image Information Processing (ICIIP)
+175
+979-8-3315-5618-1/25/$31.00 ©2025 IEEE
+2025 Eighth International Conference on Image Information Processing (ICIIP) | 979-8-3315-5618-1/25/$31.00 ©2025 IEEE | DOI: 10.1109/ICIIP68302.2025.11346118
+Authorized licensed use limited to: Institut Teknologi Sepuluh Nopember. Downloaded on July 25,2026 at 22:35:39 UTC from IEEE Xplore.  Restrictions apply. 
 
 With these ongoing developments, the developed model 
 matures to deal with real-time data challenges and presents a 
@@ -142,6 +178,77 @@ fields.
 yielding estimation of the mango fruit for early yield 
 estimation and better production planning for farming. The 
 paper is organized into four sections: the explanation of the 
+approach and mathematical equations, followed by an 
+analysis of the results along with a comparison, and 
+concluding with a summary of the findings.  
+ 
+   Fangfang et al. [5], developed an innovative method 
+towards the detection and counting of apple fruits with deep 
+learning and trunk tracking methods in an orchard. In this 
+work, the detection network YOLOv4-tiny is combined with 
+a CSR-DCF tracking algorithm for automatic counting of 
+apples during harvest time with accuracy of more than 91%. 
+The approach also detected trunks were designated as the 
+object of tracking and counting to exclude errors due to 
+similarity among the fruits.  
+ 
+   Hanwen et al. [6], proposed a fast implementation 
+framework for real-time apple detection in orchards using 
+deep learning. The proposed fruit detector, LedNet, reached 
+notable performance metrics, including a recall of 0.841 with 
+the resnet-101 backbone, and 0.821 recall and 0.853 accuracy 
+with a lightweight backbone. 
+ 
+   Manya  et al. [7], proposed a paper that investigates tomato 
+fruit detection in greenhouses using the MaskRCNN deep 
+learning algorithm. The experimental results demonstrate that 
+MaskRCNN achieves a mean average precision of 0.82 for 
+detecting tomatoes, surpassing prior metrics of precision 
+(0.88) and recall (0.80) from earlier studies. The architecture 
+ResNext 101 consistently outperforms ResNet 50 and 101, 
+indicating better precision and recall metrics. 
+ 
+   J. Lu et al. [8], proposed a new approach for citrus fruit 
+detection inside tree canopies with changing illumination and 
+occlusion conditions. It applies a preliminary segmentation 
+technique combining chromatic aberration mapping and 
+normalized red component mapping to find visible fruit parts. 
+This work thus provides the necessary insight toward robotic 
+harvesting by establishing a partial order relation among 
+overlapping fruit targets that is very significant in robotic 
+path planning. 
+ 
+   Longsheng Fu et al. [9], developed a machine vision system 
+for apple detection in dense-foliage fruiting-wall trees using 
+RGB and depth features for robotic harvesting. The authors 
+employed a Kinect V2 sensor for background object removal 
+and Faster ReCNN architectures, resulting in an improved 
+accuracy of 2.5% with very close processing speeds for the 
+datasets of images. 
+ 
+   Z. Song et al.  [10] introduced the canopy segmentation and 
+wire reconstruction of kiwifruit harvesting through 
+DeepLabV3+ models. The authors used a total of 327 RGB 
+images collected during three harvest seasons, with 
+annotations of four classes: calyx, branch, wire, and 
+background. The work brings out the ability of machine 
+vision to improve efficiency in robotic harvesting by 
+overcoming occlusion and variable fruit visibility in the 
+canopy. 
+ 
+   Jing Hu et al. [11] proposed a method to improve fruit yield 
+estimation using a novel model combining Vision Transform 
+with Yolov7. This research addresses the problems in 
+agriculture such as occlusion, overlapping, and light 
+differences that limit the accuracy of existing CNN-based 
+object detection models. This paper illustrates the actual 
+potential of the Yolov7-CA model and advanced monitoring 
+techniques for improving fruit inspection and optimizing 
+transportation and storage strategies in the fruit industry. 
+ 
+2025 Eighth International Conference on Image Information Processing (ICIIP)
+176
+Authorized licensed use limited to: Institut Teknologi Sepuluh Nopember. Downloaded on July 25,2026 at 22:35:39 UTC from IEEE Xplore.  Restrictions apply. 
 
    A.B. Payne et al. [12] presented an approach for assessing 
 mango crop yield through counting mango fruits of day time 
@@ -197,6 +304,77 @@ in specific agricultural tasks.
 estimation of mangoes under pre-harvest conditions using a 
 method for counting and detection from RGB images. The 
 proposed approach uses MangoNet, for mango semantic 
+segmentation and contour-based connected object detection. 
+MangoNet did well compared to variant architectures of FCN 
+trained on similar dataset, showing its applicability in yield 
+estimation for mango. 
+ 
+   H. Kuang et al. [18] have provided a new methodology for 
+multi-class fruit detection that uses the effectiveness of the 
+region selection from the image along with improved object 
+proposals. 
+This 
+methodology 
+uses 
+five 
+different 
+complementary features which include LBPs, HOGs, 
+GaborLBP, global color histograms, and global shape 
+features to increase detection accuracy.  
+   Maryam et al. [19], propose yield estimation using 
+simulated deep convolutional neural network, trained on 
+synthetic data and real-world tested data. The strategy 
+incorporates a modified Inception-ResNet architecture to 
+capture features across different scales, to allow the efficient 
+counting of fruits even with shadows, occlusions by foliage 
+or branches, and overlap among fruits.  
+ 
+   H. Mirhaji et al. [20] proposed an estimation approach of 
+fruit yield in precision agriculture based on YOLO detection 
+models. The suggested YOLO model is employed for mature 
+Dezful native orange detection and counting using images 
+taken with different illumination conditions. Two-side and 
+four side imaging show notable differences in yield 
+estimation, which results in planning to mix two-side imaging 
+for thin canopies and four-side imaging for dense canopies.  
+ 
+   Existing methods for fruit counting and detection are 
+plagued by occlusion, overlapping, varying illumination, and 
+inconsistent tracking, leading to missed or redundant counts. 
+The majority of the methods employ static images or 
+appearance features, which limit their performance in 
+dynamic scenarios. This method integrates YOLO for real-
+time detection with ByteTracker for robust multi-frame 
+tracking and hence reduces ID switching and double 
+counting. Region-based counting and motion analysis also 
+enhance accuracy when there is dense vegetation, and the 
+system can be fielded in Agri-applications. 
+III. METHODOLOGY 
+3.1. General Methodology of Working Model 
+The proposed system is intended to identify and count fruits 
+from two types of input feeds. It employs the use of a 
+combination of deep learning technologies, that is, YOLO11 
+for object detection and ByteTracker for object tracking. The 
+system can process video feeds in real-time, detect individual 
+fruits, track their movement between frames, and count them. 
+The overview of the system is depicted in Fig. 1. 
+ 
+ 
+Fig. 1:  Overview of the System 
+ 
+ 
+(i) Feed Receiver 
+     The feed receiver handles the capturing of the video input 
+for the system. The source of the video feed can include real-
+time drones, live streaming cameras, and uploaded stored 
+ones. In case of real-time feeds, they may be sourced from a 
+drone that captures top views of trees in an orchard or a farm. 
+Alternatively, the system can be used with stored video 
+footage of fruits taken from any camera. This gives the 
+system flexibility to be used in any environment, whether it 
+2025 Eighth International Conference on Image Information Processing (ICIIP)
+177
+Authorized licensed use limited to: Institut Teknologi Sepuluh Nopember. Downloaded on July 25,2026 at 22:35:39 UTC from IEEE Xplore.  Restrictions apply. 
 
 is real-time monitoring of fruits in a field or processing pre-
 recorded videos to count fruits for quality assurance in a 

@@ -3,7 +3,8 @@
 
 Gambar di dalam PDF diturunkan resolusinya (default 150 dpi, JPEG mutu 70)
 dan objek yang tidak terpakai dibuang. Teks dan vektor tidak diubah. Bila
-hasilnya tidak lebih kecil, berkas asli yang disalin.
+hasilnya tidak lebih kecil, atau tampilan satu halaman berubah, berkas asli
+yang disalin.
 
 Contoh:
   python3 tools/scopus/kompres_pdf.py --masuk /tmp/pdf --keluar literature/scopus-2026-09/pdf \
@@ -26,8 +27,22 @@ def kompres(src, dst, dpi, mutu):
         pass
     doc.save(dst, garbage=4, deflate=True, clean=True)
     doc.close()
-    if dst.stat().st_size >= src.stat().st_size:
+    if dst.stat().st_size >= src.stat().st_size or not tampilan_sama(src, dst):
         shutil.copyfile(src, dst)
+
+
+def tampilan_sama(src, dst, dpi=40, beda_abu=60, bagian_beda=0.01):
+    with fitz.open(src) as asli, fitz.open(dst) as hasil:
+        if len(asli) != len(hasil):
+            return False
+        for hal_asli, hal_hasil in zip(asli, hasil):
+            a, b = (h.get_pixmap(dpi=dpi, colorspace=fitz.csGRAY) for h in (hal_asli, hal_hasil))
+            if (a.width, a.height) != (b.width, b.height):
+                return False
+            beda = sum(abs(x - y) > beda_abu for x, y in zip(a.samples, b.samples))
+            if beda > bagian_beda * len(a.samples):
+                return False
+    return True
 
 
 def ekstrak_teks(src, dst):
