@@ -60,7 +60,7 @@ ogundele2025real	YOLOv8s with ByteTrack and a counting ROI on 20 greenhouse vide
 okabe2025classification	A YOLO camera on a trolley tracked tomatoes across frames to avoid double counting; yield prediction differed from harvest by 6.85\%.
 pichhika2025enhanced	A modified MangoYOLO5 with improved centroid tracking reached mAP 93.6\%, and the reported counts were close to the manually labelled ground truth.
 poncemachete2025optimizing	For drone-imaged calamansi, ByteTrack performed best (MOTA 59.67\%, HOTA 65.42\%, IDF1 73.72\%) against SORT and DeepSORT.
-qi2025assessment	For truss tomatoes, SORT, DeepSORT, ByteTrack and BoT-SORT were compared across frame rates, using a public MOT dataset of 165,172 instances.
+qi2025assessment	Table 1 lists 165,081 tomato-cluster annotations across 15 videos. At 30 frames/s with the real-time detection transformer, ByteTrack achieved 95.5\% relative count accuracy.
 sasse2025object	For pergola grapes in smartphone video, ByteTrack gave counts 27\% above the true value.
 shimomoto2025predicting	Per-stage counts from row panoramas correlated with farmer counts at r 0.96 (1-40\%) and 0.63 (41-80\%); weekly yield WAPE was 21.35\%.
 singh2025robust	Counting ripe strawberries with a counting line on greenhouse UAV video gave 45 of 47, 46 of 49 and 44 of 49.
@@ -70,9 +70,9 @@ tu2025estimation	YOLOv8n reached mAP50 86.3\% at 6.2 MB; OC-SORT reached HOTA 67
 vaishnavi2025fruit	For ripe and unripe oranges, DeepSORT reached 92.3\% counting precision.
 wang2025phenotypic	A 3D semantic reconstruction with ORB-SLAM3 on an unmanned vehicle gave relative errors of 14.36\% for tomato count and 14.25\% for volume.
 wang2025tomato	Region tracking-counting (ByteTrack with a region derived by particle swarm optimization) reached a mean counting error of 6.6\% on 9 videos, versus 11.6\% for ByteTrack and 8.7\% for a line.
-wei2025multi	For apples with stereo, GPS and visual odometry, OC-SORT performed best (HOTA 59\%), with RMSE 6.24\% and R2 0.96.
+wei2025multi	OC-SORT reached HOTA 0.59 on Elstar apple video. Across 30 Elstar trees the merged count was 555, against 535 recorded at harvest.
 wu2025maturity	STF-YOLO reached mAP50 79.7\%; with ByteTrack, mean counting accuracy on three videos was 72.49\%, versus 72.08\% for OC-SORT and 40.31\% for StrongSORT.
-xieli2025pinesort	On 10 pineapple drone videos, PineSORT reached MOTA 72.3\%, HOTA 66.9\%, IDF1 85.8\% and 218 IDSW; BoTSORT reached IDF1 81.1\%, 795 IDSW.
+xieli2025pinesort	On vertical pineapple video with the detector trained on both viewing angles, PineSORT reached mean IDF1 85.8\% and 218 identity switches across folds, against 81.1\% and 795 for BoT-SORT.
 xing2025cb	For greenhouse tomatoes with a depth-camera robot, DeepSORT per ripeness stage reached MOTA 82.35\%.
 yan2025research	APYOLO reached mAP50 of 82.0\%; DeepSORT with unique identities and a line-crossing rule on 10 apple-tree videos gave about 84.45\% counting accuracy.
 yang2025hierarchical	For vertical hydroponics, a semantic-metric SLAM based on a 3D scene graph with a sensor uncertainty model was used.
@@ -157,7 +157,7 @@ tang2022identification	Terrestrial laser scans merged into a colored point cloud
 tureckova2022slicing	On tomato row panoramas, detected fruit count differed from annotation by 2.32\%, with precision 82.12\%, recall 84.08\% and F1 83.09\%.
 wang2022research	For apples from UAVs, FlowNet2 optical flow with Hungarian matching reached 90.39\% yield accuracy.
 xia2022culling	After removing duplicate fruits, counts reached R2 0.9737 (apple) and 0.9562 (orange) with RMSE 10.0920 and 4.2544.
-zhang2022deep	OrangeYolo reached mAP 95.7\%; counting with OrangeSort on six sequences gave MAE 0.081, better than Sort (0.45) and DeepSort (1.212).
+zhang2022deep	OrangeYolo reached mAP 95.7\% on 182 standard test images. Against manual counts in six videos, OrangeSort with a counting region gave an MAE of 0.081, compared with 0.45 for SORT and 1.212 for DeepSORT.
 zhang2022measurement	KinectV2 images from two viewpoints were registered into one point cloud per tomato plant; PointRCNN detected fruits with precision 86.19\%, recall 83.39\%.
 zhang2022yield	Front and back tree counts were summed and multiplied by an orchard correction factor; count errors were 4.3\%, 4.93\% and 4.25\%.
 zhu2022identification	On 9 potted kumquat plants (149 fruits), recall was 85.91\%, precision 79.01\%, F1 82.32\%; R2 of predicted versus true count was 0.97.
