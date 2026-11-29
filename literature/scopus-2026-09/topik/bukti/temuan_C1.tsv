@@ -86,7 +86,7 @@ ahmedtaristizabal2024field	For grapes, SiamFC was used to identify unique bunche
 an2024stratracker	Across 44 strawberry videos, the two-region count had $R^2=0.91$ against manual counts, compared with 0.68 for counting track identifiers.
 arizasentis2024grapemots	The dataset has 11 UAV vineyard videos with 5,958 MOTS-annotated frames; bunch IDs persist across frames and perspectives. No counting result.
 ashokan2024fruit	For common fruits, DeepSORT was combined with ARIMA forecasting.
-bolouri2024cottonsense	CottonSense tracked cotton on 16 field videos and counted four stages; R2 against hand counts was 0.88-0.97 (mean 0.93).
+bolouri2024cottonsense	CottonSense segmented four developmental stages. Tracking-based counts reached R2 0.93 against hand counts in the field.
 du2024green	DeepSort with added appearance matching reached an average counting precision of 95.33\% versus 88.13\% for original DeepSort; identity switches fell from 68 to 48.
 feng2024approach	On 10 citrus videos, DeepSORT with a two-stage life filter cut ID switch rate from 25.97\% to 15.63\%; counting precision was 81.02\%.
 garderes2024apple	For apples, OCSort reached HOTA 60.24\%, and linear regression reduced prediction error, in a ROS simulator.
