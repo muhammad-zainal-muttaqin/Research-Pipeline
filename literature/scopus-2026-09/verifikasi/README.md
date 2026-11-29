@@ -3,11 +3,11 @@
 Tinjauan `main6` menyaring 6.491 artikel Scopus dengan bantuan AI. Sebanyak
 1.013 artikel lolos tahap judul dan abstrak, ditambah lima artikel dari luar
 pencarian. Hanya artikel yang PDF-nya tersedia yang dinilai dari teks
-lengkapnya (963), dan 925 di antaranya masuk peta.
+lengkapnya (1.003), dan 957 di antaranya masuk peta.
 Folder ini berisi lembar pemeriksaannya, mengikuti rencana Bu Fatma
 (29 September 2026, salinan di [`rencana/index.html`](rencana/index.html)).
 
-## Posisi per 27 November 2026
+## Posisi per 29 November 2026
 
 Pemeriksaan 1–6 selesai dan disetujui peninjau pada 19 Oktober 2026. Pada
 18 November 2026 ditambahkan tahap teks lengkap: 32 perubahan kelompok dan
@@ -57,6 +57,7 @@ sawit dan Husin dkk. 2021 dikeluarkan, dengan persetujuan peninjau. Butir yang m
 | PDF tambahan ketujuh belas (27 November 2026) | 12 laporan dari daftar PDF yang belum ada, dari folder Drive peninjau | Sarron dkk. 2023 dan Maheswari dkk. 2025 pindah dari hitung satu foto ke multi-observasi (hitungan dua sisi pohon digabung tanpa menautkan buah). Scalisi dkk. 2023 dikeluarkan (jumlah buah dari platform komersial tanpa validasi). Sembilan lainnya tetap di kelompoknya. Peta 918 kajian; disetujui peninjau |
 | PDF tambahan kedelapan belas (27 November 2026) | 7 laporan berikutnya dari folder Drive peninjau | Mejias-Hernandez dkk. 2026 pindah ke multi-observasi (deteksi nanas pada ortomosaik UAV). Bakas dkk. 2026 pindah ke kelas pada citra tunggal (jeruk sehat dan sakit). Golder dkk. 2026 dikeluarkan (deteksi pepaya tanpa pencacahan). Empat lainnya tetap di kelompoknya. Peta 924 kajian; disetujui peninjau |
 | PDF tambahan kesembilan belas (27 November 2026) | Naskah Aguero Sandí dkk. 2026 dari pengguna | Pencacahan nanas pada ortomosaik pindah dari kelompok satu pandang ke kelompok beberapa pengamatan (C1). Peta 925 kajian; disetujui peninjau |
+| PDF tambahan kedua puluh (29 November 2026) | 40 laporan dari daftar PDF yang belum ada | 32 masuk: Yang dkk. 2026 (bluberi, dua pandang), Subasinghe dkk. 2026 (kelapa, dua sisi), dan Devanna dkk. 2023 (anggur, panorama) pindah ke kelompok beberapa pengamatan (C1); Priyanka dkk. 2024 pindah ke kelas pada citra tunggal (C4). Delapan dikeluarkan: Aral, Sugiyama, Shrawne, Maheswari (2022), dan Choudhary karena hitungan tidak dievaluasi; Liu (2026) dan Shao (2024) karena hanya di laboratorium; Le (2026) karena laporan kedua dari kajian Samya dkk. 2025. Kode 9 kajian sawit diperbaiki dari teks lengkap. Peta 957 kajian; disetujui peninjau |
 
 
 ## Langkah berikutnya

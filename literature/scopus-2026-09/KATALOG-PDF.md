@@ -1,21 +1,21 @@
 # Katalog PDF Korpus main6
 
-Katalog ini memuat 925 kajian korpus `main6` yang PDF-nya tersedia, dari 925 kajian dalam peta. Kajian dikelompokkan menurut kode penyaringan dan diurutkan dari tahun terbaru. Katalog dihasilkan `tools/scopus/katalog_pdf.py` dari matriks bukti, sehingga tidak disunting dengan tangan.
+Katalog ini memuat 957 kajian korpus `main6` yang PDF-nya tersedia, dari 957 kajian dalam peta. Kajian dikelompokkan menurut kode penyaringan dan diurutkan dari tahun terbaru. Katalog dihasilkan `tools/scopus/katalog_pdf.py` dari matriks bukti, sehingga tidak disunting dengan tangan.
 
 ## Rekapitulasi
 
 | Kode | Kelompok | Kajian dalam peta | PDF tersedia |
 |---|---|---|---|
-| C1 | Metode yang menggabungkan beberapa pengamatan buah yang sama | 253 | 253 |
-| C2 | Pencacahan atau estimasi hasil dari satu pandang | 162 | 162 |
-| C3 | Pencitraan TBS kelapa sawit | 154 | 154 |
-| C4 | Atribut kelas disertai pencacahan dari citra tunggal | 39 | 39 |
-| C5 | Deteksi, lokalisasi, atau pengukuran buah dengan depth, 3D, atau modalitas non-RGB | 111 | 111 |
-| R | Tinjauan terdahulu | 119 | 119 |
+| C1 | Metode yang menggabungkan beberapa pengamatan buah yang sama | 256 | 256 |
+| C2 | Pencacahan atau estimasi hasil dari satu pandang | 171 | 171 |
+| C3 | Pencitraan TBS kelapa sawit | 165 | 165 |
+| C4 | Atribut kelas disertai pencacahan dari citra tunggal | 44 | 44 |
+| C5 | Deteksi, lokalisasi, atau pengukuran buah dengan depth, 3D, atau modalitas non-RGB | 113 | 113 |
+| R | Tinjauan terdahulu | 121 | 121 |
 | T | Metode yang dapat dipindahkan dari luar pertanian | 87 | 87 |
-| | **Jumlah** | 925 | 925 |
+| | **Jumlah** | 957 | 957 |
 
-## C1: Metode yang menggabungkan beberapa pengamatan buah yang sama (253)
+## C1: Metode yang menggabungkan beberapa pengamatan buah yang sama (256)
 
 | Tahun | Penulis pertama | Judul | Sumber | PDF | DOI |
 |---|---|---|---|---|---|
@@ -42,6 +42,7 @@ Katalog ini memuat 925 kajian korpus `main6` yang PDF-nya tersedia, dari 925 kaj
 | 2026 | Sandí J.Z.A. | Implementation and Optimization of a Machine Learning Model for Pineapple Fruit Counting in Aerial Imagery | 2026 6th International Conference on Innovative Research in Applied Science Engineering and Technology Iraset 2026 | [PDF](pdf/sandi2026implementation.pdf) | [DOI](https://doi.org/10.1109/iraset68627.2026.11538886) |
 | 2026 | Santos T.T. | Multi-Fruit Tracking and 3-D Structure Recovery via CoTracker | Revista De Informatica Teorica E Aplicada | [PDF](pdf/santos2026multi.pdf) | [DOI](https://doi.org/10.22456/2175-2745.150960) |
 | 2026 | Si N. | Citrus yield estimation based on multi- object tracking in video streams using an improved YOLOv8n model | Journal of Fruit Science | [PDF](pdf/si2026citrus.pdf) | [DOI](https://doi.org/10.13925/j.cnki.gsxb.20250487) |
+| 2026 | Subasinghe M. | CocoSense: AI-Powered Drone-Based System for Comprehensive Coconut Tree Health Monitoring and Yield Prediction | 2026 6th International Conference on Computer Communication and Artificial Intelligence Ccai 2026 | [PDF](pdf/subasinghe2026cocosense.pdf) | [DOI](https://doi.org/10.1109/ccai69603.2026.11641885) |
 | 2026 | Szolc H. | Vision-Based Automatic Fruit Counting with UAV | Lecture Notes in Networks and Systems | [PDF](pdf/szolc2026vision.pdf) | [DOI](https://doi.org/10.1007/978-3-032-08359-3_23) |
 | 2026 | Tu S. | Passion Fruit Counting Method Based on Lightweight YOLO lln CLL and BoT SORT | Nongye Jixie Xuebao Transactions of the Chinese Society for Agricultural Machinery | [PDF](pdf/tu2026passion.pdf) | [DOI](https://doi.org/10.6041/j.issn.1000-1298.2026.10.021) |
 | 2026 | Wang K. | UAV-based monocular 3D panoptic mapping for fruit shape completion in orchard | ISPRS Journal of Photogrammetry and Remote Sensing | [PDF](pdf/wang2026uav.pdf) | [DOI](https://doi.org/10.1016/j.isprsjprs.2025.11.013) |
@@ -50,6 +51,7 @@ Katalog ini memuat 925 kajian korpus `main6` yang PDF-nya tersedia, dari 925 kaj
 | 2026 | Woo Y.S. | Geometry-Driven Triangulation and Differentiable Semantic Gaussian Refinement for 3D Grape Bunch Model Reconstruction in the Field | Icict 2026 Proceedings of 2026 the 9th International Conference on Information and Computer Technologies | [PDF](pdf/woo2026geometry.pdf) | [DOI](https://doi.org/10.1145/3803291.3803356) |
 | 2026 | Xing X. | A lightweight multi-view detection and counting method for real-time cherry tomato yield estimation using greenhouse inspection robots | Smart Agricultural Technology | [PDF](pdf/xing2026lightweight.pdf) | [DOI](https://doi.org/10.1016/j.atech.2026.102260) |
 | 2026 | Yang R. | A real-time semantic 3D vineyard mapping and fruit localization system for yield estimation in dynamic vineyards | Smart Agricultural Technology | [PDF](pdf/yang2026real.pdf) | [DOI](https://doi.org/10.1016/j.atech.2026.101784) |
+| 2026 | Yang R. | YOLO-blueberry detection and classification: A multi-module optimized network for blueberry detection, maturity classification, and yield estimation | Agronomy Journal | [PDF](pdf/yang2026yolo.pdf) | [DOI](https://doi.org/10.1002/agj2.70343) |
 | 2026 | Yok-In K. | 3D reconstruction and segmentation of grape bunches for robotic berry thinning | Computers and Electronics in Agriculture | [PDF](pdf/yokin20263d.pdf) | [DOI](https://doi.org/10.1016/j.compag.2026.111898) |
 | 2026 | Yoshida T. | Cross-Day Grape Cluster Tracking Using Branch-Based 3D Alignment in Vineyards | Journal of Robotics and Mechatronics | [PDF](pdf/yoshida2026cross.pdf) | [DOI](https://doi.org/10.20965/jrm.2026.p0953) |
 | 2026 | Zhao J. | A two-stage fine-tuning strategy for 3D object segmentation from multi-view images | Smart Agricultural Technology | [PDF](pdf/zhao2026two.pdf) | [DOI](https://doi.org/10.1016/j.atech.2026.102443) |
@@ -162,6 +164,7 @@ Katalog ini memuat 925 kajian korpus `main6` yang PDF-nya tersedia, dari 925 kaj
 | 2023 | Arlotta A. | An EKF-Based Multi-Object Tracking Framework for a Mobile Robot in a Precision Agriculture Scenario | Proceedings of the 11th European Conference on Mobile Robots Ecmr 2023 | [PDF](pdf/arlotta2023ekf.pdf) | [DOI](https://doi.org/10.1109/ecmr59166.2023.10256338) |
 | 2023 | Ciarfuglia T.A. | Weakly and semi-supervised detection, segmentation and tracking of table grapes with limited and noisy data | Computers and Electronics in Agriculture | [PDF](pdf/ciarfuglia2023weakly.pdf) | [DOI](https://doi.org/10.1016/j.compag.2023.107624) |
 | 2023 | Daud M.M. | Detection of Oil Palm Tree and Loose Fruitlets for Fresh Fruit Bunch's Ready-to-Harvest Prediction via Deep Learning Approach | Iaeng International Journal of Computer Science | [PDF](pdf/daud2023detection.pdf) |  |
+| 2023 | Devanna R.P. | Automated detection and counting of grape bunches using a farmer robot | Proceedings of SPIE the International Society for Optical Engineering | [PDF](pdf/devanna2023automated.pdf) | [DOI](https://doi.org/10.1117/12.2673962) |
 | 2023 | Dong X. | Three-dimensional quantification of apple phenotypic traits based on deep learning instance segmentation | Computers and Electronics in Agriculture | [PDF](pdf/dong2023three.pdf) | [DOI](https://doi.org/10.1016/j.compag.2023.108156) |
 | 2023 | Gené-Mola J. | Video-Based Fruit Detection and Tracking for Apple Counting and Mapping | 2023 IEEE International Workshop on Metrology for Agriculture and Forestry Metroagrifor 2023 Proceedings | [PDF](pdf/genemola2023video.pdf) | [DOI](https://doi.org/10.1109/metroagrifor58484.2023.10424135) |
 | 2023 | Gremes M.F. | System of Counting Green Oranges Directly from Trees Using Artificial Intelligence | Agriengineering | [PDF](pdf/gremes2023system.pdf) | [DOI](https://doi.org/10.3390/agriengineering5040111) |
@@ -273,16 +276,20 @@ Katalog ini memuat 925 kajian korpus `main6` yang PDF-nya tersedia, dari 925 kaj
 | 2012 | Kassim M.S.M. | Oil palm fresh fruit bunches (FFB) growth determination system to support harvesting operation | Journal of Food Agriculture and Environment | [PDF](pdf/kassim2012oil.pdf) |  |
 | 2012 | Wang Q. | Design of crop yield estimation system for apple orchards using computer vision | American Society of Agricultural and Biological Engineers Annual International Meeting 2012 Asabe 2012 | [PDF](pdf/wang2012design.pdf) |  |
 
-## C2: Pencacahan atau estimasi hasil dari satu pandang (162)
+## C2: Pencacahan atau estimasi hasil dari satu pandang (171)
 
 | Tahun | Penulis pertama | Judul | Sumber | PDF | DOI |
 |---|---|---|---|---|---|
 | 2026 | Aldakn H. | UAV-Based Computer Vision Approach for Melon Fruit Detection and Yield Estimation | Agriengineering | [PDF](pdf/aldakn2026uav.pdf) | [DOI](https://doi.org/10.3390/agriengineering8020053) |
 | 2026 | Du W. | A precise berry counting method for in-cluster grapes to guide berry thinning | Frontiers in Plant Science | [PDF](pdf/du2026precise.pdf) | [DOI](https://doi.org/10.3389/fpls.2025.1739688) |
 | 2026 | Goes S. | Detection of Banana and Counting using One-Stage and Transformer-based Object Detection Models | 7th International Conference on Inventive Research in Computing Applications Icirca 2026 Proceedings | [PDF](pdf/goes2026detection.pdf) | [DOI](https://doi.org/10.1109/icirca69024.2026.11570262) |
+| 2026 | He L. | Walnut-YOLO: a lightweight and occlusion-robust object detection model for UAV-based walnut image-level counting | Measurement Science and Technology | [PDF](pdf/he2026walnut.pdf) | [DOI](https://doi.org/10.1088/1361-6501/ae7e1b) |
 | 2026 | Liu S. | Agrosense v2: An AI-enabled system for precision orchard sensing and tree-level monitoring | Computers and Electronics in Agriculture | [PDF](pdf/liu2026agrosense.pdf) | [DOI](https://doi.org/10.1016/j.compag.2026.111797) |
 | 2026 | Ma J. | GDYEY: Grape detection and yield estimation framework based on YOLO architecture | Computers and Electronics in Agriculture | [PDF](pdf/ma2026gdyey.pdf) | [DOI](https://doi.org/10.1016/j.compag.2026.111755) |
 | 2026 | Moreira G. | A YOLO-based approach to grape berry detection and counting with ampelographic feature analysis for grapevine yield estimation | Information Processing in Agriculture | [PDF](pdf/moreira2026yolo.pdf) | [DOI](https://doi.org/10.1016/j.inpa.2026.03.002) |
+| 2026 | Pichhika H.C. | On Tree Mango Fruit Yield Estimation Using Graph Cuts and Depth First Search | Communications in Computer and Information Science | [PDF](pdf/pichhika2026tree.pdf) | [DOI](https://doi.org/10.1007/978-3-031-93697-5_3) |
+| 2026 | Poblete-Echeverria C. | Deep Learning-Based Unripe Grape Bunch Detection and Counting: A Case Study of Vitis vinifera cv. Cabernet Sauvignon in South Africa | Proceedings 2026 IEEE 5th International Conference on Intelligent Reality Icir 2026 | [PDF](pdf/pobleteecheverria2026deep.pdf) | [DOI](https://doi.org/10.1109/icir70631.2026.11628290) |
+| 2026 | Qu H. | Per-tree citrus count regression from single-view images via lightweight deep learning | Agronomy Journal | [PDF](pdf/qu2026per.pdf) | [DOI](https://doi.org/10.1002/agj2.70400) |
 | 2026 | Santhi P. | A Streamlined Deep Learning Framework for Vineyard Yield Estimation | Proceedings of the 4th IEEE International Conference on Interdisciplinary Approaches in Technology and Management for Social Innovation Iatmsi 2026 | [PDF](pdf/santhi2026streamlined.pdf) | [DOI](https://doi.org/10.1109/iatmsi68868.2026.11465914) |
 | 2026 | Sapkota R. | Comprehensive performance evaluation of YOLOv12, YOLO11, YOLOv10, YOLOv9 and YOLOv8 on detecting and counting fruitlet in complex orchard environments | Agriculture Communications | [PDF](pdf/sapkota2026comprehensive.pdf) | [DOI](https://doi.org/10.1016/j.agrcom.2026.100125) |
 | 2026 | Weng S. | Accurate counting of small and dense Chinese cherry in natural orchard via fruit-oriented perception and sharpening network | Computers and Electronics in Agriculture | [PDF](pdf/weng2026accurate.pdf) | [DOI](https://doi.org/10.1016/j.compag.2026.111909) |
@@ -291,6 +298,7 @@ Katalog ini memuat 925 kajian korpus `main6` yang PDF-nya tersedia, dari 925 kaj
 | 2026 | Zhang L. | YOLO11-SBS: leveraging ACE and ORCM to gauge robust and accurate apple counting in complex orchards | Frontiers in Plant Science | [PDF](pdf/zhang2026yolo11.pdf) | [DOI](https://doi.org/10.3389/fpls.2026.1841916) |
 | 2026 | Zheng S. | YOLOv11-IMP: Anchor-Free Multiscale Detection Model for Accurate Grape Yield Estimation in Precision Viticulture | Agronomy | [PDF](pdf/zheng2026yolov11.pdf) | [DOI](https://doi.org/10.3390/agronomy16030370) |
 | 2026 | Zhuang Y. | FG-LCNet: A two-stage foreground-guided network for whole-tree litchi counting | Plant Phenomics | [PDF](pdf/zhuang2026fg.pdf) | [DOI](https://doi.org/10.1016/j.plaphe.2026.100268) |
+| 2025 | Aggarwal D. | Agriculture Crop Monitoring for Yield Estimation with Zero-Shot Fruit Detection: A Deep Learning Approach | Remote Sensing of Land Cover and Land Use Changes in South and Southeast Asia Volume 1 Mapping and Monitoring | [PDF](pdf/aggarwal2025agriculture.pdf) | [DOI](https://doi.org/10.1201/9781003396253-5) |
 | 2025 | Ahmed D. | Estimating optimal crop-load for individual branches in apple tree canopies using YOLOv8 | Computers and Electronics in Agriculture | [PDF](pdf/ahmed2025estimating.pdf) | [DOI](https://doi.org/10.1016/j.compag.2024.109697) |
 | 2025 | Al Riza D.F. | Comparative study of citrus fruits (Citrus reticulata Blanco cv. Batu 55) detection and counting with single and double labels based on convolutional neural network using YOLOv7 | Smart Agricultural Technology | [PDF](pdf/al2025comparative.pdf) | [DOI](https://doi.org/10.1016/j.atech.2024.100763) |
 | 2025 | Ballena-Ruiz J. | Automated Detection and Counting of Gossypium barbadense Fruits in Peruvian Crops Using Convolutional Neural Networks | Agriengineering | [PDF](pdf/ballenaruiz2025automated.pdf) | [DOI](https://doi.org/10.3390/agriengineering7050152) |
@@ -308,6 +316,7 @@ Katalog ini memuat 925 kajian korpus `main6` yang PDF-nya tersedia, dari 925 kaj
 | 2025 | Liu Z. | Test-Time Adaptation of a Multi-Class Object Localization and Size Estimation Framework for Smart Agriculture Applications | Cognitive Computation | [PDF](pdf/liu2025test.pdf) | [DOI](https://doi.org/10.1007/s12559-025-10488-0) |
 | 2025 | Orlandi G. | Automated yield prediction in vineyard using RGB images acquired by a UAV prototype platform | Oeno One | [PDF](pdf/orlandi2025automated.pdf) | [DOI](https://doi.org/10.20870/oeno-one.2025.59.1.8133) |
 | 2025 | Osco-Mamani E. | The Detection and Counting of Olive Tree Fruits Using Deep Learning Models in Tacna, Perú | AI Switzerland | [PDF](pdf/oscomamani2025detection.pdf) | [DOI](https://doi.org/10.3390/ai6020025) |
+| 2025 | Samya B. | Real-Time Mango Counting Using Ghost-YOLOv11: A Lightweight Object Detection Approach | 2nd Asian Conference on Intelligent Technologies Acoit 2025 | [PDF](pdf/samya2025real.pdf) | [DOI](https://doi.org/10.1109/acoit66109.2025.11436762) |
 | 2025 | Ven J. | MangoSense: A time-series vision sensing dataset for mango tree segmentation and detection toward yield prediction | Computers and Electronics in Agriculture | [PDF](pdf/ven2025mangosense.pdf) | [DOI](https://doi.org/10.1016/j.compag.2025.110524) |
 | 2025 | Vélez S. | Framework for smartphone-based grape detection and vineyard management using UAV-trained AI | Heliyon | [PDF](pdf/velez2025framework.pdf) | [DOI](https://doi.org/10.1016/j.heliyon.2025.e42525) |
 | 2025 | Xu D. | Improving passion fruit yield estimation with multi-scale feature fusion and density-attention mechanisms in smart agriculture | Computers and Electronics in Agriculture | [PDF](pdf/xu2025improving.pdf) | [DOI](https://doi.org/10.1016/j.compag.2025.110958) |
@@ -329,6 +338,8 @@ Katalog ini memuat 925 kajian korpus `main6` yang PDF-nya tersedia, dari 925 kaj
 | 2024 | Kwon S. | Enhancing citrus fruit yield investigations through flight height optimization with UAV imaging | Scientific Reports | [PDF](pdf/kwon2024enhancing.pdf) | [DOI](https://doi.org/10.1038/s41598-023-50921-8) |
 | 2024 | Lanza B. | A Stride Toward Wine Yield Estimation from Images: Metrological Validation of Grape Berry Number, Radius, and Volume Estimation | Sensors | [PDF](pdf/lanza2024stride.pdf) | [DOI](https://doi.org/10.3390/s24227305) |
 | 2024 | Li Z. | Apple Detection and Yield Estimation Based on YOLOv5 | 2024 7th International Conference on Advanced Algorithms and Control Engineering Icaace 2024 | [PDF](pdf/li2024apple.pdf) | [DOI](https://doi.org/10.1109/icaace61206.2024.10549754) |
+| 2024 | Lv Y. | LDC-PP-YOLOE: a lightweight model for detecting and counting citrus fruit | Pattern Analysis and Applications | [PDF](pdf/lv2024ldc.pdf) | [DOI](https://doi.org/10.1007/s10044-024-01329-1) |
+| 2024 | Mai X. | CMCNet: Colorization-Aware Mix-Uncertainty-Adaptive Consistency Network for Semi-Supervised Fruit Counting | IEEE Transactions on Automation Science and Engineering | [PDF](pdf/mai2024cmcnet.pdf) | [DOI](https://doi.org/10.1109/tase.2023.3318008) |
 | 2024 | Mengsuwan K. | ChatGPT and general-purpose AI count fruits in pictures surprisingly well without programming or training | Smart Agricultural Technology | [PDF](pdf/mengsuwan2024chatgpt.pdf) | [DOI](https://doi.org/10.1016/j.atech.2024.100688) |
 | 2024 | Palacio J.C.R. | Geographic-Scale Coffee Cherry Counting with Smartphones and Deep Learning | Plant Phenomics | [PDF](pdf/palacio2024geographic.pdf) | [DOI](https://doi.org/10.34133/plantphenomics.0165) |
 | 2024 | Shao J. | Plant fruit counting using context aware feature and point to point pairing | Proceedings of SPIE the International Society for Optical Engineering | [PDF](pdf/shao2024plant.pdf) | [DOI](https://doi.org/10.1117/12.3000698) |
@@ -405,6 +416,7 @@ Katalog ini memuat 925 kajian korpus `main6` yang PDF-nya tersedia, dari 925 kaj
 | 2019 | Di Gennaro S.F. | A precision viticulture UAV-based approach for early yield prediction in vineyard | Precision Agriculture 2019 Papers Presented at the 12th European Conference on Precision Agriculture Ecpa 2019 | [PDF](pdf/di2019precision.pdf) | [DOI](https://doi.org/10.3920/978-90-8686-888-9_46) |
 | 2019 | Kanwal Z. | Overlapped apple fruit yield estimation using pixel classification and hough transform | International Journal of Advanced Computer Science and Applications | [PDF](pdf/kanwal2019overlapped.pdf) | [DOI](https://doi.org/10.14569/ijacsa.2019.0100271) |
 | 2019 | Kestur R. | MangoNet: A deep semantic segmentation architecture for a method to detect and count mangoes in an open orchard | Engineering Applications of Artificial Intelligence | [PDF](pdf/kestur2019mangonet.pdf) | [DOI](https://doi.org/10.1016/j.engappai.2018.09.011) |
+| 2019 | Mai X. | A Density Map Estimation Model with DropBlock Regularization for Clustered-Fruit Counting | IEEE International Conference on Intelligent Robots and Systems | [PDF](pdf/mai2019density.pdf) | [DOI](https://doi.org/10.1109/iros40897.2019.8967551) |
 | 2019 | Sathesh Kumar K. | Automated Yield Estimation of Fruits Using Multilayer Convolution Neural Networks | Proceedings of the 2019 International Conference on Advances in Computing and Communication Engineering Icacce 2019 | [PDF](pdf/sathesh2019automated.pdf) | [DOI](https://doi.org/10.1109/icacce46606.2019.9079955) |
 | 2019 | Zhang X. | Fast Detection and Yield Estimation of Ripe Citrus Fruit Based on Machine Vision | Guangdong Agricultural Sciences | [PDF](pdf/zhang2019fast.pdf) | [DOI](https://doi.org/10.16768/j.issn.1004-874x.2019.07.022) |
 | 2018 | Behera S. | On-Tree Detection and Counting of Apple Using Color Thresholding and CHT | Proceedings of the 2018 IEEE International Conference on Communication and Signal Processing Iccsp 2018 | [PDF](pdf/behera2018tree.pdf) | [DOI](https://doi.org/10.1109/iccsp.2018.8524363) |
@@ -440,7 +452,7 @@ Katalog ini memuat 925 kajian korpus `main6` yang PDF-nya tersedia, dari 925 kaj
 | 2013 | Yamamoto K. | Detection and counting of intact tomato fruits on tree using image analysis and machine learning methods | Conference Proceeding 5th International Conference Tae 2013 Trends in Agricultural Engineering 2013 | [PDF](pdf/yamamoto2013detection.pdf) |  |
 | 2012 | Ye X. | Fruit yield estimation through multispectral imaging | Advances in Citrus Nutrition | [PDF](pdf/ye2012fruit.pdf) | [DOI](https://doi.org/10.1007/978-94-007-4171-3_30) |
 
-## C3: Pencitraan TBS kelapa sawit (154)
+## C3: Pencitraan TBS kelapa sawit (165)
 
 | Tahun | Penulis pertama | Judul | Sumber | PDF | DOI |
 |---|---|---|---|---|---|
@@ -469,9 +481,11 @@ Katalog ini memuat 925 kajian korpus `main6` yang PDF-nya tersedia, dari 925 kaj
 | 2025 | Goh J.Y. | Outdoor RGB and Point Cloud Depth Dataset for Palm Oil Fresh Fruit Bunch Ripeness Classification and Localization | Scientific Data | [PDF](pdf/goh2025outdoor.pdf) | [DOI](https://doi.org/10.1038/s41597-025-04953-6) |
 | 2025 | Hakim Nasir M.N. | Loose Oil Palm Fruitlet Detection Using YOLOv8 Nano Model By Layer Freezing Training for Better Accuracy with Small Dataset | Rcar 2025 IEEE International Conference on Real Time Computing and Robotics | [PDF](pdf/hakim2025loose.pdf) | [DOI](https://doi.org/10.1109/rcar65431.2025.11139587) |
 | 2025 | Hamzah A. | AI-Driven Delta Robot System for Automated Loose Fruitlet Collection | 2025 11th International Conference on Robotics and Artificial Intelligence Icrai 2025 | [PDF](pdf/hamzah2025ai.pdf) | [DOI](https://doi.org/10.1109/icrai68431.2025.11396727) |
+| 2025 | Harjanto N.F. | Lightweight YOLOv8n Segmentation and ShuffleNetV2 Transfer Learning Integration for Oil Palm Fruit Ripeness Classification | International Conference on Information and Communications Technology Icoiact | [PDF](pdf/harjanto2025lightweight.pdf) | [DOI](https://doi.org/10.1109/icoiact67584.2025.11344923) |
 | 2025 | Hutapea R.R. | COMPARISON OF PALM OIL FRUIT RIPENESS DETECTION AND CLASSIFICATION METHODS USING DEEP LEARNING | Icic Express Letters Part B Applications | [PDF](pdf/hutapea2025comparison.pdf) | [DOI](https://doi.org/10.24507/icicelb.16.07.797) |
 | 2025 | Indrabayu | A Cascading of YOLOv8 and Random Forest Regression in Oil Palm Fresh Fruit Bunch Mass Estimation System using Unmanned Aerial Vehicle Imagery | International Journal on Informatics Visualization | [PDF](pdf/indrabayu2025cascading.pdf) | [DOI](https://doi.org/10.62527/joiv.9.6.3137) |
 | 2025 | Izzatina A.R. | Knowledge Distillation for Efficient Ordinal Classification of Oil Palm Ripeness Level | 2025 15th International Conference on Information and Communication Technology and System AI for the Now and Next Delivering Solutions and Driving Vision Icts 2025 | [PDF](pdf/izzatina2025knowledge.pdf) | [DOI](https://doi.org/10.1109/icts67612.2025.11369518) |
+| 2025 | Jailani B.M. | Concatenated Image Technique Approach to Optimize AI Detection Inference Time and Resource Utilization | Proceedings 2025 7th International Conference on Intelligent Autonomous Systems Icoias 2025 | [PDF](pdf/jailani2025concatenated.pdf) | [DOI](https://doi.org/10.1109/icoias69065.2025.00011) |
 | 2025 | Kiet V.M. | A Study of Oil Palm Fruit Ripeness Using YOLOv8 for Smart Agriculture Applications | Is3c 2025 International Symposium on Computer Consumer and Control | [PDF](pdf/kiet2025study.pdf) | [DOI](https://doi.org/10.1109/is3c65361.2025.11131089) |
 | 2025 | Kurniawan R. | Advancing palm oil fruit ripeness classification using transfer learning in deep neural networks | Bulletin of Electrical Engineering and Informatics | [PDF](pdf/kurniawan2025advancing.pdf) | [DOI](https://doi.org/10.11591/eei.v14i2.8651) |
 | 2025 | Kurniawan R. | Classification of palm oil fruit ripeness based on AlexNet deep Convolutional Neural Network | Sinergi Indonesia | [PDF](pdf/kurniawan2025classification.pdf) | [DOI](https://doi.org/10.22441/sinergi.2025.1.019) |
@@ -480,6 +494,8 @@ Katalog ini memuat 925 kajian korpus `main6` yang PDF-nya tersedia, dari 925 kaj
 | 2025 | Luo Y. | Computationally Efficient Transfer Learning Pipeline for Oil Palm Fresh Fruit Bunch Defect Detection | Technologies | [PDF](pdf/luo2025computationally.pdf) | [DOI](https://doi.org/10.3390/technologies13060234) |
 | 2025 | Mirfan | Automated Ripeness Detection of Oil Palm Fruit Using a Hybrid GLCM-HSV-KNN Model | Jurnal Resti | [PDF](pdf/mirfan2025automated.pdf) | [DOI](https://doi.org/10.29207/resti.v9i5.6683) |
 | 2025 | Noordin N.H. | Real-time FFB ripeness detection using IoT-enabled YOLOv8n on Raspberry Pi 4 edge devices for precision agriculture | Journal of Mechatronics Electrical Power and Vehicular Technology | [PDF](pdf/noordin2025real.pdf) | [DOI](https://doi.org/10.55981/j.mev.2025.1220) |
+| 2025 | Nor R.M. | Evaluating YOLOv8-Pose Model Variants for Accurate Pose Estimation in Oil Palm Ripe Fresh Fruit Bunches (FFB) Detection | 2025 IEEE International Circuit and System Symposium Icsys 2025 | [PDF](pdf/nor2025evaluating.pdf) | [DOI](https://doi.org/10.1109/icsys65149.2025.11379914) |
+| 2025 | Nuwara Y. | Improving Object Detection Performance on Low-Quality Images Using Histogram Matching and Model Stacking | Lecture Notes in Computer Science Including Subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics | [PDF](pdf/nuwara2025improving.pdf) | [DOI](https://doi.org/10.1007/978-3-031-80507-3_15) |
 | 2025 | Puttinaovarat S. | Innovative Flood Impact Monitoring and Harvest Analysis in Oil Palm Plantations Utilizing Geographic Information Systems and Deep Learning | Agriengineering | [PDF](pdf/puttinaovarat2025innovative.pdf) | [DOI](https://doi.org/10.3390/agriengineering7020044) |
 | 2025 | Rosbi M. | Segmentation of Outdoor Oil Palm Fruit Images for Ripeness Detection using YOLO Algorithm and Features Thresholding | Aip Conference Proceedings | [PDF](pdf/rosbi2025segmentation.pdf) | [DOI](https://doi.org/10.1063/5.0208643) |
 | 2025 | Said W.Z.W. | Optimization of Artificial Neural Networks using Genetic Algorithm for Palm Fruit Ripeness Classification | Journal of Advanced Research Design | [PDF](pdf/said2025optimization.pdf) | [DOI](https://doi.org/10.37934/ard.127.1.6783) |
@@ -506,9 +522,11 @@ Katalog ini memuat 925 kajian korpus `main6` yang PDF-nya tersedia, dari 925 kaj
 | 2024 | Kakisina S.E. | DETECTION AND SEQUENCE OF COLLECTING LOOSE OIL PALM FRUIT USING DEEP LEARNING TECHNIQUE | Iet Conference Proceedings | [PDF](pdf/kakisina2024detection.pdf) | [DOI](https://doi.org/10.1049/icp.2025.0302) |
 | 2024 | Naftali M.G. | Palm Oil Counter: State-of-the-Art Deep Learning Models for Detection and Counting in Plantations | IEEE Access | [PDF](pdf/naftali2024palm.pdf) | [DOI](https://doi.org/10.1109/access.2024.3419835) |
 | 2024 | Naghipour M. | YOLO-Based Oil Palm FFB Ripeness Detection | 5th International Conference on Electrical Communication and Computer Engineering Icecce 2024 | [PDF](pdf/naghipour2024yolo.pdf) | [DOI](https://doi.org/10.1109/icecce63537.2024.10823630) |
+| 2024 | Narendran R. | Loose fruit detection for autonomous loose fruit collector | Aip Conference Proceedings | [PDF](pdf/narendran2024loose.pdf) | [DOI](https://doi.org/10.1063/5.0229191) |
 | 2024 | Omar Z. | Outdoor oil palm fruit ripeness dataset | Data in Brief | [PDF](pdf/omar2024outdoor.pdf) | [DOI](https://doi.org/10.1016/j.dib.2024.110667) |
 | 2024 | Purba S.J. | Comparison of the Latest Version of Deep Learning YOLO Model in Automatically Detecting the Ripeness Level of Oil Palm Fruit in PTPN IV, North Sumatra, Indonesia | Proceedings 2024 International Conference on Information Technology and Computing Icitcom 2024 | [PDF](pdf/purba2024comparison.pdf) | [DOI](https://doi.org/10.1109/icitcom62788.2024.10762053) |
 | 2024 | Puttinaovarat S. | Oil Palm Bunch Ripeness Classification and Plantation Verification Platform: Leveraging Deep Learning and Geospatial Analysis and Visualization | ISPRS International Journal of Geo Information | [PDF](pdf/puttinaovarat2024oil.pdf) | [DOI](https://doi.org/10.3390/ijgi13050158) |
+| 2024 | Ramasenderan N. | Development of a YOLOv5-based system for real-time detection and classification of ripe and unripe oil palm fruits | Aip Conference Proceedings | [PDF](pdf/ramasenderan2024development.pdf) | [DOI](https://doi.org/10.1063/5.0229279) |
 | 2024 | Rosbi M. | Machine learning for automated oil palm fruit grading: The role of fuzzy C-means segmentation and textural features | Smart Agricultural Technology | [PDF](pdf/rosbi2024machine.pdf) | [DOI](https://doi.org/10.1016/j.atech.2024.100691) |
 | 2024 | Shiddiq M. | Multispectral imaging and deep learning for oil palm fruit bunch ripeness detection | Bulletin of Electrical Engineering and Informatics | [PDF](pdf/shiddiq2024multispectral.pdf) | [DOI](https://doi.org/10.11591/eei.v13i6.8120) |
 | 2024 | Shiddiq M. | Neural network with k-fold cross validation for oil palm fruit ripeness prediction | Telkomnika Telecommunication Computing Electronics and Control | [PDF](pdf/shiddiq2024neural.pdf) | [DOI](https://doi.org/10.12928/telkomnika.v22i1.24845) |
@@ -516,6 +534,7 @@ Katalog ini memuat 925 kajian korpus `main6` yang PDF-nya tersedia, dari 925 kaj
 | 2024 | Wang H.H. | Novel Feature Extraction for Oil Palm Bunches Classification | Journal of Advanced Research in Applied Sciences and Engineering Technology | [PDF](pdf/wang2024novel.pdf) | [DOI](https://doi.org/10.37934/araset.34.1.350360) |
 | 2024 | Zulkhoiri M.A. | Investigation of oil palm fruit bunch ripeness classification using machine learning classifiers | E3s Web of Conferences | [PDF](pdf/zulkhoiri2024investigation.pdf) | [DOI](https://doi.org/10.1051/e3sconf/202459502010) |
 | 2023 | Aji W.S. | Oil Palm USB (Unstripped Bunch) Detector Trained on Synthetic Images Generated by PGGAN | Journal of Robotics and Control Jrc | [PDF](pdf/aji2023oil.pdf) | [DOI](https://doi.org/10.18196/jrc.v4i5.19499) |
+| 2023 | Borman R.I. | Classification of maturity levels of palm fresh fruit bunches using the linear discriminant analysis algorithm | Aip Conference Proceedings | [PDF](pdf/borman2023classification.pdf) | [DOI](https://doi.org/10.1063/5.0126513) |
 | 2023 | Gunawan T.S. | Palm Fruit Ripeness Detection and Classification Using Various YOLOv8 Models | Icsima 2023 9th IEEE International Conference on Smart Instrumentation Measurement and Applications | [PDF](pdf/gunawan2023palm.pdf) | [DOI](https://doi.org/10.1109/icsima59853.2023.10373435) |
 | 2023 | Herman | DEEP LEARNING WITH AUXILIARY LEARNING ATTENTION MECHANISM FOR OIL PALM FRUIT IMAGE RIPENESS CLASSIFICATION | Icic Express Letters | [PDF](pdf/herman2023deep.pdf) | [DOI](https://doi.org/10.24507/icicel.17.12.1303) |
 | 2023 | Junior F.A. | Video based oil palm ripeness detection model using deep learning | Heliyon | [PDF](pdf/junior2023video.pdf) | [DOI](https://doi.org/10.1016/j.heliyon.2023.e13036) |
@@ -538,10 +557,13 @@ Katalog ini memuat 925 kajian korpus `main6` yang PDF-nya tersedia, dari 925 kaj
 | 2022 | Chen Z. | Detection of Oil Palm Fresh Fruit Bunches (FFBS) with Computer Vision Models | Proceedings 2022 International Conference on Mechanical Automation and Electrical Engineering Cmaee 2022 | [PDF](pdf/chen2022detection.pdf) | [DOI](https://doi.org/10.1109/cmaee58250.2022.00023) |
 | 2022 | Junos M.H. | Automatic detection of oil palm fruits from UAV images using an improved YOLO model | Visual Computer | [PDF](pdf/junos2022automatic.pdf) | [DOI](https://doi.org/10.1007/s00371-021-02116-3) |
 | 2022 | Kadir K. | Analysis Of Ground FFB Detection Via Real Sense Camera | 8th IEEE International Conference on Smart Instrumentation Measurement and Applications Icsima 2022 | [PDF](pdf/kadir2022analysis.pdf) | [DOI](https://doi.org/10.1109/icsima55652.2022.9929099) |
+| 2022 | Khamis N. | Comparison of Palm Oil Fresh Fruit Bunches (FFB) Ripeness Classification Technique using Deep Learning Method | Ascc 2022 2022 13th Asian Control Conference Proceedings | [PDF](pdf/khamis2022comparison.pdf) | [DOI](https://doi.org/10.23919/ascc56756.2022.9828345) |
 | 2022 | Lai J.W. | Real-Time Detection of Ripe Oil Palm Fresh Fruit Bunch Based on YOLOv4 | IEEE Access | [PDF](pdf/lai2022real.pdf) | [DOI](https://doi.org/10.1109/access.2022.3204762) |
 | 2022 | Mansour M.Y.M.A. | Object Detection Algorithms for Ripeness Classification of Oil Palm Fresh Fruit Bunch | International Journal of Technology | [PDF](pdf/mansour2022object.pdf) | [DOI](https://doi.org/10.14716/ijtech.v13i6.5932) |
 | 2022 | Robi S.N.A.B.M. | Image Detection and Classification of Oil Palm Fruit Bunches | 4th International Conference on Smart Sensors and Application Digitalization for Societal Well Being Icssa 2022 | [PDF](pdf/robi2022image.pdf) | [DOI](https://doi.org/10.1109/icssa54161.2022.9870945) |
 | 2022 | Shiddiq M. | Volume measurement of oil palm fresh fruit bunches using computer vision | Aip Conference Proceedings | [PDF](pdf/shiddiq2022volume.pdf) | [DOI](https://doi.org/10.1063/5.0108551) |
+| 2022 | Shiddiq M. | Wavelength selection of multispectral imaging for oil palm fresh fruit ripeness classification | Applied Optics | [PDF](pdf/shiddiq2022wavelength.pdf) | [DOI](https://doi.org/10.1364/ao.450384) |
+| 2022 | Suharjito | Effect of Pre-processing Dataset on Classification Performance of Deep Learning Model for Detection of Oil Palm Fruit Ripe | 9th International Conference on ICT for Smart Society Recover Together Recover Stronger and Smarter Smartization Governance and Collaboration Iciss 2022 Proceeding | [PDF](pdf/suharjito2022effect.pdf) | [DOI](https://doi.org/10.1109/iciss55894.2022.9915269) |
 | 2022 | Zolfagharnassab S. | Classification of Oil Palm Fresh Fruit Bunches Based on Their Maturity Using Thermal Imaging Technique | Agriculture Switzerland | [PDF](pdf/zolfagharnassab2022classification.pdf) | [DOI](https://doi.org/10.3390/agriculture12111779) |
 | 2021 | Bin Mat Seri A.D.I. | Development of Virescens Fresh Fruit Bunch Ripeness Prediction using LiDAR for Smart Agriculture | Tensymp 2021 2021 IEEE Region 10 Symposium | [PDF](pdf/bin2021development.pdf) | [DOI](https://doi.org/10.1109/tensymp52854.2021.9550981) |
 | 2021 | Cherie D. | Non-Destructive Evaluation of Oil Palm Fresh Fruit Bunch Quality Using Thermal Vision | Iop Conference Series Earth and Environmental Science | [PDF](pdf/cherie2021non.pdf) | [DOI](https://doi.org/10.1088/1755-1315/644/1/012024) |
@@ -596,10 +618,11 @@ Katalog ini memuat 925 kajian korpus `main6` yang PDF-nya tersedia, dari 925 kaj
 | 2013 | Makky M. | Development of an automatic grading machine for oil palm fresh fruits bunches (FFBs) based on machine vision | Computers and Electronics in Agriculture | [PDF](pdf/makky2013development.pdf) | [DOI](https://doi.org/10.1016/j.compag.2013.02.008) |
 | 2012 | Fadilah N. | Intelligent color vision system for ripeness classification of oil palm fresh fruit bunch | Sensors Switzerland | [PDF](pdf/fadilah2012intelligent.pdf) | [DOI](https://doi.org/10.3390/s121014179) |
 | 2012 | Fadilah N. | Oil palm fresh fruit bunch ripeness classification using artificial neural network | Icias 2012 2012 4th International Conference on Intelligent and Advanced Systems A Conference of World Engineering Science and Technology Congress Estcon Conference Proceedings | [PDF](pdf/fadilah2012oil.pdf) | [DOI](https://doi.org/10.1109/icias.2012.6306151) |
+| 2012 | Haron N.M.A.N. | White LED illumination for improving outdoor image analysis for palm oil fruit ripeness detection | 2012 International Conference on Advanced Computer Science and Information Systems Icacsis 2012 Proceedings | [PDF](pdf/haron2012white.pdf) |  |
 | 2012 | Hudzari R.M. | Simulation and modeling application in agricultural mechanization | Modelling and Simulation in Engineering | [PDF](pdf/hudzari2012simulation.pdf) | [DOI](https://doi.org/10.1155/2012/381239) |
 | 2012 | Mohamad F. | Exploiting suitable color model for ripeness identification | Proceedings of the 2012 International Conference on Image Processing Computer Vision and Pattern Recognition Ipcv 2012 | [PDF](pdf/mohamad2012exploiting.pdf) |  |
 
-## C4: Atribut kelas disertai pencacahan dari citra tunggal (39)
+## C4: Atribut kelas disertai pencacahan dari citra tunggal (44)
 
 | Tahun | Penulis pertama | Judul | Sumber | PDF | DOI |
 |---|---|---|---|---|---|
@@ -619,17 +642,22 @@ Katalog ini memuat 925 kajian korpus `main6` yang PDF-nya tersedia, dari 925 kaj
 | 2025 | Langpoklakpam B. | Automated pineapple detection, ripeness classification, and weight prediction using YOLOv8 and drone imagery | Journal of Food Measurement and Characterization | [PDF](pdf/langpoklakpam2025automated.pdf) | [DOI](https://doi.org/10.1007/s11694-025-03565-3) |
 | 2025 | Naseem M. | Advance Assessment and Counting of Ripe Cherry Tomato’s Via Yolo Model | Journal of Computing and Biomedical Informatics | [PDF](pdf/naseem2025advance.pdf) |  |
 | 2025 | Pisharody S.N. | Precise Tomato Ripeness Estimation and Yield Prediction using Transformer Based Segmentation-SegLoRA | Computers and Electronics in Agriculture | [PDF](pdf/pisharody2025precise.pdf) | [DOI](https://doi.org/10.1016/j.compag.2025.110172) |
+| 2025 | Prabhu A. | YOLO Papaya: Towards Identification of Maturity Stages of Papaya on Trees in Natural Environment | 2025 6th International Conference for Emerging Technology Incet 2025 | [PDF](pdf/prabhu2025yolo.pdf) | [DOI](https://doi.org/10.1109/incet64471.2025.11140383) |
+| 2025 | Rajapaksha R.M.P.U. | Coconut Bunch Intelligence System: Image -Based Maturity Classification and Nut Count Prediction | 4th International Conference on Image Processing and Robotics Iciprob 2026 | [PDF](pdf/rajapaksha2025coconut.pdf) | [DOI](https://doi.org/10.1109/iciprob69625.2026.11497814) |
+| 2025 | Sankar Sai Prasad P.S. | Deep learning based Mango Yield Prediction and Classification Enhancement using YOLOv11L and DenseNet121 Architecture | 2025 3rd International Conference on Sustainable Computing and Smart Systems Icscss 2025 | [PDF](pdf/sankar2025deep.pdf) | [DOI](https://doi.org/10.1109/icscss64956.2025.11500660) |
 | 2025 | Tronco M.L. | Estimation of fruit number in coffee trees by maturity level, based on color space weighting, using a new segmentation algorithm | IEEE Latin America Transactions | [PDF](pdf/tronco2025estimation.pdf) | [DOI](https://doi.org/10.1109/tla.2025.11072497) |
 | 2025 | Zhai M. | Deriving Early Citrus Fruit Yield Estimation by Combining Multiple Growing Period Data and Improved YOLOv8 Modeling | Sensors | [PDF](pdf/zhai2025deriving.pdf) | [DOI](https://doi.org/10.3390/s25154718) |
 | 2024 | Balaji Prabhu B.V. | ARIA: Augmented Reality and Artificial Intelligence enabled mobile application for Yield and grade prediction of tomato crops | Procedia Computer Science | [PDF](pdf/balaji2024aria.pdf) | [DOI](https://doi.org/10.1016/j.procs.2024.04.254) |
 | 2024 | Deng B. | Detection, counting, and maturity assessment of blueberries in canopy images using YOLOv8 and YOLOv9 | Smart Agricultural Technology | [PDF](pdf/deng2024detection.pdf) | [DOI](https://doi.org/10.1016/j.atech.2024.100620) |
 | 2024 | Eron F. | Computer Vision-Aided Intelligent Monitoring of Coffee: Towards Sustainable Coffee Production | Scientia Horticulturae | [PDF](pdf/eron2024computer.pdf) | [DOI](https://doi.org/10.1016/j.scienta.2024.112847) |
 | 2024 | Paul A. | Smart solutions for capsicum Harvesting: Unleashing the power of YOLO for Detection, Segmentation, growth stage Classification, Counting, and real-time mobile identification | Computers and Electronics in Agriculture | [PDF](pdf/paul2024smart.pdf) | [DOI](https://doi.org/10.1016/j.compag.2024.108832) |
+| 2024 | Priyanka V. | Deep learning based object detection and counting in tomato field | Aip Conference Proceedings | [PDF](pdf/priyanka2024deep.pdf) | [DOI](https://doi.org/10.1063/5.0182358) |
 | 2024 | Quach L.D. | Tomato Health Monitoring System: Tomato Classification, Detection, and Counting System Based on YOLOv8 Model With Explainable MobileNet Models Using Grad-CAM++ | IEEE Access | [PDF](pdf/quach2024tomato.pdf) | [DOI](https://doi.org/10.1109/access.2024.3351805) |
 | 2024 | Sanya R. | Coffee and cashew nut dataset: A dataset for detection, classification, and yield estimation for machine learning applications | Data in Brief | [PDF](pdf/sanya2024coffee.pdf) | [DOI](https://doi.org/10.1016/j.dib.2023.109952) |
 | 2024 | Tamrakar N. | Lightweight Improved YOLOv5s-CGhostnet for Detection of Strawberry Maturity Levels and Counting | Agriengineering | [PDF](pdf/tamrakar2024lightweight.pdf) | [DOI](https://doi.org/10.3390/agriengineering6020055) |
 | 2024 | Wei C. | Apple image recognition model based on optimized sYOLOv5 network with small object detection | ACM International Conference Proceeding Series | [PDF](pdf/wei2024apple.pdf) | [DOI](https://doi.org/10.1145/3673277.3673371) |
 | 2024 | Yan Z. | An Integrated Target Recognition Method Based on Improved Faster-RCNN for Apple Detection, Counting, Localization, and Quality Estimation | 2024 IEEE 4th International Conference on Power Electronics and Computer Applications Icpeca 2024 | [PDF](pdf/yan2024integrated.pdf) | [DOI](https://doi.org/10.1109/icpeca60615.2024.10471151) |
+| 2024 | Zhai X. | Detection of maturity and counting of blueberry fruits based on attention mechanism and bi-directional feature pyramid network | Journal of Food Measurement and Characterization | [PDF](pdf/zhai2024detection.pdf) | [DOI](https://doi.org/10.1007/s11694-024-02640-5) |
 | 2024 | Zhang J. | Open-Source High-Throughput Phenotyping for Blueberry Yield and Maturity Prediction Across Environments: Neural Network Model and Labeled Dataset for Breeders | Horticulturae | [PDF](pdf/zhang2024open.pdf) | [DOI](https://doi.org/10.3390/horticulturae10121332) |
 | 2023 | Li P. | Tomato Maturity Detection and Counting Model Based on MHSA-YOLOv8 | Sensors | [PDF](pdf/li2023tomato.pdf) | [DOI](https://doi.org/10.3390/s23156701) |
 | 2023 | MacEachern C.B. | Detection of fruit maturity stage and yield estimation in wild blueberry using deep learning convolutional neural networks | Smart Agricultural Technology | [PDF](pdf/maceachern2023detection.pdf) | [DOI](https://doi.org/10.1016/j.atech.2022.100099) |
@@ -643,7 +671,7 @@ Katalog ini memuat 925 kajian korpus `main6` yang PDF-nya tersedia, dari 925 kaj
 | 2017 | Lal S. | Identification and counting of mature apple fruit based on BP feed forward neural network | Proceedings of 2017 3rd IEEE International Conference on Sensing Signal Processing and Security Icsss 2017 | [PDF](pdf/lal2017identification.pdf) | [DOI](https://doi.org/10.1109/ssps.2017.8071621) |
 | 2017 | Ramos P.J. | Automatic fruit count on coffee branches using computer vision | Computers and Electronics in Agriculture | [PDF](pdf/ramos2017automatic.pdf) | [DOI](https://doi.org/10.1016/j.compag.2017.03.010) |
 
-## C5: Deteksi, lokalisasi, atau pengukuran buah dengan depth, 3D, atau modalitas non-RGB (111)
+## C5: Deteksi, lokalisasi, atau pengukuran buah dengan depth, 3D, atau modalitas non-RGB (113)
 
 | Tahun | Penulis pertama | Judul | Sumber | PDF | DOI |
 |---|---|---|---|---|---|
@@ -688,6 +716,7 @@ Katalog ini memuat 925 kajian korpus `main6` yang PDF-nya tersedia, dari 925 kaj
 | 2024 | Li Y. | Recognition and Positioning of Strawberries Based on Improved YOLOv7 and RGB-D Sensing | Agriculture Switzerland | [PDF](pdf/li2024recognition.pdf) | [DOI](https://doi.org/10.3390/agriculture14040624) |
 | 2024 | Liu J. | New Progress in Intelligent Picking: Online Detection of Apple Maturity and Fruit Diameter Based on Machine Vision | Agronomy | [PDF](pdf/liu2024new.pdf) | [DOI](https://doi.org/10.3390/agronomy14040721) |
 | 2024 | Liu T. | FF3D: A Rapid and Accurate 3D Fruit Detector for Robotic Harvesting | Sensors | [PDF](pdf/liu2024ff3d.pdf) | [DOI](https://doi.org/10.3390/s24123858) |
+| 2024 | Liu X. | Performance evaluation of newly released cameras for fruit detection and localization in complex kiwifruit orchard environments | Journal of Field Robotics | [PDF](pdf/liu2024performance.pdf) | [DOI](https://doi.org/10.1002/rob.22297) |
 | 2024 | Neupane C. | Developing Machine Vision in Tree-Fruit Applications: Fruit Count, Fruit Size and Branch Avoidance in Automated Harvesting | Sensors | [PDF](pdf/neupane2024developing.pdf) | [DOI](https://doi.org/10.3390/s24175593) |
 | 2024 | Sapkota R. | Immature Green Apple Detection and Sizing in Commercial Orchards Using YOLOv8 and Shape Fitting Techniques | IEEE Access | [PDF](pdf/sapkota2024immature.pdf) | [DOI](https://doi.org/10.1109/access.2024.3378261) |
 | 2024 | Simini A. | Populating Digital Orchards: Evaluation of a 3D Positioning Algorithm for Semi-Automated Data Collection and Spawning | 2024 IEEE International Workshop on Metrology for Agriculture and Forestry Metroagrifor 2024 Proceedings | [PDF](pdf/simini2024populating.pdf) | [DOI](https://doi.org/10.1109/metroagrifor63043.2024.10948798) |
@@ -709,6 +738,7 @@ Katalog ini memuat 925 kajian korpus `main6` yang PDF-nya tersedia, dari 925 kaj
 | 2023 | Tsoulias N. | In-situ fruit analysis by means of LiDAR 3D point cloud of normalized difference vegetation index (NDVI) | Computers and Electronics in Agriculture | [PDF](pdf/tsoulias2023situ.pdf) | [DOI](https://doi.org/10.1016/j.compag.2022.107611) |
 | 2023 | Wang L. | Real-time Fruit Detection Method Based on RGB-D Image Fusion | Proceedings 2023 10th International Conference on Dependable Systems and their Applications Dsa 2023 | [PDF](pdf/wang2023real.pdf) | [DOI](https://doi.org/10.1109/dsa59317.2023.00028) |
 | 2023 | Xie F. | Enhancing Outdoor Fruit Localization Accuracy: A Stereo Network Approach with Parallax Attention | Proceedings 2023 38th Youth Academic Annual Conference of Chinese Association of Automation Yac 2023 | [PDF](pdf/xie2023enhancing.pdf) | [DOI](https://doi.org/10.1109/yac59482.2023.10401448) |
+| 2023 | Yang Y. | Detection of multi-size peach in orchard using RGB-D camera combined with an improved DEtection Transformer model | Intelligent Data Analysis | [PDF](pdf/yang2023detection.pdf) | [DOI](https://doi.org/10.3233/ida-220449) |
 | 2022 | Ge L. | Three dimensional apple tree organs classification and yield estimation algorithm based on multi-features fusion and support vector machine | Information Processing in Agriculture | [PDF](pdf/ge2022three.pdf) | [DOI](https://doi.org/10.1016/j.inpa.2021.04.011) |
 | 2022 | Gong L. | Robotic harvesting of the occluded fruits with a precise shape and position reconstruction approach | Journal of Field Robotics | [PDF](pdf/gong2022robotic.pdf) | [DOI](https://doi.org/10.1002/rob.22041) |
 | 2022 | Günen M.A. | Fruit Detection from Apple Orchard Using Point Cloud Data | El Cezeri Journal of Science and Engineering | [PDF](pdf/gunen2022fruit.pdf) | [DOI](https://doi.org/10.31202/ecjse.962269) |
@@ -759,7 +789,7 @@ Katalog ini memuat 925 kajian korpus `main6` yang PDF-nya tersedia, dari 925 kaj
 | 2015 | Nakaguro Y. | Volumetric 3D Reconstruction and parametric shape modeling from RGB-D Sequences | Lecture Notes in Computer Science | [PDF](pdf/nakaguro2015volumetric.pdf) | [DOI](https://doi.org/10.1007/978-3-319-23231-7_45) |
 | 2013 | Hung C. | Orchard fruit segmentation using multi-spectral feature learning | IEEE International Conference on Intelligent Robots and Systems | [PDF](pdf/hung2013orchard.pdf) | [DOI](https://doi.org/10.1109/iros.2013.6697125) |
 
-## R: Tinjauan terdahulu (119)
+## R: Tinjauan terdahulu (121)
 
 | Tahun | Penulis pertama | Judul | Sumber | PDF | DOI |
 |---|---|---|---|---|---|
@@ -782,6 +812,7 @@ Katalog ini memuat 925 kajian korpus `main6` yang PDF-nya tersedia, dari 925 kaj
 | 2026 | Parrales-Bravo F. | Bridging Two Worlds: Sensor Technologies and AI for Fruit Detection in Latin America and Beyond: A Scoping Review | Computers | [PDF](pdf/parralesbravo2026bridging.pdf) | [DOI](https://doi.org/10.3390/computers15080518) |
 | 2026 | Pugazhendi P. | Advances in agricultural fruit detection using you only look once (YOLO) algorithm: A review | Smart Agricultural Technology | [PDF](pdf/pugazhendi2026advances.pdf) | [DOI](https://doi.org/10.1016/j.atech.2026.101896) |
 | 2026 | Rong Z. | Research progress on precision orchard yield estimation based on multi-source information perception sensors | Frontiers in Plant Science | [PDF](pdf/rong2026research.pdf) | [DOI](https://doi.org/10.3389/fpls.2026.1759956) |
+| 2026 | Subramanian G. | Advances and Prospects of Artificial Intelligence in Fruit Production Systems: A Comprehensive Review | Applied Fruit Science | [PDF](pdf/subramanian2026advances.pdf) | [DOI](https://doi.org/10.1007/s10341-026-01983-1) |
 | 2026 | Syahputra W.N.H. | Deep Learning for Ripeness Grading of Oil Palm Fresh Fruit Bunches: A Comprehensive Review of Convolutional Neural Network Approaches | Trends in Sciences | [PDF](pdf/syahputra2026deep.pdf) | [DOI](https://doi.org/10.48048/tis.2026.13227) |
 | 2026 | Tan R. | Review on tomato target recognition technology based on deep learning | Journal of Chinese Agricultural Mechanization | [PDF](pdf/tan2026review.pdf) | [DOI](https://doi.org/10.13733/j.jcam.issn.2095-5553.2026.07.028) |
 | 2026 | Wang D. | Toward robust in-field fruit quality evaluation: A critical review of emerging nondestructive technologies and devices | Food Research International | [PDF](pdf/wang2026robust.pdf) | [DOI](https://doi.org/10.1016/j.foodres.2025.118058) |
@@ -815,6 +846,7 @@ Katalog ini memuat 925 kajian korpus `main6` yang PDF-nya tersedia, dari 925 kaj
 | 2025 | Xiao X. | Key Technologies for Machine Vision for Picking Robots: Review and Benchmarking | Machine Intelligence Research | [PDF](pdf/xiao2025key.pdf) | [DOI](https://doi.org/10.1007/s11633-024-1517-1) |
 | 2025 | Yang X. | Research progress on binocular stereo vision technology and its applications in smart agriculture | Nongye Gongcheng Xuebao Transactions of the Chinese Society of Agricultural Engineering | [PDF](pdf/yang2025research.pdf) | [DOI](https://doi.org/10.11975/j.issn.1002-6819.202410177) |
 | 2025 | Yuchao X. | Review on lightweight deep learning networks for object detection in crops | Journal of Chinese Agricultural Mechanization | [PDF](pdf/yuchao2025review.pdf) | [DOI](https://doi.org/10.13733/j.jcam.issn.2095-5553.2025.03.038) |
+| 2025 | Zhou X. | A review of fruit ripeness recognition methods based on deep learning | Cyber Physical Systems | [PDF](pdf/zhou2025review.pdf) | [DOI](https://doi.org/10.1080/23335777.2025.2467639) |
 | 2024 | Anand R. | Fruit Counting and Analysis Using Artificial Intelligence Approaches | Artificial Intelligence Techniques in Smart Agriculture | [PDF](pdf/anand2024fruit.pdf) | [DOI](https://doi.org/10.1007/978-981-97-5878-4_7) |
 | 2024 | Azizi A. | Image processing and artificial intelligence for apple detection and localization: A comprehensive review | Computer Science Review | [PDF](pdf/azizi2024image.pdf) | [DOI](https://doi.org/10.1016/j.cosrev.2024.100690) |
 | 2024 | Chen M. | Orchard-Wide Visual Perception and Autonomous Operation of Fruit Picking Robots: A Review | Smart Agriculture | [PDF](pdf/chen2024orchard.pdf) | [DOI](https://doi.org/10.12133/j.smartag.sa202405022) |

@@ -2,7 +2,7 @@
 \begin{footnotesize}
 \setlength{\tabcolsep}{3pt}
 \begin{longtable}{@{}L{2.5cm}L{1.3cm}L{1.6cm}L{1.4cm}L{2.2cm}L{0.9cm}L{1.5cm}L{\dimexpr\linewidth-11.4cm-14\tabcolsep\relax}@{}}
-\caption{Detailed coding records of the 253 multi-observation studies.}\label{tab:c1matrix}\\
+\caption{Detailed coding records of the 256 multi-observation studies.}\label{tab:c1matrix}\\
 \toprule
 Study & Crop & Platform & Acquisition & Association mechanism & Per-class counts & Metric types & Main finding\\
 \midrule
@@ -106,6 +106,7 @@ Study & Crop & Platform & Acquisition & Association mechanism & Per-class counts
 \citet{arlotta2023ekf} & Grape & Ground vehicle or robot & Video & Tracking + geometric & No & None & For table grapes, EKF multi-object tracking with robot motion and RGB-D was tested in simulator and laboratory. \\
 \citet{ciarfuglia2023weakly} & Grape & Handheld & Video & Appearance + tracking + geometric & No & Count, identity, detection & On a video with 31 grape bunches, the SfM tracker reached MOTA 55.756 and 9\% count error; DeepSORT reached 50.624 and 26\%. \\
 \citet{daud2023detection} & Oil palm & Handheld & Video & Temporal tracking & No & Detection & For loose oil-palm fruits, trees were tracked across frames and the per-tree count was the most frequent count over n frames. \\
+\citet{devanna2023automated} & Grape & Ground vehicle or robot & Video & Geometric or 3D association & No & Count &  \\
 \citet{dong2023three} & Apple & UAV & 3D scan & Geometric or 3D association & No & Count & Apples in UAV multi-view images were reconstructed by structure from motion and counted as 3D instances; against manual counts, R2 was 0.84 to 0.99 and WMAPE 3.41\% to 12.75\%. \\
 \citet{genemola2023video} & Apple & Ground vehicle or robot & Video & Appearance + tracking & No & Count, identity & For apples, ByteTrack (HOTA 68.9\%) was compared with SORT and DeepSORT; MAPE was 7.47\% one week before harvest. \\
 \citet{gremes2023system} & Citrus & Handheld & Video & Temporal tracking & No & Count, identity, detection & YOLOv4 with centroid tracking and the Dlib tracker counted 204 green oranges of 208 visible; without the tracker, 215 (25 double counts). \\
@@ -256,6 +257,7 @@ Study & Crop & Platform & Acquisition & Association mechanism & Per-class counts
 \citet{sandi2026implementation} & Pineapple & Not stated & Discrete views & Geometric or 3D association & No & Count, detection &  \\
 \citet{santos2026multi} & Citrus & Not stated & Video & Tracking + geometric + learned & No & Count, identity & On seven MOrangeT sequences, HOTA was 47.46\% and the count 978 against 879 annotated fruits (11.26\% error), not exceeding earlier work. \\
 \citet{si2026citrus} & Citrus & Handheld & Video & Appearance + tracking & No & Count, identity, detection & The study used single-tree citrus, 360-degree rotation video and DeepSORT. \\
+\citet{subasinghe2026cocosense} & Coconut & UAV & Discrete views & No association & No & Count, detection &  \\
 \citet{szolc2026vision} & Tomato & UAV & Discrete views & Geometric or 3D association & No & Count & In simulated UAV missions, tomato, pepper, and eggplant fruit were counted from both sides of each bed and merged by position; the mean fruit-count score was 49.88 of 50 over 500 missions. \\
 \citet{tu2026passion} & Passion fruit & Not stated & Video & Appearance + tracking & No & Count, identity, detection & BoT-SORT reached HOTA 62.4\% and MOTA 68.4\%; region-based counting reached 92.8\% mean accuracy, 8.8 and 29.9 points above line and ID-accumulation methods. \\
 \citet{wang2026uav} & Apple & UAV, Laboratory & 3D scan & Tracking + geometric & No & Identity & Grounded-SAM2 in flight mode A reached MOTSA 34.84\% and sMOTSA 14.95\%; 2,729 apples in one row were reconstructed (diameter RMSE 1.85 cm). \\
@@ -264,6 +266,7 @@ Study & Crop & Platform & Acquisition & Association mechanism & Per-class counts
 \citet{woo2026geometry} & Grape & Handheld & Video & Geometric or 3D association & No & Count, detection & For grapes, multi-view tracks with epipolar constraints and no appearance descriptors reached F1 of 78.7--88.5\% on 30 bunches. \\
 \citet{xing2026lightweight} & Tomato & Ground vehicle or robot & Video & Appearance + tracking & Yes & Count, identity, detection & For cherry tomatoes with a robot, multi-view compensation reduced counting error by 95.6\%, and counting accuracy was 95.2\%. \\
 \citet{yang2026real} & Grape & Ground vehicle or robot & Video & Geometric or 3D association & No & Count & For grapes, semantic ORB-SLAM3 with DBSCAN was applied in dynamic environments. \\
+\citet{yang2026yolo} & Blueberry & Handheld & Discrete views & Statistical correction & No & Count, detection &  \\
 \citet{yokin20263d} & Grape & Ground vehicle or robot & 3D scan & Geometric or 3D association & No & Count, detection & NeRF from posed multi-view images fitted berries as RANSAC spheres; count MAE was 0.50 berries (10 bunches), segmentation AP 92.1\% (52 bunches). \\
 \citet{yoshida2026cross} & Grape & Handheld & Revisits & Geometric or 3D association & No & Identity, detection & For grapes across days, branch-based 3D alignment (SfM and SIFT) with spatial proximity association was used. \\
 \citet{zhao2026two} & Apple & Handheld & 3D scan & Geometric or 3D association & No & Count & NeRF tuned with 2D masks was applied to synthetic fruit and soybean for 3D segmentation, not primarily counting. \\

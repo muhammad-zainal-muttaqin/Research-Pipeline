@@ -44,10 +44,9 @@ mengikuti PRISMA 2020 sejauh butirnya berlaku untuk tinjauan pemetaan
 | Lolos tahap abstrak, dicari teks lengkapnya (Scopus) | 1.013 |
 | Rekaman metode lain (Liu dan Ampatzidis 2026; empat kajian dari daftar pustaka), dicari teks lengkapnya | 5 |
 | Teks lengkap tidak diperoleh (tidak ada `pdf/<kunci>.pdf`) | 15 |
-| Teks lengkap diperoleh, menunggu keputusan peninjau | 40 |
-| Dinilai dari teks lengkap (958 Scopus dan 5 metode lain) | 963 |
-| Dikeluarkan pada tahap teks lengkap (E1 2, E2 10, E3 2, E5 21, E8 3) | 38 |
-| Total masuk peta (920 Scopus dan 5 metode lain) | 925 |
+| Dinilai dari teks lengkap (998 Scopus dan 5 metode lain) | 1.003 |
+| Dikeluarkan pada tahap teks lengkap (E1 2, E2 12, E3 2, E5 26, E8 4) | 46 |
+| Total masuk peta (952 Scopus dan 5 metode lain) | 957 |
 
 Tahap teks lengkap (18 November 2026, ditambah 325 PDF baru pada 20 November 2026, 3 PDF baru pada 21 November 2026, 123 PDF baru pada 23 November 2026, 10 PDF baru pada 24 November 2026, 20 PDF baru pada 27 November 2026, dan 40 PDF baru pada 29 November 2026): korpus dibatasi pada kajian yang PDF-nya
 ada di `pdf/`. Keputusan per kajian ada di `topik/penyaringan/teks_lengkap.txt`.
@@ -58,13 +57,14 @@ tercatat di `verifikasi/log_perubahan.csv` sebagai "AI, belum disetujui
 peninjau" sampai peninjau menyetujuinya. Keputusan untuk 325 PDF yang
 ditambahkan pada 20 November 2026, 3 PDF yang ditambahkan pada 21 November
 2026, 123 PDF yang ditambahkan pada 23 November 2026, 6 PDF yang ditambahkan
-pada 24 November 2026, dan 20 PDF yang ditambahkan pada 27 November 2026 disetujui
-peninjau pada hari yang sama.
+pada 24 November 2026, 20 PDF yang ditambahkan pada 27 November 2026, dan 40 PDF
+yang ditambahkan pada 29 November 2026 disetujui peninjau pada hari yang sama.
 E8 hanya dipakai pada tahap teks lengkap: laporan kedua dari kajian yang sudah
 masuk lewat laporan lain (bab buku Parico dkk. 2023, sama dengan artikel
 *Sensors* 2021; PDF rekaman konferensi Silwal dkk. 2015, berisi artikel
 *Trans. ASABE* 2016 yang tercatat sendiri; makalah konferensi Chowdhury dkk.
-2024, yang ke-14 nilai YOLOv6-nya sama persis dengan Chowdhury dkk. 2025).
+2024, yang ke-14 nilai YOLOv6-nya sama persis dengan Chowdhury dkk. 2025; Le dkk.
+2026, yang model, data, dan hasil hitungnya sama dengan Samya dkk. 2025).
 Kajiannya dihitung sekali.
 
 Alasan eksklusi tahap kelayakan: E1 bukan buah pada tanaman (23), E2 hanya
@@ -77,12 +77,12 @@ Kode yang sama dipakai pada tahap teks lengkap.
 
 | Kode | Arti | Jumlah |
 |---|---|---:|
-| C1 | Metode yang menggabungkan beberapa pengamatan buah yang sama (video, beberapa pandang, pindaian berulang) | 253 |
-| C2 | Pencacahan atau estimasi hasil dari satu pandang | 162 |
-| C3 | Pencitraan TBS kelapa sawit, termasuk grading di pabrik dan brondolan | 154 |
-| C4 | Atribut kelas disertai pencacahan dari citra tunggal | 39 |
-| C5 | Deteksi, lokalisasi, atau pengukuran buah dengan depth, 3D, atau modalitas non-RGB | 111 |
-| R | Tinjauan terdahulu | 119 |
+| C1 | Metode yang menggabungkan beberapa pengamatan buah yang sama (video, beberapa pandang, pindaian berulang) | 256 |
+| C2 | Pencacahan atau estimasi hasil dari satu pandang | 171 |
+| C3 | Pencitraan TBS kelapa sawit, termasuk grading di pabrik dan brondolan | 165 |
+| C4 | Atribut kelas disertai pencacahan dari citra tunggal | 44 |
+| C5 | Deteksi, lokalisasi, atau pengukuran buah dengan depth, 3D, atau modalitas non-RGB | 113 |
+| R | Tinjauan terdahulu | 121 |
 | T | Metode yang dapat dipindahkan dari luar pertanian, termasuk model deteksi, segmentasi, dan estimasi kedalaman umum yang menjadi dasar pipeline | 87 |
 
 Dua aturan berlaku saat menetapkan kode (keputusan Fatma, 5 Oktober 2026):

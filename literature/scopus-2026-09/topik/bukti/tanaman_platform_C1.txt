@@ -254,3 +254,6 @@ zhang2024counting	tomato	ground vehicle/robot	857-862; 928-936
 lou2024online	citrus	fixed camera	208-229
 xia2023lightweight	citrus	handheld/smartphone	138-142
 sandi2026implementation	pineapple	not stated	204–235; 380–387
+yang2026yolo	blueberry	handheld/smartphone	276-280
+subasinghe2026cocosense	coconut	UAV	360-374
+devanna2023automated	grape	ground vehicle/robot	60-72

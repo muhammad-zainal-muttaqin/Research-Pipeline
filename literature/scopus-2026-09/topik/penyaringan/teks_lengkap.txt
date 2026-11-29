@@ -960,3 +960,43 @@
 920	C1	# mejiashernandez2026automated
 3763	C5	# xu2022citrus
 912	C1	# sandi2026implementation
+885	C1	# yang2026yolo
+80	C1	# subasinghe2026cocosense
+1135	C1	# devanna2023automated
+1064	C4	# priyanka2024deep
+909	X E8	# le2026ghost
+1069	X E5	# aral2024tree
+1086	X E5	# sugiyama2024improving
+916	X E5	# shrawne2026improving
+1199	X E5	# maheswari2022yield
+2556	X E5	# choudhary2025innovative
+76	X E2	# liu2026fruit
+3290	X E2	# shao2024feasibility
+1022	C2	# samya2025real
+1001	C2	# aggarwal2025agriculture
+874	C2	# he2026walnut
+275	C2	# lv2024ldc
+1287	C2	# mai2019density
+1098	C2	# mai2024cmcnet
+902	C2	# pichhika2026tree
+907	C2	# pobleteecheverria2026deep
+63	C2	# qu2026per
+1048	C4	# zhai2024detection
+2555	C4	# prabhu2025yolo
+989	C4	# rajapaksha2025coconut
+997	C4	# sankar2025deep
+3309	C5	# liu2024performance
+3461	C5	# yang2023detection
+4793	R	# subramanian2026advances
+5089	R	# zhou2025review
+1559	C3	# jailani2025concatenated
+1555	C3	# nor2025evaluating
+1585	C3	# nuwara2025improving
+1575	C3	# harjanto2025lightweight
+1639	C3	# narendran2024loose
+1635	C3	# ramasenderan2024development
+1766	C3	# borman2023classification
+1879	C3	# khamis2022comparison
+1858	C3	# shiddiq2022wavelength
+1893	C3	# suharjito2022effect
+2459	C3	# haron2012white
