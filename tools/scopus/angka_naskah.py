@@ -262,7 +262,8 @@ def main():
         plat["tidak disebut" if not p else ("lebih dari satu" if len(p) > 1 else p[0])] += 1
     tulis("- Platform (satu kategori per kajian): " + ", ".join(f"{k} {v}" for k, v in plat.most_common()))
     for k, nama in [("tidak disebut", "PlatNone"), ("ground vehicle/robot", "PlatGround"), ("UAV", "PlatUav"),
-                    ("handheld/smartphone", "PlatHand"), ("lebih dari satu", "PlatSeveral"), ("conveyor/lab", "PlatLab")]:
+                    ("handheld/smartphone", "PlatHand"), ("lebih dari satu", "PlatSeveral"), ("conveyor/lab", "PlatLab"),
+                    ("fixed camera", "PlatFixed")]:
         m(f"n{nama}", plat[k])
     mod = Counter(k for r in met for k in r["modalitas"].split(";"))
     tulis("- Modalitas (kemunculan): " + ", ".join(f"{k} {v}" for k, v in mod.most_common()))
