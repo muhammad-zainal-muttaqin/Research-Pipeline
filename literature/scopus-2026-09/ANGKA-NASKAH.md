@@ -8,15 +8,15 @@ Dibuat `tools/scopus/angka_naskah.py`; jangan disunting tangan. Teks naskah mema
 - Dibuang menurut tipe dokumen 166; judul disaring 5,723; dikeluarkan di tahap judul 4,578
 - Dinilai kelayakannya dari judul dan abstrak 1,145 (dengan abstrak 891; judul dan sumber saja 254)
 - Dikeluarkan di tahap kelayakan abstrak 132: E1 23, E2 18, E3 25, E4 1, E5 60, E6 4, E7 1
-- Laporan dicari teks lengkapnya 1013; tidak diperoleh 15 (C1 1, C2 5, C3 4, C4 0, C5 4, R 1, T 0)
+- Laporan dicari teks lengkapnya 1013; tidak diperoleh 13 (C1 1, C2 4, C3 4, C4 0, C5 4, R 0, T 0)
 - PDF ada, menunggu penilaian teks lengkap 0 (C1 0, C2 0, C3 0, C4 0, C5 0, R 0, T 0)
-- Dinilai dari teks lengkap 998; dikeluarkan 46: E1 2, E2 12, E3 2, E5 26, E8 4
-- Masuk dari Scopus 952: C1 255, C2 169, C3 165, C4 44, C5 112, R 120, T 87
+- Dinilai dari teks lengkap 1000; dikeluarkan 47: E1 2, E2 12, E3 2, E5 27, E8 4
+- Masuk dari Scopus 953: C1 255, C2 169, C3 165, C4 44, C5 112, R 121, T 87
 - Metode lain 5, teks lengkap diperoleh 5: liu2026shaping (R), payne2014estimating (C2), apoloapolo2020deep (C1), choi2015machine (C5), kwon2024enhancing (C2)
-- Total kajian masuk 957
-- Kajian per tahun: 2012: 9, 2013: 12, 2014: 12, 2015: 16, 2016: 20, 2017: 25, 2018: 28, 2019: 38, 2020: 65, 2021: 70, 2022: 85, 2023: 114, 2024: 152, 2025: 182, 2026: 128, 2027: 1
+- Total kajian masuk 958
+- Kajian per tahun: 2012: 9, 2013: 12, 2014: 12, 2015: 16, 2016: 21, 2017: 25, 2018: 28, 2019: 38, 2020: 65, 2021: 70, 2022: 85, 2023: 114, 2024: 152, 2025: 182, 2026: 128, 2027: 1
 - Multi-pengamatan per tahun: 2012: 2, 2013: 2, 2014: 4, 2015: 1, 2016: 3, 2017: 3, 2018: 4, 2019: 9, 2020: 16, 2021: 19, 2022: 21, 2023: 33, 2024: 43, 2025: 58, 2026: 38
-- Dengan abstrak 752 dari 957; PDF teks lengkap 957 (teks terekstrak 957); multi-pengamatan dengan PDF 256 dari 256
+- Dengan abstrak 752 dari 958; PDF teks lengkap 958 (teks terekstrak 958); multi-pengamatan dengan PDF 256 dari 256
 - Peta istilah: 43 istilah, 307 tautan; istilah identitas 24-36 kajian; detection 582; counting 404
 
 ## Seksi 3: kajian multi-pengamatan
@@ -74,7 +74,7 @@ Dibuat `tools/scopus/angka_naskah.py`; jangan disunting tangan. Teks naskah mema
 
 ## Seksi 9: tinjauan terdahulu dan metode luar pertanian
 
-- Tinjauan terdahulu 120 (+ 1 metode lain); metode luar pertanian 87
+- Tinjauan terdahulu 121 (+ 1 metode lain); metode luar pertanian 87
 
 ## Pemeriksaan ulang tahap judul
 

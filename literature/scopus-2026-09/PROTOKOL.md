@@ -44,10 +44,9 @@ mengikuti PRISMA 2020 sejauh butirnya berlaku untuk tinjauan pemetaan
 | Lolos tahap abstrak, dicari teks lengkapnya (Scopus) | 1.013 |
 | Rekaman metode lain (Liu dan Ampatzidis 2026; empat kajian dari daftar pustaka), dicari teks lengkapnya | 5 |
 | Teks lengkap tidak diperoleh (tidak ada `pdf/<kunci>.pdf`) | 13 |
-| Teks lengkap diperoleh, menunggu keputusan peninjau | 2 |
-| Dinilai dari teks lengkap (998 Scopus dan 5 metode lain) | 1.003 |
-| Dikeluarkan pada tahap teks lengkap (E1 2, E2 12, E3 2, E5 26, E8 4) | 46 |
-| Total masuk peta (952 Scopus dan 5 metode lain) | 957 |
+| Dinilai dari teks lengkap (1.000 Scopus dan 5 metode lain) | 1.005 |
+| Dikeluarkan pada tahap teks lengkap (E1 2, E2 12, E3 2, E5 27, E8 4) | 47 |
+| Total masuk peta (953 Scopus dan 5 metode lain) | 958 |
 
 Tahap teks lengkap (18 November 2026, ditambah 325 PDF baru pada 20 November 2026, 3 PDF baru pada 21 November 2026, 123 PDF baru pada 23 November 2026, 10 PDF baru pada 24 November 2026, 20 PDF baru pada 27 November 2026, dan 42 PDF baru pada 29 November 2026): korpus dibatasi pada kajian yang PDF-nya
 ada di `pdf/`. Keputusan per kajian ada di `topik/penyaringan/teks_lengkap.txt`.
@@ -58,7 +57,7 @@ tercatat di `verifikasi/log_perubahan.csv` sebagai "AI, belum disetujui
 peninjau" sampai peninjau menyetujuinya. Keputusan untuk 325 PDF yang
 ditambahkan pada 20 November 2026, 3 PDF yang ditambahkan pada 21 November
 2026, 123 PDF yang ditambahkan pada 23 November 2026, 6 PDF yang ditambahkan
-pada 24 November 2026, 20 PDF yang ditambahkan pada 27 November 2026, dan 40 PDF
+pada 24 November 2026, 20 PDF yang ditambahkan pada 27 November 2026, dan 42 PDF
 yang ditambahkan pada 29 November 2026 disetujui peninjau pada hari yang sama.
 E8 hanya dipakai pada tahap teks lengkap: laporan kedua dari kajian yang sudah
 masuk lewat laporan lain (bab buku Parico dkk. 2023, sama dengan artikel
@@ -83,7 +82,7 @@ Kode yang sama dipakai pada tahap teks lengkap.
 | C3 | Pencitraan TBS kelapa sawit, termasuk grading di pabrik dan brondolan | 165 |
 | C4 | Atribut kelas disertai pencacahan dari citra tunggal | 44 |
 | C5 | Deteksi, lokalisasi, atau pengukuran buah dengan depth, 3D, atau modalitas non-RGB | 113 |
-| R | Tinjauan terdahulu | 121 |
+| R | Tinjauan terdahulu | 122 |
 | T | Metode yang dapat dipindahkan dari luar pertanian, termasuk model deteksi, segmentasi, dan estimasi kedalaman umum yang menjadi dasar pipeline | 87 |
 
 Dua aturan berlaku saat menetapkan kode (keputusan Fatma, 5 Oktober 2026):

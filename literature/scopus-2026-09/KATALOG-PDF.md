@@ -1,6 +1,6 @@
 # Katalog PDF Korpus main6
 
-Katalog ini memuat 957 kajian korpus `main6` yang PDF-nya tersedia, dari 957 kajian dalam peta. Kajian dikelompokkan menurut kode penyaringan dan diurutkan dari tahun terbaru. Katalog dihasilkan `tools/scopus/katalog_pdf.py` dari matriks bukti, sehingga tidak disunting dengan tangan.
+Katalog ini memuat 958 kajian korpus `main6` yang PDF-nya tersedia, dari 958 kajian dalam peta. Kajian dikelompokkan menurut kode penyaringan dan diurutkan dari tahun terbaru. Katalog dihasilkan `tools/scopus/katalog_pdf.py` dari matriks bukti, sehingga tidak disunting dengan tangan.
 
 ## Rekapitulasi
 
@@ -11,9 +11,9 @@ Katalog ini memuat 957 kajian korpus `main6` yang PDF-nya tersedia, dari 957 kaj
 | C3 | Pencitraan TBS kelapa sawit | 165 | 165 |
 | C4 | Atribut kelas disertai pencacahan dari citra tunggal | 44 | 44 |
 | C5 | Deteksi, lokalisasi, atau pengukuran buah dengan depth, 3D, atau modalitas non-RGB | 113 | 113 |
-| R | Tinjauan terdahulu | 121 | 121 |
+| R | Tinjauan terdahulu | 122 | 122 |
 | T | Metode yang dapat dipindahkan dari luar pertanian | 87 | 87 |
-| | **Jumlah** | 957 | 957 |
+| | **Jumlah** | 958 | 958 |
 
 ## C1: Metode yang menggabungkan beberapa pengamatan buah yang sama (256)
 
@@ -789,7 +789,7 @@ Katalog ini memuat 957 kajian korpus `main6` yang PDF-nya tersedia, dari 957 kaj
 | 2015 | Nakaguro Y. | Volumetric 3D Reconstruction and parametric shape modeling from RGB-D Sequences | Lecture Notes in Computer Science | [PDF](pdf/nakaguro2015volumetric.pdf) | [DOI](https://doi.org/10.1007/978-3-319-23231-7_45) |
 | 2013 | Hung C. | Orchard fruit segmentation using multi-spectral feature learning | IEEE International Conference on Intelligent Robots and Systems | [PDF](pdf/hung2013orchard.pdf) | [DOI](https://doi.org/10.1109/iros.2013.6697125) |
 
-## R: Tinjauan terdahulu (121)
+## R: Tinjauan terdahulu (122)
 
 | Tahun | Penulis pertama | Judul | Sumber | PDF | DOI |
 |---|---|---|---|---|---|
@@ -910,6 +910,7 @@ Katalog ini memuat 957 kajian korpus `main6` yang PDF-nya tersedia, dari 957 kaj
 | 2018 | Patkar G.S. | Challenging İssues in automated oil palm fruit grading | Iaes International Journal of Artificial Intelligence | [PDF](pdf/patkar2018challenging.pdf) | [DOI](https://doi.org/10.11591/ijai.v7.i3.pp111-118) |
 | 2017 | Narvaez F.Y. | A survey of ranging and imaging techniques for precision agriculture phenotyping | IEEE ASME Transactions on Mechatronics | [PDF](pdf/narvaez2017survey.pdf) | [DOI](https://doi.org/10.1109/tmech.2017.2760866) |
 | 2016 | Cubero S. | Automated Systems Based on Machine Vision for Inspecting Citrus Fruits from the Field to Postharvest: a Review | Food and Bioprocess Technology | [PDF](pdf/cubero2016automated.pdf) | [DOI](https://doi.org/10.1007/s11947-016-1767-1) |
+| 2016 | Makky M. | Trend in non-destructive quality inspections for oil palm fresh fruits bunch in Indonesia | International Food Research Journal | [PDF](pdf/makky2016trend.pdf) |  |
 | 2016 | Patkar G.S. | Palm oil fruit -automated gradingusing image processingand fuzzylogictechnniques: Animpression and survey | International Journal of Pharmacy and Technology | [PDF](pdf/patkar2016palm.pdf) |  |
 | 2016 | Zhao Y. | A review of key techniques of vision-based control for harvesting robot | Computers and Electronics in Agriculture | [PDF](pdf/zhao2016review.pdf) | [DOI](https://doi.org/10.1016/j.compag.2016.06.022) |
 | 2015 | Gongal A. | Sensors and systems for fruit detection and localization: A review | Computers and Electronics in Agriculture | [PDF](pdf/gongal2015sensors.pdf) | [DOI](https://doi.org/10.1016/j.compag.2015.05.021) |

@@ -1000,3 +1000,5 @@
 1858	C3	# shiddiq2022wavelength
 1893	C3	# suharjito2022effect
 2459	C3	# haron2012white
+1002	X E5	# yu2025smartphone
+2330	R	# makky2016trend
