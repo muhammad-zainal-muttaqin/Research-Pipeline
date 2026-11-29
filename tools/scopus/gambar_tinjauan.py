@@ -554,8 +554,10 @@ def gambar_istilah(mat):
                 solid_capstyle="round")
     nmaks = max(frek[n] for n in G)
     ukuran = {n: 20 + 420 * frek[n] / nmaks for n in G}
+    bentuk = ("o", "s", "^", "D", "v", "P", "X")
+    penanda = {n: bentuk[i % len(bentuk)] for i, klaster in enumerate(kom) for n in klaster}
     for n in G:
-        ax.scatter(*pos[n], s=ukuran[n], color=warna[n], edgecolor="white",
+        ax.scatter(*pos[n], s=ukuran[n], marker=penanda[n], color=warna[n], edgecolor="white",
                    linewidth=0.6, alpha=0.92, zorder=3)
     ax.axis("off")
     ax.margins(0.08)
@@ -773,6 +775,9 @@ def citra_dib(halaman):
 # Batas piksel foto di citra DiB (tanpa label dan bilah teks bawaan, yang ditulis ulang di sini).
 FOTO_SISI = [(564, 31, 795, 341), (797, 31, 1028, 341), (1031, 31, 1262, 341), (1264, 31, 1495, 341)]
 FOTO_KELAS = [(12, 61, 379, 427), (385, 61, 752, 427), (758, 61, 1125, 427), (1132, 61, 1498, 427)]
+# https://github.com/ULM-SawitMVC/Baseline-SawitMVC/blob/bd8738731104e21a45d01d2312886346fbe10993/ground_truth/annotations/DAMIMAS_A21B_0140.json
+CONTOH_TANDAN = [(1, 337, 610, 488, 752), (1, 564, 664, 693, 773),
+                 (10, 311, 638, 478, 806), (10, 540, 556, 681, 695)]
 LABEL_KELAS = ["B1 (≤1 month)", "B2 (~2 months)", "B3 (~3 months)", "B4 (~4 months)"]
 
 
@@ -826,7 +831,14 @@ def gambar_foto_sawit():
     for i, kotak_px in enumerate(FOTO_SISI):
         x = x0 + i * (lebar_foto + jarak)
         ax = kotak_in(x, atas - label_h - tinggi_foto, lebar_foto, tinggi_foto)
-        ax.imshow(np.asarray(sisi.crop(kotak_px)))
+        ax.imshow(np.asarray(sisi.crop(kotak_px)), extent=(0, 960, 1280, 0), aspect="auto")
+        nomor, kiri, atas_kotak, kanan, bawah = CONTOH_TANDAN[i]
+        ax.add_patch(Rectangle((kiri, atas_kotak), kanan - kiri, bawah - atas_kotak,
+                               fill=False, edgecolor="white", linewidth=0.9))
+        ax.annotate(str(nomor), ((kiri + kanan) / 2, bawah), xytext=(0, -9),
+                    textcoords="offset points", ha="center", va="top", fontsize=FS, color="white",
+                    bbox={"facecolor": GARIS, "edgecolor": "white", "pad": 0.6},
+                    arrowprops={"arrowstyle": "-", "color": "white", "linewidth": 0.8})
         ax.set_axis_off()
         fig.text((x + lebar_foto / 2) / W, (atas - label_h + 0.03) / H, f"Side {i + 1}", ha="center",
                  va="bottom", fontsize=FS)
@@ -943,7 +955,8 @@ def gambar_hasil(mat):
             teks = f"{lo:.1f}"
         else:
             teks = b["nilai_bawah"] if hi == lo else f"{b['nilai_bawah']}–{b['nilai_atas']}"
-        ax_a.text(hi + 3, yy, teks, va="center", fontsize=FS_KECIL)
+        ax_a.text(hi + 3, yy, teks, va="center", fontsize=FS_KECIL, zorder=4,
+                  bbox={"facecolor": "white", "edgecolor": "none", "pad": 0.4})
     ax_a.axvline(100, color=GARIS, lw=0.6, ls="--")
     ax_a.set_yticks(list(pos_a.values()))
     ax_a.set_yticklabels([l for _, l in pos_a])
