@@ -14,12 +14,8 @@ Anda.
   penulis:
   - Ada atau tidaknya dana hibah.
   - Isi ucapan terima kasih, atau hapus seksinya.
-  - Tempat data. Jika keputusan penyaringan, matriks bukti, log, dan skrip
-    diunggah ke repositori, cantumkan DOI atau tautannya di bagian Data
-    availability.
-  - Saat mengirim, periksa kembali dan unggah [lima butir *highlights*](../../../manuscript/output/papers/main6-highlights.txt)
-    sebagai berkas terpisah dan periksa kebijakan AI di *Guide for Authors* jurnal
-    *Computers and Electronics in Agriculture*.
+  - Tempat data. Menurut [panduan jurnal](https://www.sciencedirect.com/journal/computers-and-electronics-in-agriculture/publish/guide-for-authors), data riset perlu disimpan di repositori dan ditautkan saat pengiriman. Jika data tidak dapat dibagikan, nyatakan alasannya. Cantumkan tautan atau DOI yang diputuskan penulis di bagian Data availability.
+  - Periksa isi akhir dan deklarasi penggunaan AI. Saat mengirim, unggah 3–5 butir *highlights* untuk main7 dalam berkas terpisah yang dapat disunting, masing-masing paling panjang 85 karakter termasuk spasi.
 
   Hapus semua `\authorcheck` sebelum dikirim. Dampaknya: tanpa isian ini,
   naskah belum dapat dikirim.
