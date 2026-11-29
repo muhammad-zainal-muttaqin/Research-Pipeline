@@ -185,19 +185,19 @@ Table~\ref{tab:queries} gives the query families, with complete strings and limi
 \toprule
 Query set (key) & Search terms & Returned & Retained\\
 \midrule
-Multi-observation counting (Q1) & Fruit or crop terms AND counting or yield AND multi-view, video, tracking, SfM, SLAM, duplicates & 871 & 871\\
-Counting in titles (Q2) & Fruit AND counting or load in the title & 757 & 757\\
-Oil-palm imaging (Q3) & Oil palm or FFB AND imaging, learning, ripeness, or counting & 1{,}079 & 1{,}079\\
-Class attributes with counting (Q4) & Fruit AND ripeness, grade, or class AND counting AND detection & 361 & 361\\
-Depth and 3D sensing (Q5) & Fruit AND RGB-D, stereo, LiDAR, or point cloud AND detection or counting & 1{,}988 & 1{,}988\\
-Reviews of association methods (Q6) & Reviews of MOT, re-ID, multi-view detection, SfM, SLAM & 236 & 236\\
-Reviews of fruit detection and yield (Q7) & Reviews of fruit detection, counting, ripeness, yield & 1{,}049 & 1{,}049\\
-Methods outside agriculture, five title searches (Q8a--Q8e) & MOT, multi-view, SfM/SLAM, object counting, re-ID in the title & 23{,}532 & 125\\
-Named foundational methods (Q9) & Titles of named methods (SORT, NeRF, SAM, \dots) & 1{,}082 & 25\\
+Multi-observation counting (Q1) & Fruit or crop terms AND counting or yield AND multi-view, video, tracking, SfM, SLAM, duplicates & \nQueryOneReturned & \nQueryOneRetained\\
+Counting in titles (Q2) & Fruit AND counting or load in the title & \nQueryTwoReturned & \nQueryTwoRetained\\
+Oil-palm imaging (Q3) & Oil palm or FFB AND imaging, learning, ripeness, or counting & \nQueryThreeReturned & \nQueryThreeRetained\\
+Class attributes with counting (Q4) & Fruit AND ripeness, grade, or class AND counting AND detection & \nQueryFourReturned & \nQueryFourRetained\\
+Depth and 3D sensing (Q5) & Fruit AND RGB-D, stereo, LiDAR, or point cloud AND detection or counting & \nQueryFiveReturned & \nQueryFiveRetained\\
+Reviews of association methods (Q6) & Reviews of MOT, re-ID, multi-view detection, SfM, SLAM & \nQuerySixReturned & \nQuerySixRetained\\
+Reviews of fruit detection and yield (Q7) & Reviews of fruit detection, counting, ripeness, yield & \nQuerySevenReturned & \nQuerySevenRetained\\
+Methods outside agriculture, five title searches (Q8a--Q8e) & MOT, multi-view, SfM/SLAM, object counting, re-ID in the title & \nQueryEightReturned & \nQueryEightRetained\\
+Named foundational methods (Q9) & Titles of named methods (SORT, NeRF, SAM, \dots) & \nQueryNineReturned & \nQueryNineRetained\\
 \midrule
-Total & & & 6{,}491\\
+Total & & \nQueryReturned & \nRetrieved\\
 \bottomrule
-\multicolumn{4}{@{}p{\linewidth}@{}}{\rule{0pt}{2.6ex}\textit{Note:} Full strings are given in Appendix~B of the main article under the same keys. For the last two sets only the 25 most cited records of each search were retained. FFB, fresh fruit bunch; SfM, structure from motion; SLAM, simultaneous localization and mapping; MOT, multiple-object tracking; re-ID, re-identification; RGB-D, red-green-blue-depth; LiDAR, light detection and ranging; SORT, simple online and realtime tracking; NeRF, neural radiance field; SAM, Segment Anything Model.}
+\multicolumn{4}{@{}p{\linewidth}@{}}{\rule{0pt}{2.6ex}\textit{Note:} Full strings are given in Appendix~B of the main article under the same keys. The totals sum search returns before deduplication. For the last two sets only the 25 most cited records of each search were retained. FFB, fresh fruit bunch; SfM, structure from motion; SLAM, simultaneous localization and mapping; MOT, multiple-object tracking; re-ID, re-identification; RGB-D, red-green-blue-depth; LiDAR, light detection and ranging; SORT, simple online and realtime tracking; NeRF, neural radiance field; SAM, Segment Anything Model.}
 \end{tabularx}
 \end{table}
 
@@ -279,7 +279,7 @@ What was varied & Varied element improved the result & Did not improve, or mixed
 \endhead
 \bottomrule
 \endfoot
-(1) Tracker with an appearance descriptor (DeepSORT, StrongSORT; \citealp{wojke2017simple,du2023strongsort}) against motion matching (SORT) & \citet{vaishnavi2025fruit}; \citet{si2026citrus}; \citet{villacres2023apple}; \citet{piazolo2026enhanced}; \citet{poncemachete2025optimizing}; \citet{an2024stratracker}; \citet{feng2026greenhouse}; \citet{zhai2025dynamic} & \citet{zhang2022deep}; \citet{genemola2023video}; \citet{weng2026citrus} & Missed detections: with annotated boxes removed at random until 60\% remained, DeepSORT kept MOTA at 69.3\% and SORT fell to 13.8\% \citep{villacres2023apple}; on apples, the authors attributed the absence of a gain to the similar appearance of the fruit \citep{genemola2023video}\\
+(1) Tracker with an appearance descriptor (DeepSORT, StrongSORT; \citealp{wojke2017simple,du2023strongsort}) against motion matching (SORT) & \citet{vaishnavi2025fruit}; \citet{si2026citrus}; \citet{villacres2023apple}; \citet{piazolo2026enhanced}; \citet{poncemachete2025optimizing}; \citet{an2024stratracker}; \citet{feng2026greenhouse}; \citet{zhai2025dynamic} & \citet{zhang2022deep}; \citet{genemola2023video}; \citet{weng2026citrus} & Missed detections: with annotated boxes removed at random until 60\% remained, DeepSORT retained a multiple-object tracking accuracy (MOTA) of 69.3\% and SORT fell to 13.8\% \citep{villacres2023apple}; on apples, the authors attributed the absence of a gain to the similar appearance of the fruit \citep{genemola2023video}\\
 \addlinespace
 (2) Tracker with an appearance descriptor against a tracker that keeps low-confidence boxes (ByteTrack) & \citet{pai2024maturity}; \citet{an2024stratracker}; \citet{piazolo2026enhanced}; \citet{zhou2024advancing}; \citet{zhai2025dynamic} & \citet{genemola2023video}; \citet{poncemachete2025optimizing}; \citet{sekharamantry2024seamless}; \citet{huang2026mfft}; \citet{wu2025maturity}; \citet{weng2026citrus}; \citet{felippomes2026video}; \citet{feng2026greenhouse}; reversed by metric or rule: \citet{qi2025assessment}; \citet{zhang2025row} & The two address different failures: the descriptor re-links a fruit after it was lost, whereas ByteTrack keeps partly occluded fruit from being lost; the ranking reversed between identity and count metrics \citep{qi2025assessment} and with the counting rule \citep{zhang2025row}, and one study attributed the weak ByteTrack result to the absence of parameter tuning \citep{zhou2024advancing}\\
 \addlinespace
@@ -287,7 +287,7 @@ What was varied & Varied element improved the result & Did not improve, or mixed
 \addlinespace
 (4) Fruit-specific cues or matching models using appearance, position, or platform motion & \citet{kirk2021robust}; \citet{yang2024automatic}; \citet{dong2025fruit}; \citet{meng2024real}; \citet{hu2023fruit}; \citet{du2024green}; \citet{ahmedtaristizabal2024field}; \citet{zheng2023object}; \citet{lei2025spatio}; \citet{dai2022tracking}; \citet{piazolo2026enhanced} & Mixed across matching settings: \citet{fusaro2026horticultural} & Two studies tested a spatial histogram of neighbouring fruit against their own matching methods \citep{fusaro2026horticultural,lei2025spatio}; gains ranged from 1.1 points of MOTA \citep{dong2025fruit} to a reduction in count error from 41 to 7 strawberries \citep{kirk2021robust}\\
 \addlinespace
-(5) Geometry used during tracking, after tracking, or to merge separate counts & \citet{liu2018robust}; \citet{gongal2016apple}; \citet{wei2025multi}; \citet{santos2024multiple}; \citet{matos2024tracking}; \citet{ciarfuglia2023weakly}; \citet{zhou2024utilizing}; \citet{yoshida2026cross} & Mixed on shared apple data: \citet{hani2020comparative}; \citet{roy2019vision}; \citet{dong2020semantic} & A common frame can remove overlap between opposite sides. On one apple dataset, the unmerged sum from the Gaussian mixture model (GMM) counter was closer to the harvest count than the merged result. With annotated citrus boxes, 3D relocalization raised HOTA from 0.434 to 0.935 \citep{santos2024multiple}. See Section~5.4 of the main article.\\
+(5) Geometry used during tracking, after tracking, or to merge separate counts & \citet{liu2018robust}; \citet{gongal2016apple}; \citet{wei2025multi}; \citet{santos2024multiple}; \citet{matos2024tracking}; \citet{ciarfuglia2023weakly}; \citet{zhou2024utilizing}; \citet{yoshida2026cross} & Mixed on shared apple data: \citet{hani2020comparative}; \citet{roy2019vision}; \citet{dong2020semantic} & A common frame can remove overlap between opposite sides. On one apple dataset, the unmerged sum from the Gaussian mixture model (GMM) counter was closer to the harvest count than the merged result. With annotated citrus boxes, 3D relocalization raised higher order tracking accuracy (HOTA) from 0.434 to 0.935 \citep{santos2024multiple}. See Section~5.4 of the main article.\\
 \addlinespace
 (6) Counting rule & A rule that uses track history outperformed a raw identity count or one line: \citet{zhou2024advancing}; \citet{zhang2025row}; \citet{zheng2023efficient}; \citet{rong2023tomato}; \citet{tenorio2021automatic}; \citet{an2024stratracker}; \citet{feng2026greenhouse}; \citet{lu2025iot} & Counting every identity outperformed one counting line: \citet{parico2021real}; \citet{sasse2025object} & The rule reordered trackers in strawberry and kiwifruit video and detector--tracker pairs in citrus video \citep{zhou2024advancing,zhang2025row,zheng2023efficient}. In the apple comparison, tracks shorter than five detections were removed from the reference as well as the predictions \citep{matos2024tracking}.\\
 \addlinespace

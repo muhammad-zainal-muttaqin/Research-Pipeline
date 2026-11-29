@@ -135,6 +135,12 @@ def main():
         m(f"nNotRetrieved{nama}", tidak_diperoleh[kode] + sum(1 for r in lain_semua if r["kode"] == kode and r not in lain))
     m("nNotRetrievedMulti", tidak_diperoleh["C1"] + sum(1 for r in lain_semua if r["kode"] == "C1" and r not in lain))
     m("nRetrieved", diambil)
+    m("nQueryReturned", sum(int(r["total_results"]) for r in counts))
+    for nomor, nama in enumerate(("One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine"), 1):
+        keluarga = [r for r in counts if r["qid"].rstrip("abcde") == f"Q{nomor}"]
+        assert keluarga, f"Tidak ada kueri Q{nomor}"
+        m(f"nQuery{nama}Returned", sum(int(r["total_results"]) for r in keluarga))
+        m(f"nQuery{nama}Retained", sum(int(r["retrieved"]) for r in keluarga))
     m("nUnique", unik)
     m("nDocType", x0)
     m("nTitles", unik - x0)
