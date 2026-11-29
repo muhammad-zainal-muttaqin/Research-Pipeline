@@ -1,6 +1,6 @@
-# Daftar penulis lengkap yang dibaca dari PDF, untuk entri yang tidak punya daftar penulis di Crossref dan OpenAlex.
+# Metadata bibliografis dari artikel atau laman penerbit untuk mengoreksi isian layanan indeks.
 # Dibaca tools/scopus/buat_bib.py (--penulis-pdf); daftar di sini menggantikan daftar dari kedua layanan itu.
-# Kolom dipisah TAB: kunci BibTeX | penulis dalam format BibTeX (Nama keluarga, Nama diri, dipisah " and ") | tempat dibaca di PDF | DOI tercetak di PDF, hanya bila DOI Scopus salah (opsional)
+# Kolom dipisah TAB: kunci BibTeX | penulis dalam format BibTeX (Nama keluarga, Nama diri, dipisah " and ") | tempat dibaca di PDF | DOI pengganti | halaman | nama prosiding (tiga kolom terakhir opsional)
 cao2018survey	Cao, Ming-Wei and Li, Shu-Jie and Jia, Wei and Liu, Xiao-Ping	hlm. 1, baris penulis bahasa Inggris (曹明伟, 李书杰, 贾伟, 刘晓平)
 daud2023detection	Daud, Marizuana Mat and Kadim, Zulaikha and Woon, Hon Hock	hlm. 1, baris penulis di bawah judul dan catatan kaki penulis
 feng2026greenhouse	Feng, Qingchun and Li, Haobo and Chen, Shiqi and Liu, Jing and Li, Yajun	hlm. 1, baris penulis bahasa Inggris
@@ -31,3 +31,12 @@ qian2013yield	Qian, Jianping and Li, Ming and Yang, Xinting and Wu, Baoguo and Z
 zhao2020automatic	Zhao, Xiaokang and Li, Hao and Zhu, Qibing and Huang, Min and Guo, Ya and Qin, Jianwei	hlm. 154, enam penulis di atas afiliasi
 sandi2026implementation	Aguero Sandí, Johnny Zaet and Leitón Jiménez, Jason and Noguera Mena, Luis Diego	hlm. 1, baris penulis
 bolouri2024cottonsense	Bolouri, Farshad and Kocoglu, Yildirim and Pabuayon, Irish Lorraine B and Ritchie, Glen Lorin and Sari-Sarraf, Hamed	laman artikel penerbit, DOI 10.1016/j.compag.2023.108531, baris penulis dan kontribusi
+lou2024online	Lou, Huanhuan and Li, Guanglin and Fu, Xinglan and Li, Li and Wang, Xu and Huang, Weidong and Fu, Taige	hlm. 166, baris penulis abstrak bahasa Inggris
+wang2024multi	Wang, Yu and Yi, Zhenfeng and Tan, Wenchao and Guo, Jinju and Zhou, Xingxing and Zhao, Junhong	hlm. 218, baris penulis bahasa Inggris
+wu2025counting	Wu, Delin and Liu, Yinghao and Huang, Keyue and Li, Gonglei and Jiang, Jie and Wang, Rongyan	hlm. 568, baris penulis bahasa Inggris
+zhang2019fast	Zhang, Xiaohua and Ma, Ruijun and Wu, Zhuokui and Huang, Zehong and Wang, Jiahui	hlm. 156, baris penulis bahasa Inggris
+zhang2024counting	Zhang, Runchi and Zhou, Yuncheng and Hou, Yuhan and Liu, Zeyu and Zhao, Hongge and Zhao, Yuhan	hlm. 156, baris penulis abstrak bahasa Inggris
+huang2019high	Huang, Yi-Hsuan and Lin, Ta-Te	hlm. 1 dan 10, makalah 1900487		1-10	2019 ASABE Annual International Meeting
+jiang2025neural	Jiang, Lizhi and Li, Changying and Chee, Peng W. and Fu, Longsheng	hlm. 1 dan 14, makalah 2500502		1-14	2025 ASABE Annual International Meeting
+li2023blueberry	Li, Zhengkun and Li, Changying and Munoz, Patricio	hlm. 1 dan 14, makalah 2300883		1-14	2023 ASABE Annual International Meeting
+zhou2023dynamic	Zhou, Xuehai and Zhang, Yuyang and Sun, Shangpeng and Rosenbaum, Phil	hlm. 1 dan 9, makalah 2301450		1-9	2023 ASABE Annual International Meeting

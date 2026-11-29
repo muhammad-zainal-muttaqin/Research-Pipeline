@@ -183,7 +183,7 @@ def entri(rec, msg, oa=None, penulis_pdf=None):
         m = re.match(r"(.+?)\s+([A-Z][A-Za-z.\- ]*)$", fa)
         aut = [f"{bersihkan(m.group(1))}, {m.group(2)}" if m else bersihkan(fa), "others"]
     f["author"] = " and ".join(aut)
-    wadah = ((msg or {}).get("container-title") or [rec.get("source", "")])
+    wadah = [rec["wadah_pdf"]] if rec.get("wadah_pdf") else ((msg or {}).get("container-title") or [rec.get("source", "")])
     wadah = bersihkan(wadah[0] if wadah else rec.get("source", ""))
     if jenis == "article":
         f["journal"] = wadah
@@ -192,7 +192,7 @@ def entri(rec, msg, oa=None, penulis_pdf=None):
     f["year"] = rec.get("year", "")
     vol = (msg or {}).get("volume") or rec.get("volume", "")
     num = (msg or {}).get("issue") or rec.get("issue", "")
-    hal = (msg or {}).get("page") or rec.get("pages", "") or rec.get("article_number", "")
+    hal = rec.get("halaman_pdf") or (msg or {}).get("page") or rec.get("pages", "") or rec.get("article_number", "")
     if not hal and oa:
         b = oa.get("biblio") or {}
         hal = "-".join(x for x in (b.get("first_page"), b.get("last_page")) if x)
@@ -220,7 +220,7 @@ def main():
     ap.add_argument("--cache", required=True)
     ap.add_argument("--cache-openalex", required=True)
     ap.add_argument("--penulis-pdf", required=True,
-                    help="TSV kunci, penulis (format BibTeX), tempat dibaca di PDF, DOI tercetak di PDF (opsional)")
+                    help="TSV kunci, penulis (format BibTeX), sumber, lalu DOI, halaman, dan nama prosiding (opsional)")
     ap.add_argument("--keluar", required=True)
     args = ap.parse_args()
 
@@ -238,11 +238,12 @@ def main():
     pdf_aut = {}
     for line in open(args.penulis_pdf, encoding="utf-8"):
         if line.strip() and not line.startswith("#"):
-            k, aut, _, *doi_pdf = line.rstrip("\n").split("\t")
+            k, aut, _, *koreksi = line.rstrip("\n").split("\t")
             assert k in pilih, f"kunci penulis_pdf tanpa rekaman: {k}"
             pdf_aut[k] = aut.split(" and ")
-            if doi_pdf:
-                pilih[k]["doi"] = doi_pdf[0]
+            for bidang, nilai in zip(("doi", "halaman_pdf", "wadah_pdf"), koreksi):
+                if nilai:
+                    pilih[k][bidang] = nilai
     cache = {}
     cp = Path(args.cache)
     if cp.exists():
