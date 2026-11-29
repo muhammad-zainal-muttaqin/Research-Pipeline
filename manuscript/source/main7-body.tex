@@ -53,11 +53,13 @@ An observation is a measurement in one image or frame. A fruit record is a hypot
 A fruit can be counted repeatedly in consecutive frames, after leaving and returning to view, or in views acquired on different sides or visits. Those errors differ in the information available to resolve them. Short-term motion is informative in consecutive frames. It becomes less informative after long occlusion and cannot establish correspondence by itself across independently acquired passes. A plant count can also omit fruit because they are hidden from every view, because a detector never finds them, or because the association stage merges them with their neighbours.
 
 Let \(N_{\mathrm{field}}\) be an independent field count, \(N_{\mathrm{vis}}\) the number of unique fruit verified in the acquired views of the same plants at the same time, and \(\widehat N\) the number of predicted records. Under a one-to-one match to visible reference fruit, \(U\) predicted records and \(L\) reference fruit are unmatched. The signed errors are
-\begin{align}
+\begin{equation}
+\begin{aligned}
 \widehat N-N_{\mathrm{vis}} &= U-L,\\
 \widehat N-N_{\mathrm{field}} &= U-L-(N_{\mathrm{field}}-N_{\mathrm{vis}}).
+\end{aligned}
 \label{eq:count-gap}
-\end{align}
+\end{equation}
 The unmatched records can be splits of real fruit or background detections, and the unmatched visible fruit can be detection misses or losses under erroneous merges. When both references are complete and refer to the same crop unit, the last term measures the coverage lost at acquisition. Fig.~\ref{fig:inventory-error} illustrates one duplicate cancelling one miss among visible fruit, while two fruit remain hidden from every view. The signed error is zero against the visible reference and minus two against the field reference.
 
 \begin{figure*}[!t]
