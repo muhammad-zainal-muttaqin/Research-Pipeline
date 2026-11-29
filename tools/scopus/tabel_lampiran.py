@@ -298,7 +298,7 @@ def main():
 \bottomrule
 \endfoot
 \bottomrule
-\multicolumn{8}{@{}p{\textwidth}@{}}{\rule{0pt}{2.6ex}\textit{Note:} A plus sign joins the mechanisms that a study combines. Crop (the first crop whose fruit the study itself detected, counted, or tracked) and platform (what carried the camera) were read from the full text; Not stated, the text does not say. Metric types were coded from the full text where it was read: Count, agreement between estimated and reference counts; Identity, a tracking metric such as MOTA, IDF1, HOTA, or identity switches, or a count of duplicate records; Detection, detection quality; None, no quantitative metric. Main finding: the principal result reported by the study, as coded, with values as reported. %s.}\\
+\multicolumn{8}{@{}p{\textwidth}@{}}{\rule{0pt}{2.6ex}\textit{Note:} A plus sign joins the mechanisms that a study combines. Crop (the first crop whose fruit the study itself detected, counted, or tracked) and platform (what carried the camera) were coded from full texts where available. Three records retain provisional crop or platform labels. Not stated denotes an unrecorded value. Metric types were coded from the full text where it was read: Count, agreement between estimated and reference counts; Identity, a tracking metric such as MOTA, IDF1, HOTA, or identity switches, or a count of duplicate records; Detection, detection quality; None, no quantitative metric. Main finding: the principal result reported by the study, as coded, with values as reported. %s.}\\
 \endlastfoot
 """ % (len(rows), judul, judul, akronim_tabel("\n".join(baris)))
     OUT.write_text(kepala + "\n".join(baris) + "\n\\end{longtable}\n\\end{footnotesize}\n", newline="\n")
