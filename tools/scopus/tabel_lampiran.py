@@ -340,7 +340,7 @@ def main():
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--daftar-kajian", choices=("main6", "main7"))
+    parser.add_argument("--daftar-kajian", choices=("main6", "main7", "main8"))
     naskah = parser.parse_args().daftar_kajian
     if naskah:
         daftar_kajian(naskah)

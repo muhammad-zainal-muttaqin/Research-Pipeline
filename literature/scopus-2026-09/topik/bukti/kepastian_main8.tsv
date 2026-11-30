@@ -1,0 +1,24 @@
+# Baris perbandingan tambahan untuk Tabel 5 main8, satu baris per perbandingan. Kolom sama dengan kepastian_klaim.tsv (dipisah TAB).
+# Dibaca tools/scopus/naskah_main8.py bersama kepastian_klaim.tsv. 1 klaim:
+#   M1 registrasi memulihkan tautan antarlintasan atau antarkunjungan; M2 pelacak yang unggul bergantung pada metrik di data yang sama
+#   (dukung bila peringkat pertama berbeda antarmetrik, bantah bila sama, campur bila selisihnya paling besar 0,1 poin; dibaca dari nilai K2a);
+#   M3 langkah geometris sesudah pelacakan (tambahan untuk K4); M4 suara terbanyak lebih tepat daripada rerata antarpengamatan;
+#   M5 deteksi tandan di pohon di luar pohon latih (evaluasi, tanpa pembanding); M6 koreksi yang dicocokkan pada pohon latih mendekatkan hitungan per kelas.
+# Keputusan arah pada berkas ini diusulkan model bahasa dan menunggu persetujuan peninjau (verifikasi/TUGAS.md).
+M1	yoshida2026cross	yoshida-grape	grape	A	dukung	ya	branch alignment linked 34 of 49 clusters across weeks; centroid normalization alone 0 of 49	Table 2	Branch registration and centroid normalization only
+M1	santos2024multiple	embrapa-citrus	citrus	A	dukung	ya	with vs without 3D relocalization (reference detections): HOTA 0.935 vs 0.434	1295-1297, 1852-1854	Tracking with and without 3D relocalization using reference detections
+M2	saraceni2024agrisort	lazio-grape	grape	A	dukung	tidak	CloseUp1: MOTA and HOTA StrongSORT 57.37/41.20; IDF1 BoT-SORT 72.72	465, 492	First-ranked tracker under MOTA, IDF1 and HOTA
+M2	qi2025assessment	qi-tomato	tomato	A	dukung	tidak	RT-DETR: MOTA BoT-SORT 84.6; count accuracy ByteTrack 95.5	27-28, 730-733	First-ranked tracker under MOTA and count accuracy
+M2	tu2026passion	tu-passion	passion fruit	A	dukung	tidak	HOTA and IDF1 BoT-SORT 62.4/73.0; fewest switches DeepOC-SORT 403	per extraction	First-ranked tracker under HOTA, IDF1 and identity switches
+M2	tu2025estimation	tu-passion	passion fruit	A	dukung	tidak	HOTA and IDF1 OC-SORT 67.10/75.62; fewest switches ByteTrack 264	474, 499, 511	First-ranked tracker under HOTA, IDF1 and identity switches
+M2	lyu2025real	lyu-grape	grape	A	campur	tidak	HOTA, IDF1 and switches ByteTrack 53.7/70.4/5; MOTA SORT 53.9 vs ByteTrack 53.8	per extraction	First-ranked tracker under MOTA, HOTA, IDF1 and identity switches
+M2	an2024stratracker	an-strawberry	strawberry	A	bantah	tidak	StrongSORT first on MOTA 81.69, HOTA 73.83 and switches 318	1028, 1046	First-ranked tracker under MOTA, HOTA and identity switches
+M2	zhai2025dynamic	zhai-apple	apple	A	bantah	tidak	BoT-SORT first on MOTA 84.7, IDF1 55.5 and HOTA 76.4	per extraction	First-ranked tracker under MOTA, IDF1 and HOTA
+M2	felippomes2026video	felippomes-apple	apple	A	bantah	tidak	ByteTrack first on MOTA .6817, IDF1 .8369 and HOTA .6894	672-673, 718-723	First-ranked tracker under MOTA, IDF1 and HOTA
+M2	lyu2025counting	lyu-grape	grape	A	bantah	tidak	ByteTrack first on HOTA 54.3, MOTA 61.4, IDF1 76.3 and switches 3	per extraction	First-ranked tracker under MOTA, HOTA, IDF1 and identity switches
+M3	liu2018robust	acfr-mango	citrus	V	dukung	ya	summed absolute error 593 to 203 oranges after 3D duplicate and outlier rejection	556-557	Tracks before and after 3D duplicate and outlier rejection
+M4	qi2024improved	qi-tomato	tomato	V	dukung	ya	most frequent class 90.84% vs mean of predicted values 69.96% on 19 videos	784-789	Most frequent class and mean of the predicted values over linked observations
+M5	lai2022real	lai-palm	oil palm	A	dukung	ya	mAP 87.9% for ripe bunches on 20 palms in another area of the estate	per extraction	Bunch detection on palms from another area of the estate
+M5	indriani2026sawitmvc	sawitmvc-oilpalm	oil palm	A	dukung	ya	AP50 53.1% over four harvest-window classes on 141 test palms	per extraction	Bunch detection on palms held out from training
+M5	naftali2024palm	naftali-palm	oil palm	A	dukung	ya	mAP50 75% over five classes, plantation videos separated between training and testing	per extraction	Bunch detection on plantation videos separated from training
+M6	indriani2026sawitmvc	sawitmvc-oilpalm	oil palm	A	dukung	ya	palms with all four class counts within one bunch: 6.38% unlinked, 86.52% ratio, 88.65% SVR (annotated boxes); 30.50-33.33% with detector boxes, no unlinked baseline	573, 585	Unlinked sum and corrections fitted on training palms, with annotated boxes

@@ -1,0 +1,39 @@
+%% Dibuat otomatis oleh tools/scopus/naskah_main8.py; jangan disunting manual.
+\begin{footnotesize}
+\begin{longtable}{@{}L{3.6cm}L{2.2cm}L{4.6cm}L{2.2cm}L{\dimexpr\linewidth-12.6cm-8\tabcolsep\relax}@{}}
+\caption{Results reported for each maturity class, with the position of the weakest class.}\label{tab:class-error}\\
+\toprule
+Study & Unit & Metric & Weakest class & Weaker than total\\
+\midrule
+\endfirsthead
+\toprule
+Study & Unit & Metric & Weakest class & Weaker than total\\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+\citet{ogundele2025real} & Unique fruit & MAPE (\%) of count & Intermediate & Yes \\
+\citet{rong2025end} & Unique fruit & counting accuracy per maturity level, Acc = 1 - |Ntrue-Npred|/Ntrue & Intermediate & Yes \\
+\citet{wang2025tomato} & Unique fruit & mean counting error MCE (\%) & Least mature & Yes \\
+\citet{wu2025maturity} & Unique fruit & counting accuracy Pc (\%) per class & Least mature & Yes \\
+\citet{meng2024real} & Unique fruit & counted fruit number per class vs ground truth in evaluation videos (ground truth 184 unripe, 30 semi-ripe, 48 ripe) & Most mature & Not reported \\
+\citet{tenorio2021automatic} & Unique fruit & predicted cluster count per maturity stage with difference to ground truth (DDT = DL detection + DL maturity + tracking, Table 14) & Least mature & Yes \\
+\citet{zheng2025robust} & Unique fruit & counting accuracy ACC (\%) per maturity & Two classes & Yes \\
+\citet{kirk2021robust} & Unique fruit & L1 loss of berry count (absolute count difference & Two classes & No \\
+\citet{shimomoto2025predicting} & Image count & correlation r and regression slope, automatic vs manual count per ripeness stage & Intermediate & Not reported \\
+\citet{tang2026fgfuse} & Image count & counting MAPE (\%), also R2, RMSE, RRMSE & Intermediate & Not reported \\
+\citet{pisharody2025precise} & Image count & TP proportion (recall) in normalized confusion matrix, SegLoRA MiT B4 & Intermediate & Yes \\
+\citet{tamrakar2024lightweight} & Detection & mAP@0.5 (\%), YOLOv5s-CGhostnet & Intermediate & Yes \\
+\citet{li2023tomato} & Detection & mAP50 (MHSA-YOLOv8 maturity grading model) & Intermediate & Yes \\
+\citet{maceachern2023detection} & Detection & AP50 (\%) on independent test set, 3-class YOLO models & Intermediate & Yes \\
+\citet{rahim2021highly} & Image count & R2 between estimated and manual count & Intermediate & Not reported \\
+\citet{ramos2017automatic} & Image count & R2 of regression between automatic and manual count (intercept not forced to zero, IDZ) & Intermediate & Yes \\
+\citet{an2024stratracker} & Detection & AP (\%) per growth stage, detector YOLOv8n (Table 3) & Intermediate & Not reported \\
+\citet{indriani2026sawitmvc} & Detection & AP50 (per class, detection) & Least mature & Yes \\
+\citet{ramos2018measurement} & Image count & estimation error of per-stage ripeness percentage (Table 9, 63 validation branches) & Least mature & Not reported \\
+\citet{liu2026research} & Image count & absolute count difference vs manual annotation (also mAP50) & Least mature & Not reported \\
+\citet{shrinivasacharya2026unified} & Detection & detection accuracy & Least mature & Yes \\
+\citet{chiu2025remote} & Image count & recognition accuracy (\%) = recognised / manual count & Most mature & Yes \\
+\citet{tronco2025estimation} & Image count & F1-score (also precision and sensitivity per class & Most mature & Yes \\
+\end{longtable}
+\end{footnotesize}

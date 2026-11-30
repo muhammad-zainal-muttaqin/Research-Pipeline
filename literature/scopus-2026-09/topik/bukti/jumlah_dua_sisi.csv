@@ -1,0 +1,9 @@
+kunci,data,kanopi,nilai_bawah,nilai_atas,titik,masukan,rujukan,kutipan_sumber
+koirala2019deep,"Mango, five orchards","large dense to small open canopies",41,95,41;59;61;76;95,"hand labels",hitungan panen per pohon,"correction factors ... 1.69, 1.63, 2.43, 1.05 and 1.32 for orchards A, B, C, D and E; kebalikan faktor dikali 100"
+wang2019mango,"Mango, 21 trees","thick canopies",40,40,40,"detector",hitungan panen,"dual-view image method ... recorded 1322 fruit (40%); harvest 3286; The trees had thick canopies"
+stein2016image,"Mango, 16 trees (fitted slope)","individual trees with 3D canopies",54,54,54,"detector",hitungan panen,"dual-view method ... counting 54% of the fruit; individual trees with three-dimensional (3D) canopies"
+payne2014estimating,"Mango, two orchards and seasons","not described",59,84,59;84,"hand labels",hitungan tangan di pohon,"Tables 2 and 3: Side A + B/fruit # per tree (%), mean 84 (50 trees) and 59 (21 trees)"
+maheswari2025mangoyieldnet,"Mango, 278 trees","not described",95,95,95,"detector",hitungan petani,"total count by the architecture and the manual count ... 26,929 and 28,345"
+wei2025multi,"Apple, 30 trees (tracked per side)","dense canopy",116,116,116,"tracker",hitungan mesin saat panen,"initially estimated 619 apples ... a total of 535 fruits were machine-counted"
+payne2013estimation,"Mango, 15 trees","fruit hanging below the canopy",125,146,125;146,"hand labels",hitungan tangan di pohon,"Table 3: mean 61.7 per tree; A + C 89.9, B + D 77.4; many fruit hang below the canopy, and are visible from any side"
+hani2020comparative,"Apple, three datasets","apple rows",104,148,104;129;148,"tracker",hitungan panen,"summing up counts from both sides ... ResNet50 (103.86% to 147.81%)"

@@ -866,7 +866,7 @@ JENIS_B = {"nomor identitas terbesar": ("Largest identifier", ABU, "o"),
 
 
 NASKAH = ROOT / "manuscript/source"
-SUFIKS_TAHUN = {"zheng2023efficient": "b", "zhou2024advancing": "b"}
+SUFIKS_TAHUN = {"zheng2023efficient": "b", "zhou2024advancing": "b", "koirala2019deep": "b"}
 TANDA_AKSEN = {'"': "\u0308", "'": "\u0301", "`": "\u0300", "^": "\u0302", "~": "\u0303"}
 
 
@@ -896,7 +896,7 @@ def label_sitasi(kunci_gambar):
     return label
 
 
-def gambar_hasil(mat):
+def gambar_hasil(mat, keterangan=None):
     baris = list(csv.DictReader(open(TOPIK / "bukti/nilai_terlapor.csv", encoding="utf-8")))
     penulis = label_sitasi({b["kunci"] for b in baris})
     kunci_hilang = {b["kunci"] for b in baris} - set(penulis)
@@ -920,7 +920,8 @@ def gambar_hasil(mat):
                 continue
             if b["kunci"] != sebelum:
                 data = b["data"][0].lower() + b["data"][1:]
-                judul.append((y, f"{penulis[b['kunci']]}; {data}"))
+                ket = (keterangan or {}).get(b["kunci"])
+                judul.append((y, f"{penulis[b['kunci']]}; {data}" + (f" ({ket})" if ket else "")))
                 y += 1.05
             posisi[kunci] = y
             sebelum = b["kunci"]
