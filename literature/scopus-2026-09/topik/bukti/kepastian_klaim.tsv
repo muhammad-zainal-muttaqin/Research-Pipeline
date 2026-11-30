@@ -21,7 +21,7 @@ K1	roy2019vision	umn-apple	apple	H	campur	ya	sum 128.89/150/101.93%; merged 94.8
 K1	gongal2016apple	wsu-apple	apple	T	dukung	ya	single side MAPE 42% and 41%; two sides fused in 3D 18%	1052-1054, 1296-1298
 K1	genemola2020fruit	lleida-apple	apple	A	dukung	ya	DR east only 0.415/0.389; west only 0.540/0.506; both sides merged 0.823/0.771	per extraction
 K1	liu2019monocular	acfr-mango	mango	T	dukung	ya	per-tree error mean mono 27.8 vs multi-view suite 19.8; dual-view severely under-counting (no numbers)	per extraction
-K1	hu2023fruit	hu-apple	apple	V	dukung	ya	frame sum 495; SORT 373; Cascade-SORT 333; own tracker 310; manual 290	728-756
+K1	hu2023fruit	hu-apple	apple	V	dukung	ya	YOLOv7 without tracking 495; SORT 373; Cascade-SORT 333; own tracker 310; manual 290	728-756
 K1	zhou2024advancing	zhou-strawberry	strawberry	A	dukung	ya	largest-ID MRE 209.8/356.5/110.2%; with MultiMap 6.7/23.8/10.0%	800-852
 K1	zheng2023efficient	zheng-citrus	citrus	V	dukung	ya	maximum-ID MAPE 208.1/298.4/383.7% for three detector+tracker pairs	1540-1550
 K1	zhang2025row	zhang-kiwifruit	kiwifruit	A	dukung	ya	track-ID accuracy 37.59% (DeepSORT), 40.12% (ByteTrack); with TCV 96.65%, 94.20%	696-708

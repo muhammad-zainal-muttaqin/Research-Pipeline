@@ -204,7 +204,7 @@ roy2017vision	Apples in clusters were counted with a Gaussian mixture; counting 
 gongal2016apple	For apples in a two-sided tunnel, 3D location removed duplicates; accuracy was 82\% (two sides) versus 58\% (one side).
 roy2016surveying	For apples with a single camera, incremental piece-by-piece SfM was used for registration and counting.
 stein2016image	On 16 mango trees, multi-view counts against harvest counts gave slope 1.014 with R2 0.90; single view counted only 27\% of fruits.
-linker2015estimation	Counts from six images per tree were calibrated to yield; validation tree estimation error was -10.49\% to 9.37\% (Approach 1).
+linker2015estimation	Across ten splits, the first calibration method estimated the combined yield of 28 validation trees with errors from $-10.49$\% to $+9.37$\%.
 gongal2014identification	Mean absolute error in recognizing apples seen twice from both canopy sides was 12\% with a buffer distance of one apple diameter.
 nuske2014automated	For grapes over four seasons, registered images from a vehicle with image-size-to-yield calibration explained up to 75\% of spatial variance.
 nuske2014modeling	For grapes, visual counts were modelled and calibrated to yield, with 3-4\% error given calibration data.
@@ -223,7 +223,7 @@ rong2023tomato	Tomato clusters in greenhouse robot video were detected from RGB-
 wu2023ndmfcs	Apples in tree-row video were given IDs by trunk tracking after thresholds removed back-row and ground detections; counting accuracy was 95.0\% and R2 0.97 on 10 videos.
 bellocchio2022novel	Monocular depth and visual odometry placed fruit detections in a 3D map. On 18 mango trees, mean absolute percentage error against harvest was 33.80\%.
 lyu2022green	Green citrus was counted from walk-around video with YOLOv5-CS and DeepSORT, counting at a virtual region; average relative error was 8.75\% on real trees and 4.25\% on simulated trees.
-ripa2022orchard	Kiwifruit in under-canopy UAV video was detected with YOLOv7 and counted by SORT through a region of interest; the real-time half-row count was 84.3\% of the harvest-based reference.
+ripa2022orchard	The conference abstract describes a camera flown beneath a kiwifruit canopy for detection and counting. It gives no count error.
 zabawa2022image	Grapevine berries in three vertically overlapping images were deduplicated by matching bunch patches; per-plant counts in vertical shoot positioned vines had a mean absolute error of 45 berries (6.9\%).
 zhang2022complete	The holly panoramas contained 609 of 614 reported fruit at a flight radius of 0.6 m and 644 of 696 at 2.0 m.
 genemola2021field	Apples imaged from both tree-row sides were reconstructed as SfM-MVS point clouds and multi-detections merged manually; no count was reported, and diameter MAE was 3.7 mm (R2 0.91).
