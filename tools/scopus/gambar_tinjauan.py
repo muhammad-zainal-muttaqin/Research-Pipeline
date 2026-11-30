@@ -185,7 +185,7 @@ def gambar_prisma():
     b1 = ", ".join(f"{nama[k]} {semua[k]}" for k in ["C1", "C2", "C3", "C4"])
     b2 = ", ".join(f"{nama[k]} {semua[k]}" for k in ["C5", "R", "T"])
     lebar = 118 if lain else 90
-    kotak_teks(8, 1, lebar, 13, f"Studies included, n = {sum(semua.values())}\n{b1},\n{b2}", SOROT)
+    kotak_teks(8, 1, lebar, 13, f"Reports included, n = {sum(semua.values())}\n{b1},\n{b2}", SOROT)
     panah_(30, 30, 30, 14)
     if lain:
         ax.text(30, 130, "Identification of studies via Scopus", ha="center", fontsize=FS, style="italic")
@@ -425,7 +425,7 @@ def gambar_sawit(mat):
 NAMA_METRIK = {"hitung": "Count agreement (MAE, RMSE, $R^2$, MAPE, count accuracy)",
                "identitas": "Tracking or identity (MOTA, IDF1, HOTA, ID switches)",
                "deteksi": "Detection quality (mAP, AP, F1)",
-               "tidak ada": "No quantitative metric"}
+               "tidak ada": "None of these metric types"}
 NAMA_RUJUKAN = {"anotasi": "Annotated images or video", "pohon": "Hand count on the plant",
                 "panen": "Harvest count", "packhouse": "Packhouse count",
                 "tidak ada": "No count reference stated"}
@@ -856,12 +856,12 @@ def gambar_foto_sawit():
 
 
 # ------------------------------------------- F12 hasil yang dilaporkan pada data yang sama
-JENIS_A = {"tidak ditautkan": ("Not linked (single view or sum)", ABU, "o"),
+JENIS_A = {"tidak ditautkan": ("No association", ABU, "o"),
            "ditautkan dengan pelacakan": ("Linked by tracking", WARNA_MEK["M3"], "s"),
            "ditautkan dengan langkah geometris": ("Linked with a geometric step", WARNA_MEK["M4"], "^")}
 JENIS_B = {"nomor identitas terbesar": ("Largest identity number", ABU, "o"),
            "satu garis hitung": ("Single counting line", AKSEN2, "s"),
-           "aturan hitung penulis": ("Authors' counting rule", AKSEN, "^")}
+           "aturan hitung penulis": ("Authors' counting rule", AKSEN, "D")}
 
 
 NASKAH = ROOT / "manuscript/source"
@@ -955,7 +955,8 @@ def gambar_hasil(mat):
             teks = f"{lo:.1f}"
         else:
             teks = b["nilai_bawah"] if hi == lo else f"{b['nilai_bawah']}–{b['nilai_atas']}"
-        ax_a.text(hi + 3, yy, teks, va="center", fontsize=FS_KECIL, zorder=4,
+        x_teks = 105 if 97 <= hi < 102 else hi + 3
+        ax_a.text(x_teks, yy, teks, va="center", fontsize=FS_KECIL, zorder=4,
                   bbox={"facecolor": "white", "edgecolor": "none", "pad": 0.4})
     ax_a.axvline(100, color=GARIS, lw=0.6, ls="--")
     ax_a.set_yticks(list(pos_a.values()))
@@ -963,8 +964,8 @@ def gambar_hasil(mat):
     judul_kajian(ax_a, judul_a)
     ax_a.set_ylim(tinggi_a - 0.5, -0.6)
     ax_a.set_xlim(0, 200)
-    ax_a.set_xlabel("Count relative to the reference (%)")
-    ax_a.set_title("(a) Linked and unlinked counts")
+    ax_a.set_xlabel("Result on the reference scale (%)")
+    ax_a.set_title("(a) Counts under different protocols")
     legenda(ax_a, JENIS_A, 0.11)
 
     for (k, l), yy in pos_b.items():

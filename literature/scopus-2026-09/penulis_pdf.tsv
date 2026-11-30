@@ -1,6 +1,6 @@
 # Metadata bibliografis dari artikel atau laman penerbit untuk mengoreksi isian layanan indeks.
 # Dibaca tools/scopus/buat_bib.py (--penulis-pdf); daftar di sini menggantikan daftar dari kedua layanan itu.
-# Kolom dipisah TAB: kunci BibTeX | penulis dalam format BibTeX (Nama keluarga, Nama diri, dipisah " and ") | tempat dibaca di PDF | DOI pengganti | halaman | nama prosiding (tiga kolom terakhir opsional)
+# Kolom dipisah TAB: kunci BibTeX | penulis dalam format BibTeX (Nama keluarga, Nama diri, dipisah " and ") | tempat dibaca di PDF | DOI pengganti | halaman | nama prosiding | tahun terbit (empat kolom terakhir opsional)
 cao2018survey	Cao, Ming-Wei and Li, Shu-Jie and Jia, Wei and Liu, Xiao-Ping	hlm. 1, baris penulis bahasa Inggris (曹明伟, 李书杰, 贾伟, 刘晓平)
 daud2023detection	Daud, Marizuana Mat and Kadim, Zulaikha and Woon, Hon Hock	hlm. 1, baris penulis di bawah judul dan catatan kaki penulis
 feng2026greenhouse	Feng, Qingchun and Li, Haobo and Chen, Shiqi and Liu, Jing and Li, Yajun	hlm. 1, baris penulis bahasa Inggris
@@ -40,3 +40,4 @@ huang2019high	Huang, Yi-Hsuan and Lin, Ta-Te	hlm. 1 dan 10, makalah 1900487		1-1
 jiang2025neural	Jiang, Lizhi and Li, Changying and Chee, Peng W. and Fu, Longsheng	hlm. 1 dan 14, makalah 2500502		1-14	2025 ASABE Annual International Meeting
 li2023blueberry	Li, Zhengkun and Li, Changying and Munoz, Patricio	hlm. 1 dan 14, makalah 2300883		1-14	2023 ASABE Annual International Meeting
 zhou2023dynamic	Zhou, Xuehai and Zhang, Yuyang and Sun, Shangpeng and Rosenbaum, Phil	hlm. 1 dan 9, makalah 2301450		1-9	2023 ASABE Annual International Meeting
+rajapaksha2025coconut	Rajapaksha, R. M. P. U. and Adikaram, K. K. L. B. and Palihakkara, I. R.	hlm. 1, baris penulis. Tahun terbit dari IEEE Xplore 11497814				2026

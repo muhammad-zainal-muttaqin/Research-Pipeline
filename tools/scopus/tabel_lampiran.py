@@ -23,6 +23,7 @@ import csv
 import re
 from pathlib import Path
 
+from buat_bib import baca_metadata_pdf
 from latex_teks import ke_latex, tanpa_em_dash  # noqa: F401  (dipakai skrip lain yang mengimpor modul ini)
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -71,7 +72,7 @@ NAMA_PENDEK = {"M0": "no association", "M1": "statistical", "M2": "appearance", 
                "M4": "geometric", "M5": "learned"}
 TINGKAT = [("hitung", "Count"), ("identitas", "Identity"), ("deteksi", "Detection")]
 DASAR = {"teks lengkap": "Full text", "abstrak": "Abstract", "judul": "Title"}
-CROP_ABBR = {"peach/nectarine": "peach", "sweet pepper": "pepper", "litchi/longan": "litchi",
+CROP_ABBR = {"peach/nectarine": "peach", "sweet pepper": "pepper", "litchi/longan": "litchi or longan",
              "plum/apricot": "plum", "passion fruit": "passion fruit", "other berries": "berry",
              "persimmon/guava": "persimmon", "pumpkin/squash": "pumpkin", "nut crops": "nut"}
 
@@ -194,10 +195,13 @@ def daftar_kajian(naskah="main6"):
     keluar = sorted((i, e) for i, (s, k, e) in muat_teks_lengkap(KORPUS / "topik").items()
                     if s == "dinilai" and k == "X")
     alasan, urut, sitasi = dict(ALASAN), list(KATEGORI), kunci_disitasi(naskah)
+    metadata_pdf = baca_metadata_pdf(KORPUS / "penulis_pdf.tsv")
 
     def baris(r, status, kelompok, sebab, c1):
+        _, koreksi = metadata_pdf.get(r["key"], ([], {}))
         return {"status": status, "group": KATEGORI.get(kelompok, ""), "exclusion_reason": sebab,
-                "first_author": r["first_author"], "year": r["year"], "title": tanpa_em_dash(r["title"]),
+                "first_author": r["first_author"], "year": koreksi.get("year", r["year"]),
+                "title": tanpa_em_dash(r["title"]),
                 "source": r["source"], "doi": r["doi"],
                 "association_mechanism": nama_mekanisme(r["mekanisme"]) if c1 else "",
                 "acquisition": AKUISISI.get(r["akuisisi_manual"], "Not stated") if c1 else "",
@@ -325,7 +329,7 @@ def main():
 \bottomrule
 \endfoot
 \bottomrule
-\multicolumn{8}{@{}p{\textwidth}@{}}{\rule{0pt}{2.6ex}\textit{Note:} A plus sign joins the mechanisms that a study combines. Crop (the first crop whose fruit the study itself detected, counted, or tracked) and platform (what carried the camera) were coded from full texts where available. Three records retain provisional crop or platform labels. Not stated denotes an unrecorded value. Metric types were coded from the full text where it was read: Count, agreement between estimated and reference counts; Identity, a tracking metric such as MOTA, IDF1, HOTA, or identity switches, or a count of duplicate records; Detection, detection quality; None, no quantitative metric. Main finding: the principal result reported by the study, as coded, with values as reported. %s.}\\
+\multicolumn{8}{@{}p{\textwidth}@{}}{\rule{0pt}{2.6ex}\textit{Note:} A plus sign joins the mechanisms that a study combines. Crop (the first crop whose fruit the study itself detected, counted, or tracked) and platform (what carried the camera) were coded from full texts where available. Three records retain provisional crop or platform labels. Not stated denotes an unrecorded value. Count denotes agreement with a count reference. Identity denotes a tracking metric such as MOTA, IDF1, HOTA, identity switches, or duplicate records. Detection denotes detection quality. None indicates that none of these three outcome types was coded. Main finding gives the principal result, with values as reported. %s.}\\
 \endlastfoot
 """ % (len(rows), judul, judul, akronim_tabel("\n".join(baris)))
     OUT.write_text(kepala + "\n".join(baris) + "\n\\end{longtable}\n\\end{footnotesize}\n", newline="\n")

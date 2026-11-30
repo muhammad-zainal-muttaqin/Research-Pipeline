@@ -5,8 +5,8 @@ Scopus (tampilan STANDARD) hanya memberi penulis pertama, jadi daftar penulis
 lengkap, volume, nomor, dan halaman diambil dari Crossref berdasarkan DOI.
 Bila Crossref tidak memberi penulis, DOI, atau halaman, OpenAlex dipakai (lewat
 DOI, atau lewat judul yang sama persis dengan tahun yang sama). Daftar penulis yang
-dibaca dari PDF (--penulis-pdf) menggantikan daftar dari kedua layanan itu; kolom keempat
-berkas itu, bila diisi, adalah DOI tercetak di PDF yang menggantikan DOI Scopus. Respons kedua
+dibaca dari PDF (--penulis-pdf) menggantikan daftar dari kedua layanan itu. Isian opsional
+berkas itu mengoreksi DOI, halaman, nama prosiding, atau tahun terbit. Respons kedua
 layanan disimpan di berkas cache agar skrip dapat diulang tanpa memanggil API lagi.
 
 Contoh:
@@ -26,14 +26,14 @@ import unicodedata
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-import requests
-
 from latex_teks import ke_latex, tanpa_em_dash
 
 MAILTO = "research-pipeline@users.noreply.github.com"
 
 
 def ambil_crossref(doi):
+    import requests
+
     url = f"https://api.crossref.org/works/{doi}"
     for _ in range(3):
         try:
@@ -50,6 +50,8 @@ def ambil_crossref(doi):
 
 
 def ambil_openalex(rec):
+    import requests
+
     doi = rec.get("doi", "")
     if doi:
         url, params = f"https://api.openalex.org/works/doi:{doi}", {}
@@ -211,6 +213,18 @@ def entri(rec, msg, oa=None, penulis_pdf=None):
     return ke_latex(f"@{jenis}{{{key},\n{isi}\n}}\n")
 
 
+def baca_metadata_pdf(path):
+    metadata = {}
+    with open(path, encoding="utf-8") as f:
+        for line in f:
+            if line.strip() and not line.startswith("#"):
+                key, penulis, _, *koreksi = line.rstrip("\n").split("\t")
+                bidang = ("doi", "halaman_pdf", "wadah_pdf", "year")
+                nilai = {nama: isi for nama, isi in zip(bidang, koreksi) if isi}
+                metadata[key] = (penulis.split(" and "), nilai)
+    return metadata
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--rekaman", nargs="+", required=True,
@@ -220,7 +234,7 @@ def main():
     ap.add_argument("--cache", required=True)
     ap.add_argument("--cache-openalex", required=True)
     ap.add_argument("--penulis-pdf", required=True,
-                    help="TSV kunci, penulis (format BibTeX), sumber, lalu DOI, halaman, dan nama prosiding (opsional)")
+                    help="TSV kunci, penulis (format BibTeX), sumber, lalu DOI, halaman, nama prosiding, dan tahun (opsional)")
     ap.add_argument("--keluar", required=True)
     args = ap.parse_args()
 
@@ -236,14 +250,10 @@ def main():
                 d["key"] = r["key"]
                 pilih[r["key"]] = d
     pdf_aut = {}
-    for line in open(args.penulis_pdf, encoding="utf-8"):
-        if line.strip() and not line.startswith("#"):
-            k, aut, _, *koreksi = line.rstrip("\n").split("\t")
-            assert k in pilih, f"kunci penulis_pdf tanpa rekaman: {k}"
-            pdf_aut[k] = aut.split(" and ")
-            for bidang, nilai in zip(("doi", "halaman_pdf", "wadah_pdf"), koreksi):
-                if nilai:
-                    pilih[k][bidang] = nilai
+    for k, (penulis, koreksi) in baca_metadata_pdf(args.penulis_pdf).items():
+        assert k in pilih, f"kunci penulis_pdf tanpa rekaman: {k}"
+        pdf_aut[k] = penulis
+        pilih[k].update(koreksi)
     cache = {}
     cp = Path(args.cache)
     if cp.exists():
