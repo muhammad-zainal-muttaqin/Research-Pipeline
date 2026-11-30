@@ -387,7 +387,7 @@ def gambar_sawit(mat):
     lokasi = ["POHON", "TANAH", "CAMPUR", "KEBUN", "PABRIK", "UAV", "WEB", "?"]
     nama_l = {"POHON": "On the palm", "TANAH": "Ground or\ncollection\npoint", "CAMPUR": "Palm and\nground",
               "KEBUN": "Plantation,\nposition\nnot stated", "PABRIK": "Mill,\nconveyor, or\nlaboratory",
-              "UAV": "UAV", "WEB": "Web or\npublic set", "?": "Not\nreported"}
+              "UAV": "UAV", "WEB": "Web or\npublic set", "?": "Not stated"}
     m = defaultdict(Counter)
     for v in c3.values():
         if v["tugas"] in tugas:
@@ -414,6 +414,7 @@ def gambar_sawit(mat):
              label="Several views of one bunch or palm")
     ax2.set_xticks([2012, 2015, 2018, 2021, 2024, 2026])
     ax2.set_ylabel("Studies")
+    ax2.set_ylim(0, 1.25 * max(semua.values()))
     ax2.legend(loc="upper left")
     ax2.set_title("(b) Studies per year")
     fig.tight_layout(w_pad=1.5)
