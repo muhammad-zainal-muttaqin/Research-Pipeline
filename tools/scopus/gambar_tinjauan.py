@@ -263,7 +263,7 @@ def gambar_kerangka():
     judul2 = {"M0": "No\nassociation", "M1": "Statistical\ncorrection",
               "M2": "Appearance\nmatching", "M3": "Temporal\ntracking",
               "M4": "Geometric or 3D\nassociation", "M5": "Learned\nassociation"}
-    for i, m in enumerate(MEK):
+    for i, m in enumerate(["M0", "M1", "M3", "M2", "M4", "M5"]):
         x = 1 + i * (lebar + 1.0)
         kotak(ax, x, y0, lebar, 18, campur(WARNA_MEK[m], 0.3))
         ax.text(x + lebar / 2, y0 + 16.6, judul2[m], ha="center", va="top", fontsize=FS,
