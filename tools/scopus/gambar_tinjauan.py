@@ -157,8 +157,8 @@ def gambar_prisma():
     panah_(30, 99, 30, 93)
     ulang = list(csv.DictReader(open(ROOT / "literature/scopus-2026-09/verifikasi/.teknis/ulang_eksklusi_judul.csv")))
     kembali = sum(1 for r in ulang if r["kode"] != "X" and r["bertahan_setelah_disanggah"] == "ya")
-    kotak_teks(60, 82.5, 36, 12, f"Records excluded, n = {xj:,}\n{len(ulang):,} exclusions re-read on abstract;\n"
-          f"{kembali} returned to the next stage", abu)
+    kotak_teks(60, 82.5, 36, 12, f"Records excluded, n = {xj:,}\n(after {kembali} of {len(ulang):,} exclusions\n"
+          f"re-read on abstract were returned)", abu)
     panah_(52, 88.5, 60, 88.5)
     kotak_teks(8, 66, 44, 12, f"Records assessed on title and abstract\nn = {kand:,}\n"
           f"{kand - judul_saja} with abstract; {judul_saja} with title and source only")
@@ -253,12 +253,12 @@ def gambar_kerangka():
     y0 = 1
     lebar = 15.6
     asumsi = {
-        "M0": "No fruit appears\nin two images",
+        "M0": "Each fruit\ncontributes one\ncount by design",
         "M1": "A stable ratio\nbetween observed\nand true counts",
         "M2": "Fruit differ enough\nin appearance to be\ntold apart",
         "M3": "Ordered, overlapping\nframes; smooth camera\nmotion; static fruit",
         "M4": "Accurate pose,\nscale, and depth;\nstatic scene",
-        "M5": "Identity-labelled\ntraining data that\nmatch the conditions\nof use",
+        "M5": "Features or training\nexamples that\ndistinguish repeat\nobservations",
     }
     judul2 = {"M0": "No\nassociation", "M1": "Statistical\ncorrection",
               "M2": "Appearance\nmatching", "M3": "Temporal\ntracking",
@@ -860,7 +860,7 @@ def gambar_foto_sawit():
 JENIS_A = {"tidak ditautkan": ("No association", ABU, "o"),
            "ditautkan dengan pelacakan": ("Linked by tracking", WARNA_MEK["M3"], "s"),
            "ditautkan dengan langkah geometris": ("Linked with a geometric step", WARNA_MEK["M4"], "^")}
-JENIS_B = {"nomor identitas terbesar": ("Largest identity number", ABU, "o"),
+JENIS_B = {"nomor identitas terbesar": ("Largest identifier", ABU, "o"),
            "satu garis hitung": ("Single counting line", AKSEN2, "s"),
            "aturan hitung penulis": ("Authors' counting rule", AKSEN, "D")}
 
