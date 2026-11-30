@@ -8,6 +8,8 @@ pembaca tidak perlu menghafal kode. Nama kelompok (KATEGORI) dan alasan eksklusi
 - manuscript/source/main6-appendix-c1.tex (Lampiran A, Tabel A1)
 - manuscript/source/main6-certainty.tex (tabel tingkat kepastian temuan utama, Seksi 9.2)
   dari bukti/kepastian_klaim.tsv; tingkat dihitung dengan aturan di kepastian()
+- manuscript/output/papers/main7-supplementary-comparisons.csv: perbandingan,
+  sumber, kelompok, dan arah hasil yang dipakai untuk menghitung tabel kepastian
 - manuscript/output/papers/main6-supplementary-studies.csv: satu baris per laporan
   yang dinilai dari teks lengkap, yaitu kajian yang masuk dan laporan yang
   dikeluarkan beserta alasannya (PRISMA 2020 butir 16b)
@@ -32,7 +34,7 @@ PAPERS = ROOT / "manuscript/output/papers"
 KLAIM_TSV = ROOT / "literature/scopus-2026-09/topik/bukti/kepastian_klaim.tsv"
 OUT_KEPASTIAN = ROOT / "manuscript/source/main6-certainty.tex"
 KLAIM = {
-    "K1": "Linking observations moved the count towards the reference; one view per side undercounted and summing overcounted",
+    "K1": "Counts often approached their reference when the views, the handling of repeated observations, or both changed",
     "K2a": "Which tracker family ranked first changed between studies and between identity and count metrics",
     "K2b": "A generic appearance descriptor helped mainly when detections went missing",
     "K3a": "The rule used to count tracks changed how tracking pipelines ranked by count error",
@@ -228,12 +230,14 @@ def kepastian(rows):
 
 
 def tabel_kepastian():
-    kolom = ["klaim", "key", "kelompok", "tanaman", "acuan", "arah", "lengan_sendiri", "nilai", "lokasi"]
+    kolom = ["klaim", "key", "kelompok", "tanaman", "acuan", "arah", "lengan_sendiri",
+             "nilai", "lokasi", "pembanding"]
     rows = [dict(zip(kolom, l.rstrip("\n").split("\t"))) for l in open(KLAIM_TSV, encoding="utf-8")
             if l.strip() and not l.startswith("#")]
     for r in rows:
         if r["klaim"] not in KLAIM or r["arah"] not in ("dukung", "campur", "bantah") \
-                or r["acuan"] not in ("H", "T", "V", "A") or r["lengan_sendiri"] not in ("ya", "tidak"):
+                or r["acuan"] not in ("H", "T", "V", "A") or r["lengan_sendiri"] not in ("ya", "tidak") \
+                or not r.get("pembanding"):
             raise SystemExit(f"baris kepastian_klaim.tsv tidak sah: {r}")
     ya_tidak = {True: "Yes", False: "No"}
     baris = []
@@ -265,6 +269,29 @@ Finding & \hspace{0pt}Comparisons & Studies & Groups & Crops & Field reference &
 """
     OUT_KEPASTIAN.write_text(teks, newline="\n")
     print(len(rows), "perbandingan ->", OUT_KEPASTIAN)
+    daftar_perbandingan(rows)
+
+
+def daftar_perbandingan(rows):
+    with MAT.open(encoding="utf-8") as f:
+        studi = {r["key"]: r for r in csv.DictReader(f)}
+    grup = {g: i for i, g in enumerate(sorted({r["kelompok"] for r in rows}), 1)}
+    acuan = {"H": "Harvest or packhouse count", "T": "Hand count on the plant",
+             "V": "Manual video count", "A": "Annotated imagery"}
+    arah = {"dukung": "Supports", "campur": "Mixed", "bantah": "Opposes"}
+    keluaran = PAPERS / "main7-supplementary-comparisons.csv"
+    with keluaran.open("w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(("finding", "report_title", "year", "doi", "comparison", "evidence_group", "crop",
+                    "reference", "direction", "study_authors_method_favoured"))
+        for klaim, temuan in KLAIM.items():
+            for r in rows:
+                if r["klaim"] == klaim:
+                    sumber = studi[r["key"]]
+                    w.writerow((temuan, tanpa_em_dash(sumber["title"]), sumber["year"], sumber["doi"], r["pembanding"],
+                                grup[r["kelompok"]], r["tanaman"], acuan[r["acuan"]], arah[r["arah"]],
+                                "Yes" if r["lengan_sendiri"] == "ya" else "No"))
+    print(len(rows), "perbandingan ->", keluaran)
 
 
 def main():
