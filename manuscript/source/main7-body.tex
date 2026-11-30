@@ -397,7 +397,7 @@ Converting depth predictions into spatial links adds uncertainties that a harves
 
 \section{Oil palm: from bunch grading to a census}\label{sec:palm}
 
-A grader at a mill assigns a maturity class to a harvested bunch. A camera on a harvester locates a bunch and may estimate where to cut. A census of standing palms needs a count of unique bunches by maturity on each palm. Each task has a different reference and a different exposure to occlusion. The distinction explains why a high grading or detection score can coexist with an unresolved census problem. Of the \nPalm studies assigned to oil-palm imaging, \nPalmCls classified images of individual bunches and \nPalmDet detected bunches in a scene. \nPalmMill used mill, conveyor, or laboratory settings, and \nPalmOnTree specifically imaged bunches on the palm. The descriptive distribution is given in Supplementary Section~S8.
+At a mill, the harvested bunch is already in front of the grader. In an on-palm census, finding the bunch is part of the task, and its class denotes an expected harvest window. For example, \citet{omar2024outdoor} described ripeness indicators that include fruitlet colour and empty sockets left by detached fruitlets. The SawitMVC census classes estimate months until harvest from the visible development of a standing bunch \citep{indriani2026sawitmvc}. Correctly grading a detached bunch therefore establishes neither that an immature bunch can be found behind a frond nor when it will become harvestable. Of the \nPalm reports assigned to the oil-palm imaging group, \nPalmCls classified images of individual bunches and \nPalmDet detected bunches in a scene. Reports assigned to the multi-observation group are counted separately. \nPalmMill reports in the oil-palm group used mill, conveyor, or laboratory settings, and \nPalmOnTree imaged bunches on the palm (Supplementary Section~S8).
 
 \subsection{What grading experiments establish}
 
@@ -423,7 +423,7 @@ The target and split are particularly important when interpreting an on-palm sco
 \caption{Oil-palm census imagery in SawitMVC: (a) one palm photographed from four sides, with two examples of cross-view correspondence marked by white boxes. Labels 1 and 10 identify individual bunches in both views in which they appear; (b) bunch crops of the four census classes, from at most one month (B1) to about four months (B4) before harvest. Adapted from \citet{indriani2026sawitmvc} under a CC BY 4.0 licence.}\label{fig:fotosawit}
 \end{figure*}
 
-Fig.~\ref{fig:fotosawit} shows why this is a correspondence problem. A bunch occupies different image locations in views around the trunk and fronds hide different parts from each direction. In SawitMVC, 25.4\% of annotated bunches were seen in only one photograph \citep{indriani2026sawitmvc}. Raising the required number of views for a valid record can remove false detections, but it would also discard genuine bunches that were visible once. Conversely, accepting every detection from every view creates duplicates. The classes with similar dark surfaces add little discrimination, so the class label is a weak candidate filter near a maturity boundary. For geometry, the registration residual at bunch height needs to be compared with the separation of neighbouring bunches (Section~\ref{sec:depth}). The stereo dataset of \citet{goh2025outdoor} supplies depth at field distances, without testing this matching decision.
+A second sighting is strong evidence for some bunches and an impossible requirement for others. In the apple reconstruction of \citet{genemola2020fruitb}, requiring two views removed isolated false detections. In SawitMVC, 25.4\% of annotated bunches appeared in just one photograph \citep{indriani2026sawitmvc}. Applying the same requirement to the existing palm images would cap recall at 74.6\% of annotated bunches, even with perfect detection and matching. The bound concerns bunches visible in the recorded views. An additional photograph could reveal a previously hidden surface or a new bunch. Fig.~\ref{fig:fotosawit} illustrates the other difficulty: two sightings around a trunk can look different because a frond hides part of the bunch. Similar dark surfaces on neighbouring bunches also give weak evidence of identity. The stereo images of \citet{goh2025outdoor} provide range information, but its value for matching depends on the separation of the neighbours after the views are registered (Section~\ref{sec:depth}).
 
 \subsection{Where existing counts stop}
 
@@ -431,29 +431,29 @@ Counting on a conveyor and counting beneath a palm use different units and acqui
 
 \subsection{What SawitMVC can test}
 
-Both authors of this review co-authored SawitMVC \citep{indriani2026sawitmvc}. The published dataset contains 18{,}540 boxes for 9{,}823 bunches on 953 palms, with four to eight photographs per palm. The linked boxes provide a visible-identity reference, and each reference bunch has a census class. On 141 test palms, the published baselines show how much a count can improve without establishing correspondence.
+Both authors of this review co-authored SawitMVC \citep{indriani2026sawitmvc}. The published dataset contains 18{,}540 boxes for 9{,}823 bunches on 953 palms, with four to eight photographs per palm. The linked boxes identify the visible bunches. Their classes record the annotators' estimated harvest windows. Agreement with those labels measures agreement with the census judgement. Establishing when a bunch was actually harvested would require following it to harvest. On 141 test palms, the published baselines show how much a count can improve without establishing correspondence.
 
 \begin{table*}[!t]
 \centering
 \caption{Published SawitMVC count baselines on 141 test palms.}\label{tab:palm-baselines}
 \small
-\begin{tabularx}{\textwidth}{@{}L{3.2cm}YL{3.15cm}L{3.35cm}@{}}
+\begin{tabularx}{\textwidth}{@{}L{2.55cm}YL{2.4cm}L{3.0cm}L{1.85cm}@{}}
 \toprule
-Input & Count rule & Class counts within one bunch (\%) & Palms with all four within one (\%)\\
+Input & Count rule & Class counts within one bunch (\%) & Palms with all four within one (\%) & Mean absolute error (bunches)\\
 \midrule
-Annotated boxes & Sum across views & 50.00 & 6.38\\
-Annotated boxes & Divide by training-set duplication ratio & 95.57 & 86.52\\
-Annotated boxes & Support vector regression on view counts & 96.81 & 88.65\\
-Detector boxes & Divide by the same ratio & 72.34 & 30.50\\
-Detector boxes & Support vector regression on view counts & 75.35 & 33.33\\
+Annotated boxes & Sum across views & 50.00 & 6.38 & 2.142\\
+Annotated boxes & Divide by training-set duplication ratio & 95.57 & 86.52 & 0.356\\
+Annotated boxes & Support vector regression on view counts & 96.81 & 88.65 & 0.303\\
+Detector boxes & Divide by the same ratio & 72.34 & 30.50 & 1.119\\
+Detector boxes & Support vector regression on view counts & 75.35 & 33.33 & 1.027\\
 \bottomrule
 \end{tabularx}
 
 \smallskip
-\parbox{\textwidth}{\rmfamily\footnotesize\textit{Note:} The reference includes bunches annotated in at least one image. For each class, accuracy is the fraction of palms within one bunch of the reference. Class accuracy averages those four fractions. Palm accuracy is the fraction of palms meeting the tolerance in all four classes.}
+\parbox{\textwidth}{\rmfamily\footnotesize\textit{Note:} The reference includes bunches annotated in at least one image. For each class, accuracy is the fraction of palms within one bunch of the reference. Class accuracy averages those four fractions. Palm accuracy is the fraction meeting the tolerance in all four classes. Mean absolute error is computed per palm in each class and averaged across classes.}
 \end{table*}
 
-Dividing the annotated box counts by the fitted duplication ratio of 1.89 gave a mean class accuracy of 95.57\% within one bunch of the annotated reference (Table~\ref{tab:palm-baselines}). Support vector regression increased the mean to 96.81\%. Neither method decides which boxes belong to the same bunch. The tolerance is also lenient for classes with low counts. With the detector replacing annotated boxes, the mean signed error of the ratio method rose from \(+0.009\) to \(+0.381\) bunches per palm and class. The ratio was fitted to annotation counts and held fixed when applied to predictions. The difference therefore combines detection errors with any mismatch between the ratio and detector outputs. Refitting the ratio on detector outputs from training palms would make a comparison with an association method more informative.
+The meaning of a good count depends on the harvest decision. A palm bearing one bunch due in the next month would meet a tolerance of one even if the system predicted zero for that class. The class due within a month accounted for 9.7\% of the annotated bunches in the full dataset \citep{indriani2026sawitmvc}. Table~\ref{tab:palm-baselines} gives mean absolute error alongside the tolerance scores. With the same duplication factor of 1.89, this error rose from 0.356 with annotated boxes to 1.119 with detector boxes. The factor was fitted to annotations, so the increase includes any mismatch between the fitted factor and the detector outputs. Even an exact count for a palm would leave open which bunch a crew should revisit.
 
 The next experiment can separate what the detector finds from what the matcher links. On the existing test palms, a correspondence method can first receive the annotated boxes and be assessed for splits and merges, then receive detector boxes and be assessed for the complete inventory. The count baselines should be fitted on the training palms under each input condition. The four classes should be evaluated after matching, with a unique-bunch confusion matrix and misses by class. Holding out a plantation can probe transfer across the available sites. A broader claim about a full census additionally needs new palms and a field reference that includes bunches hidden from all photographs.
 
