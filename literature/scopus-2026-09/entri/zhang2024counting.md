@@ -5,7 +5,7 @@
 |---|---|
 | Kunci BibTeX | `zhang2024counting` |
 | Judul asli | Counting tomatoes with different maturities using ultra-depth masking and improved YOLOv8 |
-| Penulis | Zhang, R.; others |
+| Penulis | Zhang, Runchi; Zhou, Yuncheng; Hou, Yuhan; Liu, Zeyu; Zhao, Hongge; Zhao, Yuhan |
 | Tahun | 2024 |
 | Venue | Nongye Gongcheng Xuebao Transactions of the Chinese Society of Agricultural Engineering |
 | Kode | C1 (Gabungan beberapa pengamatan) |

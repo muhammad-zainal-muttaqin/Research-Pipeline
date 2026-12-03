@@ -5,7 +5,7 @@
 |---|---|
 | Kunci BibTeX | `lou2024online` |
 | Judul asli | Online target detection and fast localisation of citrus fruits in irregularly disturbed state |
-| Penulis | Lou, H.; others |
+| Penulis | Lou, Huanhuan; Li, Guanglin; Fu, Xinglan; Li, Li; Wang, Xu; Huang, Weidong; Fu, Taige |
 | Tahun | 2024 |
 | Venue | Nongye Gongcheng Xuebao Transactions of the Chinese Society of Agricultural Engineering |
 | Kode | C1 (Gabungan beberapa pengamatan) |

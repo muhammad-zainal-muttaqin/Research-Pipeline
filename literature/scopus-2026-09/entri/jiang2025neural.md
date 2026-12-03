@@ -5,7 +5,7 @@
 |---|---|
 | Kunci BibTeX | `jiang2025neural` |
 | Judul asli | Neural Radiance Fields for Plot-level Cotton Crop Three-dimensional Reconstruction and Yield Estimation |
-| Penulis | Jiang, Lizhi; Li, Changying; Chee, Peng W; Fu, Longsheng |
+| Penulis | Jiang, Lizhi; Li, Changying; Chee, Peng W.; Fu, Longsheng |
 | Tahun | 2025 |
 | Venue | 2025 Asabe Annual International Meeting |
 | Kode | C1 (Gabungan beberapa pengamatan) |

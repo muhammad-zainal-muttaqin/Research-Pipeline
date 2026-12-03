@@ -44,10 +44,9 @@ mengikuti PRISMA 2020 sejauh butirnya berlaku untuk tinjauan pemetaan
 | Lolos tahap abstrak, dicari teks lengkapnya (Scopus) | 1.013 |
 | Rekaman metode lain (Liu dan Ampatzidis 2026; empat kajian dari daftar pustaka), dicari teks lengkapnya | 5 |
 | Teks lengkap tidak diperoleh (tidak ada `pdf/<kunci>.pdf`) | 12 |
-| Teks lengkap diperoleh, menunggu keputusan peninjau | 1 |
-| Dinilai dari teks lengkap (1.000 Scopus dan 5 metode lain) | 1.005 |
+| Dinilai dari teks lengkap (1.001 Scopus dan 5 metode lain) | 1.006 |
 | Dikeluarkan pada tahap teks lengkap (E1 2, E2 12, E3 2, E5 27, E8 4) | 47 |
-| Total masuk peta (953 Scopus dan 5 metode lain) | 958 |
+| Total masuk peta (954 Scopus dan 5 metode lain) | 959 |
 
 Tahap teks lengkap (18 November 2026, ditambah 325 PDF baru pada 20 November 2026, 3 PDF baru pada 21 November 2026, 123 PDF baru pada 23 November 2026, 10 PDF baru pada 24 November 2026, 20 PDF baru pada 27 November 2026, 42 PDF baru pada 29 November 2026, dan 1 PDF baru pada 3 Desember 2026): korpus dibatasi pada kajian yang PDF-nya
 ada di `pdf/`. Keputusan per kajian ada di `topik/penyaringan/teks_lengkap.txt`.
@@ -80,7 +79,7 @@ Kode yang sama dipakai pada tahap teks lengkap.
 |---|---|---:|
 | C1 | Metode yang menggabungkan beberapa pengamatan buah yang sama (video, beberapa pandang, pindaian berulang) | 256 |
 | C2 | Pencacahan atau estimasi hasil dari satu pandang | 171 |
-| C3 | Pencitraan TBS kelapa sawit, termasuk grading di pabrik dan brondolan | 165 |
+| C3 | Pencitraan TBS kelapa sawit, termasuk grading di pabrik dan brondolan | 166 |
 | C4 | Atribut kelas disertai pencacahan dari citra tunggal | 44 |
 | C5 | Deteksi, lokalisasi, atau pengukuran buah dengan depth, 3D, atau modalitas non-RGB | 113 |
 | R | Tinjauan terdahulu | 122 |

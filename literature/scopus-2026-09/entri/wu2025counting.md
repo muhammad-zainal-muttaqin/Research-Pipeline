@@ -5,7 +5,7 @@
 |---|---|
 | Kunci BibTeX | `wu2025counting` |
 | Judul asli | Counting and Spatial Distribution of Camellia oleifera Fruits Based on YOLO-LGC |
-| Penulis | Wu, D.; others |
+| Penulis | Wu, Delin; Liu, Yinghao; Huang, Keyue; Li, Gonglei; Jiang, Jie; Wang, Rongyan |
 | Tahun | 2025 |
 | Venue | Nongye Jixie Xuebao Transactions of the Chinese Society for Agricultural Machinery |
 | Kode | C1 (Gabungan beberapa pengamatan) |

@@ -5,7 +5,7 @@
 |---|---|
 | Kunci BibTeX | `bolouri2024cottonsense` |
 | Judul asli | CottonSense: A high-throughput field phenotyping system for cotton fruit segmentation and enumeration on edge devices |
-| Penulis | Bolouri, Farshad; Kocoglu, Yildirim; Lorraine B Pabuayon, Irish; Lorin Ritchie, Glen; Sari-Sarraf, Hamed |
+| Penulis | Bolouri, Farshad; Kocoglu, Yildirim; Pabuayon, Irish Lorraine B; Ritchie, Glen Lorin; Sari-Sarraf, Hamed |
 | Tahun | 2024 |
 | Venue | Computers and Electronics in Agriculture |
 | Kode | C1 (Gabungan beberapa pengamatan) |

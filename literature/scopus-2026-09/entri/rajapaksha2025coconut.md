@@ -5,7 +5,7 @@
 |---|---|
 | Kunci BibTeX | `rajapaksha2025coconut` |
 | Judul asli | Coconut Bunch Intelligence System: Image -Based Maturity Classification and Nut Count Prediction |
-| Penulis | R.M.P.U.Rajapaksha; Adikaram, K.K.L.B.; I.R.Palihakkara |
+| Penulis | Rajapaksha, R. M. P. U.; Adikaram, K. K. L. B.; Palihakkara, I. R. |
 | Tahun | 2025 |
 | Venue | 4th International Conference on Image Processing and Robotics Iciprob 2026 |
 | Kode | C4 (Atribut kelas dan pencacahan) |

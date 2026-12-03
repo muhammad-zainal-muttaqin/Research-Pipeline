@@ -5,7 +5,7 @@
 |---|---|
 | Kunci BibTeX | `sandi2026implementation` |
 | Judul asli | Implementation and Optimization of a Machine Learning Model for Pineapple Fruit Counting in Aerial Imagery |
-| Penulis | Sand\'\i, Johnny Zaet Aguero; Jim\'enez, Jason Leit\'on; Mena, Luis Diego Noguera |
+| Penulis | Aguero Sand\'\i, Johnny Zaet; Leit\'on Jim\'enez, Jason; Noguera Mena, Luis Diego |
 | Tahun | 2026 |
 | Venue | 2026 6th International Conference on Innovative Research in Applied Science Engineering and Technology Iraset 2026 |
 | Kode | C1 (Gabungan beberapa pengamatan) |

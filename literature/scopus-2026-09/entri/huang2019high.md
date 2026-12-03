@@ -5,7 +5,7 @@
 |---|---|
 | Kunci BibTeX | `huang2019high` |
 | Judul asli | High-throughput image analysis framework for fruit detection, localization and measurement from video streams |
-| Penulis | Huang, Yi Hsuan; Lin, Ta Te |
+| Penulis | Huang, Yi-Hsuan; Lin, Ta-Te |
 | Tahun | 2019 |
 | Venue | 2019 Asabe Annual International Meeting |
 | Kode | C1 (Gabungan beberapa pengamatan) |

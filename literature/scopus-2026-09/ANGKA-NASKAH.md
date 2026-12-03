@@ -8,15 +8,15 @@ Dibuat `tools/scopus/angka_naskah.py`; jangan disunting tangan. Teks naskah mema
 - Dibuang menurut tipe dokumen 166; judul disaring 5,723; dikeluarkan di tahap judul 4,578
 - Dinilai kelayakannya dari judul dan abstrak 1,145 (dengan abstrak 891; judul dan sumber saja 254)
 - Dikeluarkan di tahap kelayakan abstrak 132: E1 23, E2 18, E3 25, E4 1, E5 60, E6 4, E7 1
-- Laporan dicari teks lengkapnya 1013; tidak diperoleh 13 (C1 1, C2 4, C3 4, C4 0, C5 4, R 0, T 0)
+- Laporan dicari teks lengkapnya 1013; tidak diperoleh 12 (C1 1, C2 4, C3 3, C4 0, C5 4, R 0, T 0)
 - PDF ada, menunggu penilaian teks lengkap 0 (C1 0, C2 0, C3 0, C4 0, C5 0, R 0, T 0)
-- Dinilai dari teks lengkap 1000; dikeluarkan 47: E1 2, E2 12, E3 2, E5 27, E8 4
-- Masuk dari Scopus 953: C1 255, C2 169, C3 165, C4 44, C5 112, R 121, T 87
+- Dinilai dari teks lengkap 1001; dikeluarkan 47: E1 2, E2 12, E3 2, E5 27, E8 4
+- Masuk dari Scopus 954: C1 255, C2 169, C3 166, C4 44, C5 112, R 121, T 87
 - Metode lain 5, teks lengkap diperoleh 5: liu2026shaping (R), payne2014estimating (C2), apoloapolo2020deep (C1), choi2015machine (C5), kwon2024enhancing (C2)
-- Total kajian masuk 958
-- Kajian per tahun: 2012: 9, 2013: 12, 2014: 12, 2015: 16, 2016: 21, 2017: 25, 2018: 28, 2019: 38, 2020: 65, 2021: 70, 2022: 85, 2023: 114, 2024: 152, 2025: 182, 2026: 128, 2027: 1
+- Total kajian masuk 959
+- Kajian per tahun: 2012: 9, 2013: 12, 2014: 12, 2015: 16, 2016: 21, 2017: 25, 2018: 28, 2019: 38, 2020: 65, 2021: 70, 2022: 85, 2023: 114, 2024: 153, 2025: 182, 2026: 128, 2027: 1
 - Multi-pengamatan per tahun: 2012: 2, 2013: 2, 2014: 4, 2015: 1, 2016: 3, 2017: 3, 2018: 4, 2019: 9, 2020: 16, 2021: 19, 2022: 21, 2023: 33, 2024: 43, 2025: 58, 2026: 38
-- Dengan abstrak 752 dari 958; PDF teks lengkap 958 (teks terekstrak 958); multi-pengamatan dengan PDF 256 dari 256
+- Dengan abstrak 753 dari 959; PDF teks lengkap 959 (teks terekstrak 959); multi-pengamatan dengan PDF 256 dari 256
 - Peta istilah: 43 istilah, 307 tautan; istilah identitas 24-36 kajian; detection 582; counting 404
 
 ## Seksi 3: kajian multi-pengamatan
@@ -64,11 +64,11 @@ Dibuat `tools/scopus/angka_naskah.py`; jangan disunting tangan. Teks naskah mema
 
 ## Seksi 8: kelapa sawit
 
-- Kajian 165 (matriks: 165)
-- Tugas: KLS 70, DET 41, MUTU 18, SENSOR 17, LF 12, DATA 4, HIT 3
-- Lokasi: PABRIK 45, KEBUN 34, ? 29, POHON 21, WEB 15, TANAH 13, CAMPUR 5, UAV 3
-- Modalitas: RGB 139, TERMAL 5, MSI 4, RGB+DEPTH 3, RGB+LASER 3, HSI 2, RGB+NIR 1, RGB+RADAR 1, MSI+NIR 1, STEREO 1, MSI+HSI 1, LIDAR 1, MSI+TERMAL 1, LASER 1, RGB+NIR+DEPTH 1
-- Multipandang Y: 18; kelas per instans Y: 124
+- Kajian 166 (matriks: 166)
+- Tugas: KLS 71, DET 41, MUTU 18, SENSOR 17, LF 12, DATA 4, HIT 3
+- Lokasi: PABRIK 46, KEBUN 34, ? 29, POHON 21, WEB 15, TANAH 13, CAMPUR 5, UAV 3
+- Modalitas: RGB 140, TERMAL 5, MSI 4, RGB+DEPTH 3, RGB+LASER 3, HSI 2, RGB+NIR 1, RGB+RADAR 1, MSI+NIR 1, STEREO 1, MSI+HSI 1, LIDAR 1, MSI+TERMAL 1, LASER 1, RGB+NIR+DEPTH 1
+- Multipandang Y: 18; kelas per instans Y: 125
 - Kajian pencacahan (HIT): hamdani2026automated, naftali2024palm, prasetyo2020automatic
 - Kajian multipandang: arief2026machine, cherie2015advance, cherie2015optical, cherie2020optical, cherie2021non, fadilah2012intelligent, hidayat2024establishing, junior2023video, naftali2024palm, omar2024outdoor, salambue2018investigation, shiddiq2022volume, shiddiq2024multispectral, shiddiq2024neural, suharjito2023annotated, suharjito2023real, suharjito2025oil, wang2024novel
 

@@ -5,7 +5,7 @@
 |---|---|
 | Kunci BibTeX | `wang2024multi` |
 | Judul asli | Multi Perspective Point Cloud Reconstruction Method for Sweet Pepper Fruit under Occlusion Conditions |
-| Penulis | Wang, Y.; others |
+| Penulis | Wang, Yu; Yi, Zhenfeng; Tan, Wenchao; Guo, Jinju; Zhou, Xingxing; Zhao, Junhong |
 | Tahun | 2024 |
 | Venue | Nongye Jixie Xuebao Transactions of the Chinese Society for Agricultural Machinery |
 | Kode | C1 (Gabungan beberapa pengamatan) |

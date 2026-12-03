@@ -5,7 +5,7 @@
 |---|---|
 | Kunci BibTeX | `zhao2020automatic` |
 | Judul asli | Automatic sweet pepper detection based on point cloud images using subtractive clustering |
-| Penulis | Zhao, Xiaokang; Li, Hao; Zhu, Qibing; Huang, Min; Guo, Ya; Qin, Jianwei; 2. USDA/ARS Environmental Microbial; Food Safety Laboratory, Beltsville Agricultural Research Center, Bldg., 303, BARC-East, 10300 Baltimore Ave., MD 20705-2350, USA |
+| Penulis | Zhao, Xiaokang; Li, Hao; Zhu, Qibing; Huang, Min; Guo, Ya; Qin, Jianwei |
 | Tahun | 2020 |
 | Venue | International Journal of Agricultural and Biological Engineering |
 | Kode | C1 (Gabungan beberapa pengamatan) |

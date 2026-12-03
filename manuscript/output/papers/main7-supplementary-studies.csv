@@ -497,6 +497,7 @@ Included,Oil-palm studies,,Khamis N.,2022,Comparison of Palm Oil Fresh Fruit Bun
 Included,Oil-palm studies,,Kiet V.M.,2025,A Study of Oil Palm Fruit Ripeness Using YOLOv8 for Smart Agriculture Applications,Is3c 2025 International Symposium on Computer Consumer and Control,10.1109/is3c65361.2025.11131089,,,no
 Included,Oil-palm studies,,Kurniawan R.,2025,Advancing palm oil fruit ripeness classification using transfer learning in deep neural networks,Bulletin of Electrical Engineering and Informatics,10.11591/eei.v14i2.8651,,,no
 Included,Oil-palm studies,,Kurniawan R.,2025,Classification of palm oil fruit ripeness based on AlexNet deep Convolutional Neural Network,Sinergi Indonesia,10.22441/sinergi.2025.1.019,,,no
+Included,Oil-palm studies,,Kusumawardani R.,2024,Integrated deep and classical machine learning for ripeness classification of oil-palm fresh fruit bunches,International Journal of Quality Engineering and Technology,10.1504/ijqet.2024.147902,,,no
 Included,Oil-palm studies,,Laddawong P.,2025,Federated Learning for Grading Oil Palm Fruit Ripeness in the Oil Palm Industry,Applied Computational Intelligence and Soft Computing,10.1155/acis/9241523,,,no
 Included,Oil-palm studies,,Laddawong P.,2025,Privacy-Preserving Federated Learning in Oil Palm Industry for Fresh Fruit Bunch Ripeness Grading,Journal of Advances in Information Technology,10.12720/jait.16.3.434-446,,,no
 Included,Oil-palm studies,,Lai J.W.,2022,Real-Time Detection of Ripe Oil Palm Fresh Fruit Bunch Based on YOLOv4,IEEE Access,10.1109/access.2022.3204762,,,yes
@@ -773,12 +774,12 @@ Included,Earlier reviews,,Ghazalli S.A.,2023,Short Review on Palm Oil Fresh Frui
 Included,Earlier reviews,,Ghonimy M.,2026,"Robotic Fruit Harvesting Systems: Integration of Perception, Manipulation, and Detachment for Autonomous Harvesting",Agronomy,10.3390/agronomy16121127,,,no
 Included,Earlier reviews,,Goh J.Y.,2025,Fresh Fruit Bunch Ripeness Classification Methods: A Review,Food and Bioprocess Technology,10.1007/s11947-024-03483-0,,,yes
 Included,Earlier reviews,,Gong X.,2025,Fruit Detection Methods Based on Deep Learning in Agricultural Planting: A Systematic Literature Review,IEEE Access,10.1109/access.2025.3573364,,,yes
-Included,Earlier reviews,,Gongal A.,2015,Sensors and systems for fruit detection and localization: A review,Computers and Electronics in Agriculture,10.1016/j.compag.2015.05.021,,,no
+Included,Earlier reviews,,Gongal A.,2015,Sensors and systems for fruit detection and localization: A review,Computers and Electronics in Agriculture,10.1016/j.compag.2015.05.021,,,yes
 Included,Earlier reviews,,Gunawan T.S.,2026,Drone and deep learning-based instrumentation for palm fruit detection and yield measurement: A Southeast Asian roadmap,IEEE Instrumentation and Measurement Magazine,10.1109/mim.2026.11224873,,,yes
 Included,Earlier reviews,,Han D.,2026,Advances in Recognition Methods for Fruit and Vegetable Harvesting,Agriculture Switzerland,10.3390/agriculture16171924,,,no
 Included,Earlier reviews,,Han K.,2026,What's next in agri-vision: A review of Vision Transformers and Vision Mamba in crop management,Computers and Electronics in Agriculture,10.1016/j.compag.2026.111551,,,no
 Included,Earlier reviews,,Hao T.K.,2024,AUTONOMOUS HARVESTING ROBOT FOR OIL PALM PLANTATION: A REVIEW,Journal of Oil Palm Research,10.21894/jopr.2024.0008,,,no
-Included,Earlier reviews,,He L.,2022,Fruit yield prediction and estimation in orchards: A state-of-the-art comprehensive review for both direct and indirect methods,Computers and Electronics in Agriculture,10.1016/j.compag.2022.106812,,,no
+Included,Earlier reviews,,He L.,2022,Fruit yield prediction and estimation in orchards: A state-of-the-art comprehensive review for both direct and indirect methods,Computers and Electronics in Agriculture,10.1016/j.compag.2022.106812,,,yes
 Included,Earlier reviews,,Hidayat T.,2024,"Oil Palm Fruit Ripeness Detection Technique: Analysis, Challenges, and Opportunities",2024 International Conference on Information Technology Systems and Innovation Icitsi 2024 Proceedings,10.1109/icitsi65188.2024.10929459,,,no
 Included,Earlier reviews,,Hou G.,2023,An Overview of the Application of Machine Vision in Recognition and Localization of Fruit and Vegetable Harvesting Robots,Agriculture Switzerland,10.3390/agriculture13091814,,,no
 Included,Earlier reviews,,Hua X.,2023,A Review of Target Recognition Technology for Fruit Picking Robots: From Digital Image Processing to Deep Learning,Applied Sciences Switzerland,10.3390/app13074160,,,no
@@ -789,7 +790,7 @@ Included,Earlier reviews,,Kamal A.,2024,Machine Vision for Automated Maturity Gr
 Included,Earlier reviews,,Kamaruzaman A.S.F.,2023,Systematic literature review: application of deep learning processing technique for fig fruit detection and counting,Bulletin of Electrical Engineering and Informatics,10.11591/eei.v12i2.4455,,,no
 Included,Earlier reviews,,Khan N.,2021,"Oil palm and machine learning: Reviewing one decade of ideas, innovations, applications, and gaps",Agriculture Switzerland,10.3390/agriculture11090832,,,no
 Included,Earlier reviews,,Kipli K.,2023,Deep learning applications for oil palm tree detection and counting,Smart Agricultural Technology,10.1016/j.atech.2023.100241,,,no
-Included,Earlier reviews,,Koirala A.,2019,Deep learning – Method overview and review of use for fruit detection and yield estimation,Computers and Electronics in Agriculture,10.1016/j.compag.2019.04.017,,,no
+Included,Earlier reviews,,Koirala A.,2019,Deep learning – Method overview and review of use for fruit detection and yield estimation,Computers and Electronics in Agriculture,10.1016/j.compag.2019.04.017,,,yes
 Included,Earlier reviews,,Lai J.W.,2023,Oil Palm Fresh Fruit Bunch Ripeness Detection Methods: A Systematic Review,Agriculture Switzerland,10.3390/agriculture13010156,,,yes
 Included,Earlier reviews,,Li B.,2018,Advances in non-destructive early assessment of fruit ripeness towards defining optimal time of harvest and yield prediction: a review,Plants,10.3390/plants7010003,,,no
 Included,Earlier reviews,,Li S.,2025,A Review of Optical-Based Three-Dimensional Reconstruction and Multi-Source Fusion for Plant Phenotyping,Sensors,10.3390/s25113401,,,no
@@ -800,7 +801,7 @@ Included,Earlier reviews,,Li Z.,2025,A Review of Crop Attribute Monitoring Techn
 Included,Earlier reviews,,Liu Q.,2026,RECENT ADVANCES SURVEY IN COMPUTER VISION AND ARTIFICIAL INTELLIGENCE FOR FRUIT DETECTION,Inmateh Agricultural Engineering,10.35633/inmateh-79-28,,,no
 Included,Earlier reviews,,Liu Q.,2026,A systematic review on deep learning techniques for maturity classification of tomato fruit on plants,Smart Agricultural Technology,10.1016/j.atech.2026.102155,,,no
 Included,Earlier reviews,,Liu S.,2024,Research progress and prospect of key technologies of fruit target recognition for robotic fruit picking,Frontiers in Plant Science,10.3389/fpls.2024.1423338,,,no
-Included,Earlier reviews,,Liu S.,2027,Shaping the future of citrus yield prediction with multimodal data fusion and machine learning: a systematic review,Computers and Electronics in Agriculture,10.1016/j.compag.2026.112418,,,no
+Included,Earlier reviews,,Liu S.,2027,Shaping the future of citrus yield prediction with multimodal data fusion and machine learning: a systematic review,Computers and Electronics in Agriculture,10.1016/j.compag.2026.112418,,,yes
 Included,Earlier reviews,,Liu W.,2026,"LiDAR in precision agriculture for orchards and perennial tree crops: bibliometric analysis, sensor technologies, and algorithmic workflows",Computers and Electronics in Agriculture,10.1016/j.compag.2026.112049,,,no
 Included,Earlier reviews,,Liu X.,2023,A comprehensive review on acquisition of phenotypic information of Prunoideae fruits: Image technology,Frontiers in Plant Science,10.3389/fpls.2022.1084847,,,no
 Included,Earlier reviews,,Lu Y.,2020,A survey of public datasets for computer vision tasks in precision agriculture,Computers and Electronics in Agriculture,10.1016/j.compag.2020.105760,,,no
@@ -808,7 +809,7 @@ Included,Earlier reviews,,Lv M.,2025,A Comprehensive Review of Deep Learning in 
 Included,Earlier reviews,,Ma J.,2024,State-of-the-Art Techniques for Fruit Maturity Detection,Agronomy,10.3390/agronomy14122783,,,no
 Included,Earlier reviews,,Ma J.,2026,Frontiers and advances of deep learning-based fruit and vegetable image analysis,Computers and Electronics in Agriculture,10.1016/j.compag.2025.111256,,,no
 Included,Earlier reviews,,Magalhães S.A.,2022,Active Perception Fruit Harvesting Robots: A Systematic Review,Journal of Intelligent and Robotic Systems Theory and Applications,10.1007/s10846-022-01595-3,,,no
-Included,Earlier reviews,,Magro R.B.,2023,Computational Models in Precision Fruit Growing: Reviewing the Impact of Temporal Variability on Perennial Crop Yield Assessment,SN Computer Science,10.1007/s42979-023-02103-6,,,no
+Included,Earlier reviews,,Magro R.B.,2023,Computational Models in Precision Fruit Growing: Reviewing the Impact of Temporal Variability on Perennial Crop Yield Assessment,SN Computer Science,10.1007/s42979-023-02103-6,,,yes
 Included,Earlier reviews,,Maheswari P.,2021,Intelligent Fruit Yield Estimation for Orchards Using Deep Learning Based Semantic Segmentation Techniques: A Review,Frontiers in Plant Science,10.3389/fpls.2021.684328,,,no
 Included,Earlier reviews,,Makky M.,2016,Trend in non-destructive quality inspections for oil palm fresh fruits bunch in Indonesia,International Food Research Journal,,,,no
 Included,Earlier reviews,,Maulana D.,2026,Systematic Review of Quantization-Optimized Lightweight Transformer Architectures for Real-Time Fruit Ripeness Detection on Edge Devices,Computers,10.3390/computers15010069,,,no
@@ -836,7 +837,7 @@ Included,Earlier reviews,,Rani N.,2024,A systematic review and comparative meta-
 Included,Earlier reviews,,Rani N.,2025,Non-destructive Mathematical Modeling Techniques for Fruit Volume Estimation: A Systematic Review and Meta-analysis,Indian Journal of Agricultural Research,10.18805/ijare.a-6311,,,no
 Included,Earlier reviews,,Rizzo M.,2023,Fruit ripeness classification: A survey,Artificial Intelligence in Agriculture,10.1016/j.aiia.2023.02.004,,,no
 Included,Earlier reviews,,Rojas Santelices I.,2025,Artificial Vision Systems for Fruit Inspection and Classification: Systematic Literature Review,Sensors,10.3390/s25051524,,,no
-Included,Earlier reviews,,Rong Z.,2026,Research progress on precision orchard yield estimation based on multi-source information perception sensors,Frontiers in Plant Science,10.3389/fpls.2026.1759956,,,no
+Included,Earlier reviews,,Rong Z.,2026,Research progress on precision orchard yield estimation based on multi-source information perception sensors,Frontiers in Plant Science,10.3389/fpls.2026.1759956,,,yes
 Included,Earlier reviews,,Rosbi M.,2025,A PICTURE OF RIPENESS: INVESTIGATING IMAGE-BASED TECHNIQUES FOR OIL PALM FRUIT GRADING,Journal of Oil Palm Research,10.21894/jopr.2024.0015,,,no
 Included,Earlier reviews,,Saleem M.H.,2021,Automation in Agriculture by Machine and Deep Learning Techniques: A Review of Recent Developments,Precision Agriculture,10.1007/s11119-021-09806-x,,,no
 Included,Earlier reviews,,Shi X.,2025,Advances in Object Detection and Localization Techniques for Fruit Harvesting Robots,Agronomy,10.3390/agronomy15010145,,,no

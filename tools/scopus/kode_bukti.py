@@ -235,7 +235,7 @@ def muat_doi_pdf(path):
     for line in open(path, encoding="utf-8"):
         if line.strip() and not line.startswith("#"):
             k, _, _, *d = line.rstrip("\n").split("\t")
-            if d:
+            if d and d[0]:
                 doi[k] = d[0]
     return doi
 

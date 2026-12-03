@@ -5,7 +5,7 @@
 |---|---|
 | Kunci BibTeX | `nordin2026systematic` |
 | Judul asli | A Systematic Literature Review of Palm Oil Maturity Detection via Deep Learning Approaches |
-| Penulis | Misro, Md Yushalify |
+| Penulis | Nordin, Mohamad Ekram; Misro, Md Yushalify |
 | Tahun | 2026 |
 | Venue | Asia Pacific Journal of Information Technology and Multimedia |
 | Kode | R (Tinjauan terdahulu) |

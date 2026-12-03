@@ -5,7 +5,7 @@
 |---|---|
 | Kunci BibTeX | `zhang2019fast` |
 | Judul asli | Fast Detection and Yield Estimation of Ripe Citrus Fruit Based on Machine Vision |
-| Penulis | Zhang, X.; others |
+| Penulis | Zhang, Xiaohua; Ma, Ruijun; Wu, Zhuokui; Huang, Zehong; Wang, Jiahui |
 | Tahun | 2019 |
 | Venue | Guangdong Agricultural Sciences |
 | Kode | C2 (Pencacahan satu pandang) |

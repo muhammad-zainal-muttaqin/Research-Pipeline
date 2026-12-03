@@ -3,7 +3,7 @@
 Tinjauan `main6` menyaring 6.491 artikel Scopus dengan bantuan AI. Sebanyak
 1.013 artikel lolos tahap judul dan abstrak, ditambah lima artikel dari luar
 pencarian. Hanya artikel yang PDF-nya tersedia yang dinilai dari teks
-lengkapnya (1.005), dan 958 di antaranya masuk peta.
+lengkapnya (1.006), dan 959 di antaranya masuk peta.
 Folder ini berisi lembar pemeriksaannya, mengikuti rencana Bu Fatma
 (29 September 2026, salinan di [`rencana/index.html`](rencana/index.html)).
 
@@ -59,6 +59,7 @@ sawit dan Husin dkk. 2021 dikeluarkan, dengan persetujuan peninjau. Butir yang m
 | PDF tambahan kesembilan belas (27 November 2026) | Naskah Aguero Sandí dkk. 2026 dari pengguna | Pencacahan nanas pada ortomosaik pindah dari kelompok satu pandang ke kelompok beberapa pengamatan (C1). Peta 925 kajian; disetujui peninjau |
 | PDF tambahan kedua puluh (29 November 2026) | 40 laporan dari daftar PDF yang belum ada | 32 masuk: Yang dkk. 2026 (bluberi, dua pandang), Subasinghe dkk. 2026 (kelapa, dua sisi), dan Devanna dkk. 2023 (anggur, panorama) pindah ke kelompok beberapa pengamatan (C1); Priyanka dkk. 2024 pindah ke kelas pada citra tunggal (C4). Delapan dikeluarkan: Aral, Sugiyama, Shrawne, Maheswari (2022), dan Choudhary karena hitungan tidak dievaluasi; Liu (2026) dan Shao (2024) karena hanya di laboratorium; Le (2026) karena laporan kedua dari kajian Samya dkk. 2025. Kode 9 kajian sawit diperbaiki dari teks lengkap. Peta 957 kajian; disetujui peninjau |
 | PDF tambahan kedua puluh satu (29 November 2026) | Yu dkk. 2025 dan Makky 2016 | Yu dkk. 2025 dikeluarkan (deteksi cabai tanpa evaluasi pencacahan). Makky 2016 tetap tinjauan terdahulu dan masuk Tabel S10; PDF dikirim penulisnya. Peta 958 kajian; disetujui peninjau |
+| PDF tambahan kedua puluh dua (3 Desember 2026) | Kusumawardani dkk. 2024, diunduh pengguna | Tetap kajian sawit (klasifikasi kematangan tandan di *loading ramp* pabrik dari satu foto per tandan; tanpa pencacahan atau penggabungan pandang). Peta 959 kajian; disetujui peninjau |
 
 
 ## Langkah berikutnya

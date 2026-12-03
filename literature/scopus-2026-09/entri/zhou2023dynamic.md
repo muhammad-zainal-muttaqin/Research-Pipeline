@@ -5,7 +5,7 @@
 |---|---|
 | Kunci BibTeX | `zhou2023dynamic` |
 | Judul asli | A Dynamic Object Counting Method for Strawberry Fruits using Vision Transformer Networks and Kalman Filter Tracking |
-| Penulis | Zhou, Xuehai XZ; Zhang, Yuyang YZ; Sun, Shangpeng Sun SS; Rosenbaum, Phil PR |
+| Penulis | Zhou, Xuehai; Zhang, Yuyang; Sun, Shangpeng; Rosenbaum, Phil |
 | Tahun | 2023 |
 | Venue | 2023 Asabe Annual International Meeting |
 | Kode | C1 (Gabungan beberapa pengamatan) |

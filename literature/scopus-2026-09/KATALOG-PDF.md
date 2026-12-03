@@ -1,6 +1,6 @@
 # Katalog PDF Korpus main6
 
-Katalog ini memuat 958 kajian korpus `main6` yang PDF-nya tersedia, dari 958 kajian dalam peta. Kajian dikelompokkan menurut kode penyaringan dan diurutkan dari tahun terbaru. Katalog dihasilkan `tools/scopus/katalog_pdf.py` dari matriks bukti, sehingga tidak disunting dengan tangan.
+Katalog ini memuat 959 kajian korpus `main6` yang PDF-nya tersedia, dari 959 kajian dalam peta. Kajian dikelompokkan menurut kode penyaringan dan diurutkan dari tahun terbaru. Katalog dihasilkan `tools/scopus/katalog_pdf.py` dari matriks bukti, sehingga tidak disunting dengan tangan.
 
 ## Rekapitulasi
 
@@ -8,12 +8,12 @@ Katalog ini memuat 958 kajian korpus `main6` yang PDF-nya tersedia, dari 958 kaj
 |---|---|---|---|
 | C1 | Metode yang menggabungkan beberapa pengamatan buah yang sama | 256 | 256 |
 | C2 | Pencacahan atau estimasi hasil dari satu pandang | 171 | 171 |
-| C3 | Pencitraan TBS kelapa sawit | 165 | 165 |
+| C3 | Pencitraan TBS kelapa sawit | 166 | 166 |
 | C4 | Atribut kelas disertai pencacahan dari citra tunggal | 44 | 44 |
 | C5 | Deteksi, lokalisasi, atau pengukuran buah dengan depth, 3D, atau modalitas non-RGB | 113 | 113 |
 | R | Tinjauan terdahulu | 122 | 122 |
 | T | Metode yang dapat dipindahkan dari luar pertanian | 87 | 87 |
-| | **Jumlah** | 958 | 958 |
+| | **Jumlah** | 959 | 959 |
 
 ## C1: Metode yang menggabungkan beberapa pengamatan buah yang sama (256)
 
@@ -452,7 +452,7 @@ Katalog ini memuat 958 kajian korpus `main6` yang PDF-nya tersedia, dari 958 kaj
 | 2013 | Yamamoto K. | Detection and counting of intact tomato fruits on tree using image analysis and machine learning methods | Conference Proceeding 5th International Conference Tae 2013 Trends in Agricultural Engineering 2013 | [PDF](pdf/yamamoto2013detection.pdf) |  |
 | 2012 | Ye X. | Fruit yield estimation through multispectral imaging | Advances in Citrus Nutrition | [PDF](pdf/ye2012fruit.pdf) | [DOI](https://doi.org/10.1007/978-94-007-4171-3_30) |
 
-## C3: Pencitraan TBS kelapa sawit (165)
+## C3: Pencitraan TBS kelapa sawit (166)
 
 | Tahun | Penulis pertama | Judul | Sumber | PDF | DOI |
 |---|---|---|---|---|---|
@@ -520,6 +520,7 @@ Katalog ini memuat 958 kajian korpus `main6` yang PDF-nya tersedia, dari 958 kaj
 | 2024 | Josdaan J. | Revolutionizing palm oil ripeness classification: Utilizing YOLOv8 for ultra-precise ripeness detection | Procedia Computer Science | [PDF](pdf/josdaan2024revolutionizing.pdf) | [DOI](https://doi.org/10.1016/j.procs.2024.10.296) |
 | 2024 | Junos M.H. | Improved hybrid feature extractor in lightweight convolutional neural network for postharvesting technology: automated oil palm fruit grading | Neural Computing and Applications | [PDF](pdf/junos2024improved.pdf) | [DOI](https://doi.org/10.1007/s00521-024-10300-4) |
 | 2024 | Kakisina S.E. | DETECTION AND SEQUENCE OF COLLECTING LOOSE OIL PALM FRUIT USING DEEP LEARNING TECHNIQUE | Iet Conference Proceedings | [PDF](pdf/kakisina2024detection.pdf) | [DOI](https://doi.org/10.1049/icp.2025.0302) |
+| 2024 | Kusumawardani R. | Integrated deep and classical machine learning for ripeness classification of oil-palm fresh fruit bunches | International Journal of Quality Engineering and Technology | [PDF](pdf/kusumawardani2024integrated.pdf) | [DOI](https://doi.org/10.1504/ijqet.2024.147902) |
 | 2024 | Naftali M.G. | Palm Oil Counter: State-of-the-Art Deep Learning Models for Detection and Counting in Plantations | IEEE Access | [PDF](pdf/naftali2024palm.pdf) | [DOI](https://doi.org/10.1109/access.2024.3419835) |
 | 2024 | Naghipour M. | YOLO-Based Oil Palm FFB Ripeness Detection | 5th International Conference on Electrical Communication and Computer Engineering Icecce 2024 | [PDF](pdf/naghipour2024yolo.pdf) | [DOI](https://doi.org/10.1109/icecce63537.2024.10823630) |
 | 2024 | Narendran R. | Loose fruit detection for autonomous loose fruit collector | Aip Conference Proceedings | [PDF](pdf/narendran2024loose.pdf) | [DOI](https://doi.org/10.1063/5.0229191) |
