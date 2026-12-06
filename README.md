@@ -2,12 +2,13 @@
 
 Repositori ini menyatukan dua jalur riset tentang tandan buah segar kelapa sawit:
 
-1. Tinjauan pustaka untuk jurnal terindeks Scopus. Naskah aktif **`main6`**,
-   *Cross-View Identity in Image-Based Fruit Counting: A Systematic Review and
-   Design Space for Class-Wise Inventories*, memetakan 959 kajian
-   (2012–2026) yang teks lengkapnya dinilai, dan mengelompokkan 253 kajian multi-pengamatan ke dalam enam
-   mekanisme asosiasi identitas (M0–M5). Korpus lama 182 ringkasan tentang YOLO,
-   RGB-D, dan deteksi tandan tetap tersedia sebagai bahan latar.
+1. Tinjauan pustaka untuk jurnal terindeks Scopus. Naskah aktif **`main8`**
+   (dengan **`main7`** sebagai pembanding), *Cross-View Identity in Image-Based
+   Fruit Counting: A Systematic Review and Design Space for Class-Wise
+   Inventories*, memetakan 959 kajian (2012–2026) yang teks lengkapnya dinilai,
+   dan mengelompokkan 256 kajian multi-pengamatan ke dalam enam mekanisme
+   asosiasi identitas (M0–M5). Korpus lama 182 ringkasan tentang YOLO, RGB-D,
+   dan deteksi tandan tetap tersedia sebagai bahan latar.
 2. Eksperimen deteksi yang menguji keputusan teknis dari tinjauan tersebut.
 
 ## Hasil yang berlaku saat ini
@@ -31,10 +32,9 @@ menjelaskan mengapa angka tersebut tidak boleh dipakai sebagai hasil final.
 | Menjalankan ulang E-021 | [Panduan reproduksi](experiments/code/REPRODUCE.md) |
 | Menemukan skrip dan bukti hasil | [Peta skrip](experiments/code/README.md) |
 | Membaca sintesis literatur | [Sintesis lintas makalah](literature/synthesis.md) |
-| Membaca naskah *review* terkini | [`main7.pdf`](manuscript/output/papers/main7.pdf), sumber [`main7-body.tex`](manuscript/source/main7-body.tex) |
+| Membaca naskah *review* terkini | [`main8.pdf`](manuscript/output/papers/main8.pdf), sumber [`main8-body.tex`](manuscript/source/main8-body.tex) (pembanding: [`main7.pdf`](manuscript/output/papers/main7.pdf)) |
 | Mengerjakan verifikasi `main6` (tugas peninjau) | [Verifikasi](literature/scopus-2026-09/verifikasi/README.md), lalu [daftar tugas](literature/scopus-2026-09/verifikasi/TUGAS.md) |
 | Memeriksa korpus dan protokol tinjauan `main6` | [Korpus Scopus 2026-09](literature/scopus-2026-09/README.md), [protokol](literature/scopus-2026-09/PROTOKOL.md), [kueri](literature/scopus-2026-09/QUERY.md), [Ringkasan per kajian](literature/scopus-2026-09/entri/) |
-| Membaca aturan gaya naskah `main6` | [`AGENTS.md`](AGENTS.md) §12 |
 | Menyusun naskah | [README naskah](manuscript/README.md) |
 
 ## Struktur
@@ -57,7 +57,7 @@ tidak masuk Git.
 ```bash
 node site/build.js --dry
 node site/build.js
-cd manuscript/source && tectonic -Z search-path=../templates/els-cas-templates main6.tex   # latexmk tidak tersedia
+cd manuscript/source && tectonic -Z search-path=../templates/els-cas-templates main8.tex   # latexmk tidak tersedia
 ```
 
 Jalankan pembuat situs setelah mengubah entri literatur lama, entri `main6`,

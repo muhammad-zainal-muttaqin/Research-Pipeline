@@ -79,4 +79,4 @@ Buka [TUGAS.md](TUGAS.md).
 | [`cek-6-cek-fakta/`](cek-6-cek-fakta/) | Lembar cek fakta, satu baris per pasangan klaim dan kajian |
 
 `.teknis/` berisi data mentah yang dibaca skrip; peninjau tidak perlu
-membukanya. Aturan kerja agen ada di `AGENTS.md` §11.
+membukanya.

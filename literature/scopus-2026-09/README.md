@@ -1,9 +1,10 @@
 # Korpus Scopus September 2026
 
-Bahan tinjauan pustaka `main6` yang ditulis ulang dari awal. Semua literatur
-dicari melalui Scopus Search API pada 28 September 2026. Semua angka di naskah
-`manuscript/source/main6*.tex` dapat dihitung ulang dari berkas di folder ini
-dengan skrip di `tools/scopus/`.
+Bahan tinjauan pustaka untuk naskah aktif `main8` dan pembandingnya `main7`
+(nama awalan berkas `main6*` dipertahankan untuk kecocokan skrip). Semua
+literatur dicari melalui Scopus Search API pada 28 September 2026. Semua angka
+di naskah dapat dihitung ulang dari berkas di folder ini dengan skrip di
+`tools/scopus/`.
 
 ## Saya ingin...
 
@@ -13,9 +14,9 @@ dengan skrip di `tools/scopus/`.
 | Membaca protokol penyaringan dan pengodean | [`PROTOKOL.md`](PROTOKOL.md) |
 | Melihat keputusan per rekaman | `topik/penyaringan/` |
 | Membuka matriks bukti (satu baris per kajian) | `topik/bukti/matriks_bukti.csv` |
-| Membaca PDF korpus | `pdf/` (1.011 berkas, semuanya sudah diperkecil gambarnya dan punya teks di `teks/`; 325 berkas yang ditambahkan 20 November 2026 sudah dinilai dari teks lengkap dan disetujui peninjau; 3 tinjauan terdahulu yang ditambahkan 21 November 2026 sudah dinilai dari teks lengkap dan disetujui peninjau; 4 kajian sawit yang ditambahkan 23 November 2026 sudah dinilai dari teks lengkap dan disetujui peninjau; 95 berkas berikutnya yang ditambahkan 23 November 2026 sudah dinilai dari teks lengkap dan disetujui peninjau; 11 berkas berikutnya yang ditambahkan 23 November 2026 sudah dinilai dari teks lengkap dan disetujui peninjau; 2 berkas berikutnya yang ditambahkan 23 November 2026 sudah dinilai dari teks lengkap dan disetujui peninjau; 5 berkas berikutnya yang ditambahkan 23 November 2026 sudah dinilai dari teks lengkap dan disetujui peninjau; 1 berkas berikutnya yang ditambahkan 23 November 2026 sudah dinilai dari teks lengkap dan disetujui peninjau; 2 berkas berikutnya yang ditambahkan 23 November 2026 sudah dinilai dari teks lengkap dan disetujui peninjau; 1 berkas berikutnya yang ditambahkan 23 November 2026 sudah dinilai dari teks lengkap dan disetujui peninjau; 2 berkas berikutnya yang ditambahkan 23 November 2026 sudah dinilai dari teks lengkap dan disetujui peninjau; 2 berkas yang ditambahkan 24 November 2026 sudah dinilai dari teks lengkap dan disetujui peninjau; 8 berkas berikutnya yang ditambahkan 24 November 2026 sudah dinilai dari teks lengkap dan disetujui peninjau; 12 berkas yang ditambahkan 27 November 2026 sudah dinilai dari teks lengkap dan disetujui peninjau; 8 berkas berikutnya yang ditambahkan 27 November 2026 sudah dinilai dari teks lengkap dan disetujui peninjau; 40 berkas yang ditambahkan 29 November 2026 sudah dinilai dari teks lengkap dan disetujui peninjau; 2 berkas berikutnya yang ditambahkan 29 November 2026 sudah dinilai dari teks lengkap dan disetujui peninjau; 1 berkas yang ditambahkan 3 Desember 2026 sudah dinilai dari teks lengkap dan disetujui peninjau); daftar menurut kode di [`KATALOG-PDF.md`](KATALOG-PDF.md) |
+| Membaca PDF korpus | `pdf/` (1.011 berkas, sudah dinilai dari teks lengkap dan punya teks di `teks/`); daftar menurut kode di [`KATALOG-PDF.md`](KATALOG-PDF.md) |
 | Mengetahui PDF yang belum ada | `unduhan/pdf_belum_ada.csv` (12 laporan per 3 Desember 2026, semuanya dari Scopus, dengan alasan gagal unduh dan status permintaan PDF ke penulis per 26 November 2026); untuk kajian inti lihat `verifikasi/cek-4-teks-lengkap/teks_lengkap.csv` (kolom `pdf_ada`) |
-| Melihat kajian metodologi tinjauan pustaka | `metodologi/`; pola tinjauan yang disarikan darinya di `AGENTS.md` §13 |
+| Melihat kajian metodologi tinjauan pustaka | `metodologi/` |
 
 ## Isi folder
 
