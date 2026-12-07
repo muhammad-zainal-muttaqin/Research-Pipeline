@@ -1,0 +1,51 @@
+﻿no,idx,key,akuisisi_manual,mekanisme,per_kelas,referensi_hitung,tingkat_metrik
+1,4,zhao2026adapting,S,M4+M5,N,anotasi,hitung;deteksi
+2,2483,kassim2012oil,T,M0,N,tidak ada,tidak ada
+3,625,aji2021automatic,V,M3,N,anotasi,hitung
+4,158,pichhika2025enhanced,V,M3,N,anotasi,hitung;identitas;deteksi
+5,3565,xie2023fruit,D,M4,N,anotasi,deteksi
+6,1264,mekhalfi2020vision,V,M4,N,panen,hitung
+7,146,wang2025phenotypic,V,M4,N,pohon,hitung;deteksi
+8,431,abeyrathna2023recognition,V,M2+M3,N,pohon,hitung;deteksi
+9,570,seo2021development,V,M3,Y,pohon,hitung;deteksi
+10,658,santos2020grape,V,M4,N,tidak ada,deteksi
+11,711,huang2019high,V,M3+M4,N,anotasi,hitung;deteksi
+12,247,yang2025hierarchical,V,M4,N,anotasi,hitung
+13,322,ashokan2024fruit,V,M2+M3,N,tidak ada,deteksi
+14,1169,zhang2022complete,D,M4,N,pohon,hitung;deteksi
+15,236,majdalawieh2025optimizing,V,M2+M3,N,tidak ada,deteksi
+16,64,feng2026greenhouse,V,M3,N,anotasi,hitung;identitas;deteksi
+17,357,pai2024maturity,V,M2+M3,Y,anotasi,hitung;identitas;deteksi
+18,440,vijayakumar2023tree,D,M1,N,panen,hitung;deteksi
+19,602,torressanchez2021grape,S,M4,N,panen,hitung
+20,131,timprae2025tomato,S,M4,N,tidak ada,deteksi
+21,920,mejiashernandez2026automated,D,M4,N,tidak ada,deteksi
+22,392,saraceni2024agrisort,V,M3,N,anotasi,identitas
+23,3324,wang2024multi,D,M4,N,tidak ada,tidak ada
+24,416,wu2023ndmfcs,V,M3,N,anotasi,hitung;identitas;deteksi
+25,152,wang2025tomato,V,M3,Y,anotasi,hitung;deteksi
+26,655,genemola2020lfuji,S,DATA,N,pohon;anotasi,tidak ada
+27,434,shiddiq2023counting,V,M3,N,anotasi,hitung;deteksi
+28,464,villacres2023apple,V,M2+M3,N,anotasi,hitung;identitas;deteksi
+29,202,akella2025deep,V,M3,N,tidak ada,deteksi
+30,533,xia2022culling,V,M2+M5,N,anotasi,hitung;identitas;deteksi
+31,338,feng2024approach,V,M2+M3,N,anotasi,hitung;identitas;deteksi
+32,534,tang2022identification,S,M4,N,pohon,hitung
+33,1236,koirala2021attempting,D,M1,N,panen,hitung
+34,381,xia2024kiwifruit,V,M3,N,anotasi,hitung;deteksi
+35,L3,apoloapolo2020deep,D,M1,N,panen;anotasi,hitung;deteksi
+36,1188,ripa2022orchard,V,M2+M3,N,panen,hitung
+37,508,egi2022drone,V,M2+M3,Y,anotasi,hitung;deteksi
+38,188,tu2025estimation,V,M3,N,anotasi,hitung;identitas;deteksi
+39,1075,denarda2024shd,D,M1,N,panen;anotasi,hitung
+40,196,jiang2025neural,S,M4,N,pohon;panen,hitung;deteksi
+41,672,genemola2020fruit,S,M4,N,pohon;anotasi,hitung;deteksi
+42,149,checola2025apple,V,M1+M3,N,pohon,hitung;deteksi
+43,50,piazolo2026enhanced,V,M2+M3,N,anotasi,hitung;identitas;deteksi
+44,521,ge2022tracking,V,M2+M3,N,tidak ada,deteksi
+45,190,okabe2025classification,V,M3,N,panen;anotasi,hitung;deteksi
+46,39,yoshida2026cross,T,M4,N,tidak ada,identitas;deteksi
+47,1361,roy2017vision,V,M4,N,anotasi,hitung
+48,3723,bellocchio2022novel,V,M3+M4,N,buah terlihat; hasil panen,hitung
+49,1405,song2014automatic,V,M4,N,pohon,hitung;deteksi
+50,1019,yang2025safe,V,M3+M4,N,pohon,tidak ada

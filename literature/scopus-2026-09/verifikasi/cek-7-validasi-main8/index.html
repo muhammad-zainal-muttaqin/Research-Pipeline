@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meja Validasi Manusia main8</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --page: #f2f3f8; --surface: #ffffff; --well: #e9ebf4; --ink: #21233c; --muted: #474a66;
+      --line: #cfd2e4; --accent: #41378c; --accent-ink: #ffffff; --accent-soft: #edebfb;
+      --ok: #17593a; --ok-bg: #e7f6ee; --ok-border: #8ec9aa;
+      --bad: #8f1d2c; --bad-bg: #fdecef; --bad-border: #dfa0aa;
+      --warn: #6e4500; --warn-bg: #fdf3dc; --focus: #5847b7;
+      --sans: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+      --serif: "Source Serif 4", Charter, Georgia, serif;
+      --mono: ui-monospace, SFMono-Regular, Consolas, monospace;
+      --r: 8px; --rs: 6px;
+    }
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --page: #18192b; --surface: #1e1f34; --well: #262842; --ink: #f4f3fc; --muted: #cfd1e8;
+      --line: #424563; --accent: #c3baff; --accent-ink: #18192b; --accent-soft: #312d54;
+      --ok: #8be0b0; --ok-bg: #1b3326; --ok-border: #387556;
+      --bad: #ffb3bd; --bad-bg: #3a1b20; --bad-border: #88404b;
+      --warn: #f7d58b; --warn-bg: #3a2d12; --focus: #cfbdff;
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    html, body { height: 100%; margin: 0; }
+    body { display: flex; flex-direction: column; background: var(--page); color: var(--ink); font: 400 15px/1.5 var(--sans); overflow: hidden; }
+    a, button, input, select, textarea { font: inherit; color: inherit; }
+    a[href], button, select, label[for], input[type="checkbox"], input[type="radio"] { cursor: pointer; }
+    button:disabled, input:disabled, select:disabled { cursor: not-allowed; opacity: .55; }
+    :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+    .skip-link { position: absolute; left: -9999px; top: 0; padding: 8px 12px; background: var(--accent); color: var(--accent-ink); z-index: 100; }
+    .skip-link:focus { left: 8px; top: 8px; }
+
+    header.topbar { flex: 0 0 auto; background: var(--surface); border-bottom: 1px solid var(--line); padding: 8px 14px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .brand-title { margin: 0; font: 700 1.05rem var(--serif); white-space: nowrap; padding-right: 8px; border-right: 1px solid var(--line); }
+    nav.sheet-tabs { display: flex; align-items: center; gap: 4px; }
+    .tab-btn { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 5px 10px; border: 1px solid transparent; border-radius: var(--rs); background: transparent; color: var(--muted); font-weight: 600; font-size: .86rem; white-space: nowrap; }
+    .tab-btn:hover { background: var(--well); color: var(--ink); }
+    .tab-btn[aria-selected="true"] { background: var(--accent-soft); color: var(--ink); border-color: var(--accent); }
+    .tab-count { font: 400 .76rem var(--mono); padding: 1px 6px; border-radius: 4px; background: var(--surface); color: var(--accent); border: 1px solid var(--line); }
+    .topbar-right { margin-left: auto; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .progress-inline { display: inline-flex; align-items: center; gap: 8px; padding: 0 4px; }
+    .progress-bar { width: 110px; height: 8px; background: var(--well); border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+    .progress-fill { height: 100%; width: 0; background: var(--accent); transition: width 150ms ease; }
+    .progress-text { font: 400 .8rem var(--mono); color: var(--muted); white-space: nowrap; }
+    .save-status { font-size: .8rem; font-weight: 600; padding: 4px 9px; border-radius: 4px; border: 1px solid var(--line); background: var(--page); color: var(--muted); white-space: nowrap; }
+    .save-status.is-ok { color: var(--ok); background: var(--ok-bg); border-color: var(--ok-border); }
+    .save-status.is-err { color: var(--bad); background: var(--bad-bg); border-color: var(--bad-border); }
+    .save-status.is-warn { color: var(--warn); background: var(--warn-bg); }
+
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 36px; padding: 6px 12px; border-radius: var(--rs); border: 1px solid var(--line); background: var(--surface); color: var(--ink); font-size: .86rem; font-weight: 600; text-decoration: none; white-space: nowrap; transition: background-color 120ms ease, border-color 120ms ease; }
+    .btn:hover:not(:disabled) { background: var(--well); border-color: var(--accent); }
+    .btn:active:not(:disabled) { transform: translateY(1px); }
+    .btn-primary, .btn-toggle[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+    .btn-primary:hover:not(:disabled), .btn-toggle[aria-pressed="true"]:hover:not(:disabled) { filter: brightness(.95); background: var(--accent); }
+    .btn-ok { border-color: var(--ok-border); background: var(--ok-bg); color: var(--ok); }
+    .btn-ok.is-active { background: var(--ok); color: #fff; border-color: var(--ok); }
+    :root[data-theme="dark"] .btn-ok.is-active { color: #0e1f16; }
+    .btn-bad { border-color: var(--bad-border); background: var(--bad-bg); color: var(--bad); }
+    .btn-bad.is-active { background: var(--bad); color: #fff; border-color: var(--bad); }
+    :root[data-theme="dark"] .btn-bad.is-active { color: #260d11; }
+
+    main.workspace { flex: 1 1 auto; min-height: 0; width: 100%; padding: 10px 12px 12px; display: grid; grid-template-columns: 300px minmax(0, 1fr) 360px; gap: 12px; }
+    .panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); min-height: 0; display: flex; flex-direction: column; overflow: hidden; }
+    .sidebar-controls { flex: 0 0 auto; padding: 10px; border-bottom: 1px solid var(--line); display: flex; flex-direction: column; gap: 8px; }
+    .field-row { display: flex; flex-direction: column; gap: 3px; }
+    .field-row label { font-size: .78rem; font-weight: 600; color: var(--muted); }
+    .input, .select, .textarea { width: 100%; min-height: 36px; padding: 6px 9px; border: 1px solid var(--line); border-radius: var(--rs); background: var(--surface); color: var(--ink); font-size: .88rem; }
+    .textarea { min-height: 78px; resize: vertical; line-height: 1.45; }
+    .filter-group { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; }
+    .filter-btn { min-height: 32px; padding: 4px 6px; border: 1px solid var(--line); border-radius: var(--rs); background: var(--page); color: var(--muted); font-size: .8rem; font-weight: 600; }
+    .filter-btn[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+
+    .item-list { list-style: none; margin: 0; padding: 6px; overflow-y: auto; flex: 1 1 auto; display: flex; flex-direction: column; gap: 3px; }
+    .item-btn { width: 100%; text-align: left; padding: 7px 8px; border: 1px solid transparent; border-radius: var(--rs); background: transparent; display: grid; grid-template-columns: 32px minmax(0, 1fr) auto; gap: 6px; align-items: start; }
+    .item-btn:hover { background: var(--well); }
+    .item-btn[aria-current="true"] { background: var(--accent-soft); border-color: var(--accent); }
+    .item-no { font: 400 .78rem var(--mono); color: var(--muted); padding-top: 2px; }
+    .item-title { font-size: .84rem; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .item-tag { font: 700 .72rem var(--mono); padding: 1px 6px; border-radius: 4px; white-space: nowrap; }
+    .tag-ok { background: var(--ok-bg); color: var(--ok); }
+    .tag-bad { background: var(--bad-bg); color: var(--bad); }
+    .tag-pending { background: var(--well); color: var(--muted); }
+
+    .pane-head { flex: 0 0 auto; padding: 10px 16px; border-bottom: 1px solid var(--line); background: var(--page); display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .pane-head h2 { margin: 0; font-size: .94rem; font-weight: 700; }
+    .reader-pos { font: 400 .84rem var(--mono); color: var(--muted); }
+    .reader-nav { display: flex; gap: 6px; }
+    .reader-body, .decision-body { flex: 1 1 auto; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; }
+    .reader-body { padding: 16px 20px; gap: 12px; }
+    .decision-body { padding: 14px 16px; gap: 12px; }
+    .article-meta { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: .88rem; color: var(--muted); }
+    .article-title { margin: 0; font: 700 clamp(1.2rem, 1.8vw, 1.6rem)/1.28 var(--serif); }
+    .article-links { display: flex; flex-wrap: wrap; gap: 8px; }
+    .abstract-box { flex: 1 1 auto; padding: 16px 20px; border-radius: var(--rs); background: var(--page); border: 1px solid var(--line); overflow-y: auto; }
+    .abstract-box h3 { margin: 0 0 8px; font-size: .78rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+    .abstract-text { margin: 0; font-size: 1.02rem; line-height: 1.68; white-space: pre-wrap; }
+
+    .pdf-viewer-wrap { flex: 1 1 auto; min-height: 420px; border-radius: var(--rs); border: 1px solid var(--line); background: var(--well); overflow: hidden; display: flex; flex-direction: column; }
+    .pdf-frame { width: 100%; height: 100%; flex: 1 1 auto; border: 0; display: block; }
+
+    .sent-list { display: flex; flex-direction: column; gap: 10px; }
+    .sent-pair { padding: 10px 14px; border-radius: var(--rs); border-left: 4px solid var(--s-bar); background: var(--s-bg); display: flex; flex-direction: column; gap: 6px; }
+    .sent-row { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 8px; align-items: baseline; }
+    .sent-lang { font: 700 .72rem var(--mono); padding: 1px 5px; border-radius: 3px; text-align: center; border: 1px solid var(--s-bar); color: var(--s-ink); background: var(--surface); }
+    .sent-en { font-size: .96rem; line-height: 1.55; color: var(--ink); }
+    .sent-id { font-size: .96rem; line-height: 1.55; font-weight: 600; color: var(--s-ink); padding-top: 4px; border-top: 1px dashed var(--line); }
+    .sent-c0 { --s-bar: #2b6cb0; --s-bg: #eef4fc; --s-ink: #1d3557; }
+    .sent-c1 { --s-bar: #1f7a63; --s-bg: #eaf7f2; --s-ink: #154d3e; }
+    .sent-c2 { --s-bar: #b76e00; --s-bg: #fdf4e3; --s-ink: #6b3f00; }
+    .sent-c3 { --s-bar: #7b3fa0; --s-bg: #f5eefc; --s-ink: #4c2266; }
+    .sent-c4 { --s-bar: #b83246; --s-bg: #fceef0; --s-ink: #7a1f2b; }
+    :root[data-theme="dark"] .sent-c0 { --s-bar: #63a4ff; --s-bg: #1b283b; --s-ink: #c6e0ff; }
+    :root[data-theme="dark"] .sent-c1 { --s-bar: #52c7a4; --s-bg: #172e28; --s-ink: #b9f3e0; }
+    :root[data-theme="dark"] .sent-c2 { --s-bar: #eab354; --s-bg: #332714; --s-ink: #fbe1ad; }
+    :root[data-theme="dark"] .sent-c3 { --s-bar: #c28ee8; --s-bg: #2a1d36; --s-ink: #ebd5fc; }
+    :root[data-theme="dark"] .sent-c4 { --s-bar: #f08090; --s-bg: #361c22; --s-ink: #ffd1d8; }
+
+    .decision-stack { display: grid; gap: 9px; }
+    .decision-stack .btn-lg { min-height: 48px; font-size: .96rem; justify-content: space-between; padding: 9px 14px; }
+    .check-group { display: flex; flex-wrap: wrap; gap: 6px; }
+    .check-chip { display: inline-flex; align-items: center; gap: 5px; min-height: 34px; padding: 4px 8px; border: 1px solid var(--line); border-radius: var(--rs); background: var(--page); font-size: .82rem; }
+    .check-chip:has(input:checked) { background: var(--accent-soft); border-color: var(--accent); color: var(--ink); font-weight: 600; }
+
+    .criteria-box { padding: 10px 12px; border: 1px solid var(--line); border-radius: var(--rs); background: var(--page); font-size: .78rem; line-height: 1.42; display: flex; flex-direction: column; gap: 7px; }
+    .criteria-box h3 { margin: 0 0 2px; font-size: .75rem; text-transform: uppercase; letter-spacing: .04em; }
+    .criteria-ok h3 { color: var(--ok); }
+    .criteria-bad h3 { color: var(--bad); }
+    .criteria-box ul { margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px; }
+
+    .shortcut-box { margin-top: auto; padding-top: 8px; border-top: 1px solid var(--line); font-size: .78rem; color: var(--muted); display: flex; flex-direction: column; gap: 5px; }
+    .shortcut-list { display: flex; flex-wrap: wrap; gap: 5px 10px; }
+    kbd { font: 400 .74rem var(--mono); padding: 1px 5px; border: 1px solid var(--line); border-radius: 4px; background: var(--well); color: var(--ink); }
+    .file-meta { font: 400 .74rem var(--mono); color: var(--muted); word-break: break-all; }
+
+    .state-box { padding: 24px 18px; text-align: center; color: var(--muted); }
+    .state-box h2 { margin: 0 0 8px; font-size: 1.05rem; color: var(--ink); }
+    .state-box pre { text-align: left; max-width: 640px; margin: 12px auto 0; padding: 10px 12px; border-radius: var(--rs); background: var(--well); overflow-x: auto; font: 400 .82rem var(--mono); color: var(--ink); }
+
+    dialog.modal { width: min(680px, calc(100vw - 24px)); border: 1px solid var(--line); border-radius: var(--r); background: var(--surface); color: var(--ink); padding: 0; box-shadow: 0 18px 40px rgb(0 0 0 / .25); }
+    dialog.modal::backdrop { background: rgb(15 16 30 / .55); }
+    .modal-body { padding: 16px 18px; display: flex; flex-direction: column; gap: 12px; }
+    .summary-table { width: 100%; border-collapse: collapse; font-size: .88rem; }
+    .summary-table th, .summary-table td { padding: 7px 9px; border-bottom: 1px solid var(--line); text-align: left; }
+    .summary-table th { color: var(--muted); font-weight: 600; }
+
+    @media (max-width: 1100px) {
+      body { overflow: auto; height: auto; min-height: 100vh; }
+      main.workspace { grid-template-columns: 1fr; min-height: auto; }
+      .panel { overflow: visible; }
+      .item-list { max-height: 280px; }
+      .btn, .tab-btn, .filter-btn { min-height: 44px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; animation: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#reader-panel">Lewati ke panel baca</a>
+  <header class="topbar">
+    <h1 class="brand-title">Validasi main8</h1>
+    <nav class="sheet-tabs" aria-label="Pilih lembar validasi" role="tablist">
+      <button type="button" class="tab-btn" role="tab" data-sheet="v1" aria-selected="true"><span>1. Sampel 300</span><span class="tab-count" id="count-v1">0/300</span></button>
+      <button type="button" class="tab-btn" role="tab" data-sheet="v2" aria-selected="false"><span>2. 47 Eksklusi FT</span><span class="tab-count" id="count-v2">0/47</span></button>
+      <button type="button" class="tab-btn" role="tab" data-sheet="v3" aria-selected="false"><span>3. 50 Kode C1</span><span class="tab-count" id="count-v3">0/50</span></button>
+    </nav>
+    <div class="topbar-right">
+      <div class="progress-inline">
+        <div class="progress-bar" aria-hidden="true"><div class="progress-fill" id="progress-fill"></div></div>
+        <span class="progress-text" id="progress-text">0/300 (0%)</span>
+      </div>
+      <span class="save-status" id="save-status" role="status" aria-live="polite">Siap</span>
+      <button type="button" class="btn btn-toggle" id="btn-translate" aria-pressed="false" title="Terjemahan per kalimat (pintasan: T)">Show Translate</button>
+      <button type="button" class="btn" id="btn-summary">Kappa</button>
+      <a class="btn" id="btn-export" href="/api/sheet/v1/export">CSV</a>
+      <button type="button" class="btn" id="btn-theme" aria-pressed="false">Gelap</button>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <aside class="panel" aria-label="Daftar item penilaian">
+      <div class="sidebar-controls">
+        <div class="field-row" id="reviewer-wrap">
+          <label for="reviewer-select">Penilai aktif (Lembar 1)</label>
+          <select id="reviewer-select" class="select">
+            <option value="keputusan_penulis_1">Penulis 1 (M. Zainal Muttaqin)</option>
+            <option value="keputusan_penulis_2">Penulis 2 (Fatma Indriani)</option>
+          </select>
+        </div>
+        <div class="field-row">
+          <label for="search-input">Cari judul, penulis, atau nomor</label>
+          <input id="search-input" class="input" type="search" placeholder="Ketik kata kunci...">
+        </div>
+        <div class="filter-group" role="group" aria-label="Filter status penilaian">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Semua</button>
+          <button type="button" class="filter-btn" data-filter="pending" aria-pressed="false">Belum</button>
+          <button type="button" class="filter-btn" data-filter="done" aria-pressed="false">Sudah</button>
+        </div>
+      </div>
+      <ul class="item-list" id="item-list" aria-label="Daftar rekaman"></ul>
+    </aside>
+
+    <section class="panel" id="reader-panel" aria-live="polite">
+      <div class="pane-head">
+        <span class="reader-pos" id="reader-pos">Memuat...</span>
+        <div class="reader-nav">
+          <button type="button" class="btn" id="btn-prev" disabled>Sebelumnya</button>
+          <button type="button" class="btn" id="btn-next" disabled>Berikutnya</button>
+        </div>
+      </div>
+      <div class="reader-body" id="reader-body"><div class="state-box"><h2>Memuat lembar kerja...</h2><p>Membaca berkas CSV dari server lokal.</p></div></div>
+    </section>
+
+    <aside class="panel" id="decision-panel" aria-label="Panel keputusan">
+      <div class="pane-head"><h2 id="decision-title">Keputusan</h2></div>
+      <div class="decision-body" id="decision-body"><div class="state-box"><p>Menunggu data...</p></div></div>
+    </aside>
+  </main>
+
+  <dialog class="modal" id="summary-modal" aria-labelledby="summary-title">
+    <div class="pane-head"><h2 id="summary-title">Ringkasan Progres &amp; Kesepakatan (Kappa)</h2><button type="button" class="btn" id="btn-close-modal">Tutup</button></div>
+    <div class="modal-body" id="summary-body"><p>Menghitung ringkasan...</p></div>
+  </dialog>
+
+  <script>
+    (() => {
+      'use strict';
+      const $ = (id) => document.getElementById(id);
+      const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+      const V3_REQ = ['akuisisi', 'mekanisme', 'per_kelas', 'referensi_hitung', 'tingkat_metrik'];
+      const st = { sheetId: 'v1', revCol: 'keputusan_penulis_1', filter: 'all', q: '', rows: [], byNo: new Map(), filename: '', activeNo: null, showTr: false, tr: {}, pdfCache: new Map(), listBtns: new Map() };
+      const tabs = [...document.querySelectorAll('.tab-btn')];
+      const filters = [...document.querySelectorAll('.filter-btn')];
+      const setSave = (txt, tone) => { $('save-status').textContent = txt; $('save-status').className = 'save-status' + (tone ? ' is-' + tone : ''); };
+
+      const isDone = (r) => st.sheetId === 'v1' ? !!(r[st.revCol] || '').trim()
+        : st.sheetId === 'v2' ? !!(r.setuju_eksklusi_penulis_2 || '').trim()
+        : V3_REQ.every((c) => !!(r[c] || '').trim());
+
+      const badgeOf = (r) => {
+        if (st.sheetId === 'v1') {
+          const v = (r[st.revCol] || '').trim().toLowerCase();
+          return v === 'eligible' ? ['Eligible', 'tag-ok'] : v === 'ineligible' ? ['Ineligible', 'tag-bad'] : ['Belum', 'tag-pending'];
+        }
+        if (st.sheetId === 'v2') {
+          const v = (r.setuju_eksklusi_penulis_2 || '').trim().toUpperCase();
+          return v === 'Y' ? ['Setuju', 'tag-ok'] : v === 'T' ? ['Tolak', 'tag-bad'] : ['Belum', 'tag-pending'];
+        }
+        return isDone(r) ? ['Lengkap', 'tag-ok'] : ['Belum', 'tag-pending'];
+      };
+
+      const filteredRows = () => {
+        const q = st.q.trim().toLowerCase();
+        return st.rows.filter((r) => {
+          const d = isDone(r);
+          if ((st.filter === 'pending' && d) || (st.filter === 'done' && !d)) return false;
+          return !q || [r.no, r.year, r.first_author, r.title, r.key, r.doi].join(' ').toLowerCase().includes(q);
+        });
+      };
+
+      const updateProgress = () => {
+        const tot = st.rows.length, done = st.rows.filter(isDone).length, pct = tot ? Math.round(100 * done / tot) : 0;
+        $('progress-fill').style.width = pct + '%';
+        $('progress-text').textContent = `${done}/${tot} (${pct}%)`;
+        const c = $('count-' + st.sheetId);
+        if (c) c.textContent = `${done}/${tot}`;
+      };
+
+      const renderSidebar = () => {
+        const list = $('item-list'), rows = filteredRows();
+        list.innerHTML = '';
+        st.listBtns.clear();
+        if (!rows.length) { list.innerHTML = '<li class="state-box"><p>Tidak ada item yang cocok.</p></li>'; return; }
+        const frag = document.createDocumentFragment();
+        for (const r of rows) {
+          const li = document.createElement('li'), btn = document.createElement('button');
+          btn.type = 'button'; btn.className = 'item-btn'; btn.dataset.no = r.no;
+          if (String(r.no) === String(st.activeNo)) btn.setAttribute('aria-current', 'true');
+          const [txt, cls] = badgeOf(r);
+          btn.innerHTML = `<span class="item-no">#${esc(r.no)}</span><span class="item-title">${esc(r.title || '(Tanpa judul)')}</span><span class="item-tag ${cls}">${txt}</span>`;
+          btn.addEventListener('click', () => selectItem(r.no));
+          st.listBtns.set(String(r.no), btn);
+          li.appendChild(btn); frag.appendChild(li);
+        }
+        list.appendChild(frag);
+      };
+
+      // O(1) DOM patch for a single item instead of rebuilding 300 nodes
+      const patchSidebarRow = (no) => {
+        if (st.filter !== 'all') { renderSidebar(); return; }
+        const btn = st.listBtns.get(String(no)), r = st.byNo.get(String(no));
+        if (!btn || !r) return;
+        const [txt, cls] = badgeOf(r), tag = btn.querySelector('.item-tag');
+        if (tag) { tag.textContent = txt; tag.className = 'item-tag ' + cls; }
+      };
+
+      const selectItem = (no) => {
+        const prev = st.listBtns.get(String(st.activeNo));
+        if (prev) prev.removeAttribute('aria-current');
+        st.activeNo = no;
+        const cur = st.listBtns.get(String(no));
+        if (cur) { cur.setAttribute('aria-current', 'true'); cur.scrollIntoView({ block: 'nearest' }); }
+        renderActive();
+      };
+
+      const move = (delta) => {
+        const rows = filteredRows();
+        if (!rows.length) return;
+        const idx = rows.findIndex((r) => String(r.no) === String(st.activeNo));
+        const next = rows[idx === -1 ? 0 : Math.max(0, Math.min(rows.length - 1, idx + delta))];
+        selectItem(next.no);
+      };
+
+      async function saveRow(no, updates, advance) {
+        const r = st.byNo.get(String(no));
+        if (!r) return;
+        Object.assign(r, updates);
+        updateProgress();
+        patchSidebarRow(no);
+        setSave('Menyimpan...', 'warn');
+        try {
+          const res = await fetch(`/api/sheet/${st.sheetId}/row`, {
+            method: 'POST', headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ no, updates }),
+          });
+          if (!res.ok) throw new Error((await res.json().catch(() => ({}))).error || 'HTTP ' + res.status);
+          const t = new Date().toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+          setSave(`Tersimpan (${t})`, 'ok');
+          advance ? move(1) : renderDecision(r);
+        } catch (err) { setSave('Gagal: ' + err.message, 'err'); }
+      }
+
+      async function loadInlinePdf(pdfKey) {
+        const wrap = $('pdf-viewer-wrap');
+        if (!wrap) return;
+        let url = st.pdfCache.get(pdfKey);
+        if (!url) {
+          try {
+            const res = await fetch('/api/pdf-stream/' + encodeURIComponent(pdfKey));
+            if (!res.ok) throw new Error('HTTP ' + res.status);
+            url = URL.createObjectURL(new Blob([await res.arrayBuffer()], { type: 'application/pdf' }));
+            if (st.pdfCache.size >= 6) {
+              const oldest = st.pdfCache.keys().next().value;
+              URL.revokeObjectURL(st.pdfCache.get(oldest));
+              st.pdfCache.delete(oldest);
+            }
+            st.pdfCache.set(pdfKey, url);
+          } catch (err) {
+            const w = $('pdf-viewer-wrap');
+            if (w) w.innerHTML = `<div class="state-box"><p>Gagal memuat PDF inline (${esc(err.message)}). Gunakan tombol Buka PDF di Tab Baru.</p></div>`;
+            return;
+          }
+        }
+        const cur = $('pdf-viewer-wrap');
+        if (cur && String(st.byNo.get(String(st.activeNo))?.key) === pdfKey) {
+          cur.innerHTML = `<iframe class="pdf-frame" src="${url}#view=FitH" title="Pratinjau PDF ${esc(pdfKey)}" width="100%" height="100%"></iframe>`;
+        }
+      }
+
+      function renderActive() {
+        const rows = filteredRows();
+        let r = rows.find((x) => String(x.no) === String(st.activeNo));
+        if (!r && rows.length) { r = rows[0]; st.activeNo = r.no; renderSidebar(); }
+        if (!r) {
+          $('reader-pos').textContent = '0 item'; $('btn-prev').disabled = $('btn-next').disabled = true;
+          $('reader-body').innerHTML = '<div class="state-box"><h2>Tidak ada item pada filter ini</h2><p>Ubah filter ke "Semua" atau kosongkan kotak pencarian.</p></div>';
+          $('decision-body').innerHTML = '<div class="state-box"><p>Pilih item untuk mulai menilai.</p></div>';
+          return;
+        }
+        const idx = rows.findIndex((x) => String(x.no) === String(r.no));
+        $('reader-pos').textContent = `Item #${r.no} (urutan ${idx + 1} dari ${rows.length})`;
+        $('btn-prev').disabled = idx <= 0; $('btn-next').disabled = idx >= rows.length - 1;
+        const doi = (r.doi || '').trim(), key = (r.key || '').trim();
+        const hasPdf = r.pdf_lokal && !r.pdf_lokal.includes('tidak ada') && key;
+
+        let body = '';
+        if (st.sheetId === 'v1') {
+          const pairs = st.tr[String(r.no)];
+          if (st.showTr && Array.isArray(pairs) && pairs.length) {
+            body = `<div class="abstract-box"><h3>Abstrak (Per Kalimat: EN &amp; ID)</h3><div class="sent-list">${
+              pairs.map((p, i) => `<div class="sent-pair sent-c${i % 5}"><div class="sent-row"><span class="sent-lang">EN</span><span class="sent-en">${esc(p.en)}</span></div><div class="sent-row"><span class="sent-lang">ID</span><span class="sent-id">${esc(p.id)}</span></div></div>`).join('')
+            }</div></div>`;
+          } else {
+            const note = st.showTr ? '<p class="file-meta" style="margin-top:8px;">Terjemahan untuk item ini belum dimuat.</p>' : '';
+            body = `<div class="abstract-box"><h3>Abstrak</h3><p class="abstract-text">${esc(r.abstract || '[Tidak ada abstrak]')}</p>${note}</div>`;
+          }
+        } else if (st.sheetId === 'v2') {
+          body = `<div class="abstract-box"><h3>Alasan Eksklusi Teks Lengkap (Usulan Awal)</h3><p class="abstract-text"><strong>${esc(r.alasan_eksklusi_awal || '-')}</strong></p></div>`;
+        } else {
+          body = hasPdf
+            ? '<div class="pdf-viewer-wrap" id="pdf-viewer-wrap"><div class="state-box"><p>Memuat pratinjau PDF...</p></div></div>'
+            : '<div class="abstract-box"><h3>PDF Tidak Tersedia</h3><p class="abstract-text">Gunakan tombol Buka DOI di atas untuk melihat artikel.</p></div>';
+        }
+
+        $('reader-body').innerHTML = `
+          <div class="article-meta">
+            <span><strong>Tahun:</strong> ${esc(r.year || '-')}</span>
+            <span><strong>Penulis:</strong> ${esc(r.first_author || '-')}</span>
+            ${r.source ? `<span><strong>Sumber:</strong> ${esc(r.source)}</span>` : ''}
+            ${key ? `<span><strong>Kunci:</strong> <code>${esc(key)}</code></span>` : ''}
+          </div>
+          <h2 class="article-title">${esc(r.title || '(Tanpa judul)')}</h2>
+          <div class="article-links">
+            ${doi ? `<a class="btn" href="https://doi.org/${encodeURIComponent(doi)}" target="_blank" rel="noopener">Buka DOI: ${esc(doi)}</a>` : ''}
+            ${hasPdf ? `<a class="btn btn-primary" href="/pdf/${encodeURIComponent(key + '.pdf')}" target="_blank" rel="noopener">Buka PDF di Tab Baru</a>` : ''}
+          </div>${body}`;
+        renderDecision(r);
+        if (st.sheetId === 'v3' && hasPdf) loadInlinePdf(key);
+      }
+
+      function renderDecision(r) {
+        const box = $('decision-body');
+        if (st.sheetId === 'v1') {
+          const v = (r[st.revCol] || '').trim().toLowerCase();
+          $('decision-title').textContent = `Keputusan (${st.revCol === 'keputusan_penulis_1' ? 'Penulis 1' : 'Penulis 2'})`;
+          box.innerHTML = `
+            <div class="decision-stack">
+              <button type="button" class="btn btn-lg btn-ok ${v === 'eligible' ? 'is-active' : ''}" data-v1="eligible"><span>Eligible (Lolos)</span><kbd>E</kbd></button>
+              <button type="button" class="btn btn-lg btn-bad ${v === 'ineligible' ? 'is-active' : ''}" data-v1="ineligible"><span>Ineligible (Keluarkan)</span><kbd>X</kbd></button>
+              <button type="button" class="btn" data-v1="">Kosongkan Pilihan</button>
+            </div>
+            <div class="field-row"><label for="catatan-input">Catatan (auto-save)</label><textarea id="catatan-input" class="textarea" placeholder="Alasan singkat jika ragu...">${esc(r.catatan)}</textarea></div>
+            <div class="criteria-box" aria-label="Panduan kriteria inklusi dan eksklusi">
+              <div class="criteria-ok"><h3>Eligible (E): Lolos</h3><ul>
+                <li>Citra <strong>buah di tanaman</strong>: hitung, taksir hasil, deteksi + atribut kelas (kematangan/ukuran), lokalisasi, atau ukuran.</li>
+                <li><strong>Tinjauan (review)</strong> topik di atas, atau <strong>metode</strong> pelacakan/asosiasi lintas pandang (termasuk luar pertanian).</li>
+                <li><strong>Sawit:</strong> <em>grading</em> tandan di pabrik &amp; deteksi brondolan (<em>loose fruit</em>) juga lolos.</li>
+              </ul></div>
+              <div class="criteria-bad"><h3>Ineligible (X): Keluarkan</h3><ul>
+                <li>Bukan buah di tanaman (daun, bunga, penyakit, hama, satwa, lahan).</li>
+                <li>Pascapanen / lab saja (selain <em>grading</em> sawit).</li>
+                <li>Model <em>yield</em> tanpa deteksi buah (satelit/cuaca), hanya robotik/lengan petik, deteksi biasa tanpa hitung/kelas, sensor non-citra, atau non-Inggris.</li>
+              </ul></div>
+            </div>
+            <div class="shortcut-box"><div class="shortcut-list"><span><kbd>E</kbd> Eligible</span><span><kbd>X</kbd> Ineligible</span><span><kbd>T</kbd> Translate</span><span><kbd>J</kbd>/<kbd>K</kbd> Navigasi</span></div><div class="file-meta">CSV: ${esc(st.filename)}</div></div>`;
+          box.querySelectorAll('[data-v1]').forEach((b) => b.addEventListener('click', () => saveRow(r.no, { [st.revCol]: b.dataset.v1 }, !!b.dataset.v1)));
+        } else if (st.sheetId === 'v2') {
+          const v = (r.setuju_eksklusi_penulis_2 || '').trim().toUpperCase(), u = (r.usulan_kelompok_jika_tidak_setuju || '').trim();
+          $('decision-title').textContent = 'Pemeriksaan Penulis 2';
+          const grp = [['', '(Kosong)'], ['C1', 'C1: Multi-pengamatan'], ['C2', 'C2: Hitung 1 pandang'], ['C3', 'C3: Sawit'], ['C4', 'C4: Kelas 1 foto'], ['C5', 'C5: Depth / 3D'], ['R', 'R: Tinjauan'], ['M', 'M: Metode luar']];
+          box.innerHTML = `
+            <div class="decision-stack">
+              <button type="button" class="btn btn-lg btn-ok ${v === 'Y' ? 'is-active' : ''}" data-v2="Y"><span>Setuju Dikeluarkan (Y)</span><kbd>Y</kbd></button>
+              <button type="button" class="btn btn-lg btn-bad ${v === 'T' ? 'is-active' : ''}" data-v2="T"><span>Tidak Setuju (T)</span><kbd>T</kbd></button>
+              <button type="button" class="btn" data-v2="">Kosongkan Pilihan</button>
+            </div>
+            <div class="field-row"><label for="v2-group">Usulan kelompok (jika T)</label><select id="v2-group" class="select">${grp.map(([k, l]) => `<option value="${k}" ${u === k ? 'selected' : ''}>${l}</option>`).join('')}</select></div>
+            <div class="field-row"><label for="catatan-input">Catatan (auto-save)</label><textarea id="catatan-input" class="textarea" placeholder="Alasan singkat...">${esc(r.catatan)}</textarea></div>
+            <div class="shortcut-box"><div class="shortcut-list"><span><kbd>Y</kbd> Setuju</span><span><kbd>T</kbd> Tidak Setuju</span><span><kbd>J</kbd>/<kbd>K</kbd> Navigasi</span></div><div class="file-meta">CSV: ${esc(st.filename)}</div></div>`;
+          box.querySelectorAll('[data-v2]').forEach((b) => b.addEventListener('click', () => saveRow(r.no, { setuju_eksklusi_penulis_2: b.dataset.v2 }, b.dataset.v2 === 'Y')));
+          $('v2-group').addEventListener('change', (e) => saveRow(r.no, { usulan_kelompok_jika_tidak_setuju: e.target.value }, false));
+        } else {
+          const mk = new Set((r.mekanisme || '').split('+').map((s) => s.trim()).filter(Boolean));
+          const mt = new Set((r.tingkat_metrik || '').split(';').map((s) => s.trim()).filter(Boolean));
+          const sel = (id, lbl, cur, opts) => `<div class="field-row"><label for="${id}">${lbl}</label><select id="${id}" class="select"><option value="">-- Pilih --</option>${opts.map(([k, l]) => `<option value="${k}" ${cur === k ? 'selected' : ''}>${l}</option>`).join('')}</select></div>`;
+          $('decision-title').textContent = 'Kode Mandiri (5 Variabel)';
+          box.innerHTML =
+            sel('v3-ak', '1. Akuisisi', r.akuisisi, [['V', 'V: Video'], ['S', 'S: 3D scan'], ['D', 'D: Discrete views'], ['T', 'T: Revisits']]) +
+            sel('v3-pk', '2. Hasil per kelas?', r.per_kelas, [['Y', 'Y: Ya'], ['N', 'N: Tidak']]) +
+            sel('v3-rf', '3. Reference count', r.referensi_hitung, [['Field count', 'Field count'], ['Annotation', 'Annotation'], ['Both', 'Both'], ['None', 'None'], ['Not stated', 'Not stated']]) +
+            `<div class="field-row"><label>4. Mekanisme (multi-pilih)</label><div class="check-group" id="v3-mk">${[['M0','M0 Tanpa'],['M1','M1 Statistik'],['M2','M2 Penampilan'],['M3','M3 Pelacakan'],['M4','M4 Geometri/3D'],['M5','M5 Learned'],['DATA','DATA']].map(([k,l]) => `<label class="check-chip"><input type="checkbox" value="${k}" ${mk.has(k)?'checked':''}><span>${l}</span></label>`).join('')}</div></div>` +
+            `<div class="field-row"><label>5. Tingkat metrik (multi-pilih)</label><div class="check-group" id="v3-mt">${[['hitung','Hitung'],['identitas','Identitas'],['deteksi','Deteksi'],['tanpa','Tanpa']].map(([k,l]) => `<label class="check-chip"><input type="checkbox" value="${k}" ${mt.has(k)?'checked':''}><span>${l}</span></label>`).join('')}</div></div>` +
+            `<div class="field-row"><label for="catatan-input">Catatan (auto-save)</label><textarea id="catatan-input" class="textarea" placeholder="Halaman bukti...">${esc(r.catatan)}</textarea></div>` +
+            `<div class="shortcut-box"><div class="file-meta">CSV: ${esc(st.filename)}</div></div>`;
+          const saveV3 = () => saveRow(r.no, {
+            akuisisi: $('v3-ak').value, per_kelas: $('v3-pk').value, referensi_hitung: $('v3-rf').value,
+            mekanisme: [...box.querySelectorAll('#v3-mk input:checked')].map((i) => i.value).join('+'),
+            tingkat_metrik: [...box.querySelectorAll('#v3-mt input:checked')].map((i) => i.value).join(';'),
+          }, false);
+          ['v3-ak', 'v3-pk', 'v3-rf'].forEach((id) => $(id).addEventListener('change', saveV3));
+          box.querySelectorAll('#v3-mk input, #v3-mt input').forEach((i) => i.addEventListener('change', saveV3));
+        }
+        const noteEl = $('catatan-input');
+        let tm = null;
+        if (noteEl) noteEl.addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(() => saveRow(r.no, { catatan: noteEl.value }, false), 450); });
+      }
+
+      async function loadSheet(sid) {
+        st.sheetId = sid; st.activeNo = null;
+        tabs.forEach((t) => t.setAttribute('aria-selected', String(t.dataset.sheet === sid)));
+        $('reviewer-wrap').hidden = sid !== 'v1';
+        $('btn-export').href = `/api/sheet/${sid}/export`;
+        if (location.protocol === 'file:') {
+          $('reader-body').innerHTML = '<div class="state-box"><h2>Jalankan server lokal terlebih dahulu</h2><pre>python -X utf8 literature/scopus-2026-09/verifikasi/cek-7-validasi-main8/server.py</pre><p>Buka <strong>http://127.0.0.1:8765</strong> setelah server aktif.</p></div>';
+          setSave('Perlu server', 'err'); return;
+        }
+        try {
+          const d = await (await fetch(`/api/sheet/${sid}`)).json();
+          st.rows = d.rows || []; st.filename = d.filename || '';
+          st.byNo = new Map(st.rows.map((r) => [String(r.no), r]));
+          const first = st.rows.find((r) => !isDone(r)) || st.rows[0];
+          st.activeNo = first ? first.no : null;
+          updateProgress(); renderSidebar(); renderActive();
+          setSave('Terhubung', 'ok');
+          fetch('/api/sheets').then((r) => r.json()).then((x) => x.sheets.forEach((s) => {
+            const n = $('count-' + s.id);
+            if (n) n.textContent = `${s.id === 'v1' && st.revCol === 'keputusan_penulis_2' ? s.done_p2 : s.done}/${s.total}`;
+          })).catch(() => {});
+        } catch (err) {
+          $('reader-body').innerHTML = `<div class="state-box"><h2>Gagal memuat lembar kerja</h2><p>${esc(err.message)}. Pastikan <code>server.py</code> sedang berjalan.</p></div>`;
+          setSave('Terputus', 'err');
+        }
+      }
+
+      const loadTr = () => fetch('/api/translations').then((r) => r.ok ? r.json() : null).then((d) => { if (d) { st.tr = d.translations || {}; if (st.showTr) renderActive(); } }).catch(() => {});
+      const toggleTr = () => {
+        st.showTr = !st.showTr;
+        $('btn-translate').setAttribute('aria-pressed', String(st.showTr));
+        $('btn-translate').textContent = st.showTr ? 'Hide Translate' : 'Show Translate';
+        if (st.showTr && !Object.keys(st.tr).length) loadTr();
+        renderActive();
+      };
+
+      const applyTheme = (th) => {
+        document.documentElement.dataset.theme = th; localStorage.setItem('validasi-theme', th);
+        $('btn-theme').setAttribute('aria-pressed', String(th === 'dark'));
+        $('btn-theme').textContent = th === 'dark' ? 'Terang' : 'Gelap';
+      };
+      applyTheme(localStorage.getItem('validasi-theme') || 'light');
+
+      $('btn-theme').addEventListener('click', () => applyTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'));
+      $('btn-translate').addEventListener('click', toggleTr);
+      $('btn-prev').addEventListener('click', () => move(-1));
+      $('btn-next').addEventListener('click', () => move(1));
+      tabs.forEach((b) => b.addEventListener('click', () => loadSheet(b.dataset.sheet)));
+      filters.forEach((b) => b.addEventListener('click', () => {
+        st.filter = b.dataset.filter;
+        filters.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+        renderSidebar(); renderActive();
+      }));
+      $('search-input').addEventListener('input', (e) => { st.q = e.target.value; renderSidebar(); renderActive(); });
+      $('reviewer-select').addEventListener('change', (e) => { st.revCol = e.target.value; updateProgress(); renderSidebar(); renderActive(); });
+      $('btn-close-modal').addEventListener('click', () => $('summary-modal').close());
+      $('btn-summary').addEventListener('click', async () => {
+        $('summary-body').innerHTML = '<p>Menghitung progres dan Cohen\'s kappa...</p>';
+        $('summary-modal').showModal();
+        try {
+          const s = await (await fetch('/api/summary')).json();
+          const fmtK = (k) => !k || !k.n ? 'Belum ada data berpasangan'
+            : `${k.agreement_pct}% (kappa = ${k.kappa === null ? 'tak terdefinisi (semua kelas sama)' : k.kappa}, n = ${k.n})`;
+          $('summary-body').innerHTML = `
+            <p><strong>Lembar 1 (Sampel 300 Judul + Abstrak):</strong></p>
+            <table class="summary-table"><thead><tr><th>Perbandingan</th><th>Kesepakatan &amp; Kappa Biner</th></tr></thead><tbody>
+              <tr><td>Penulis 1 vs Penulis 2</td><td>${fmtK(s.v1_kappa.human_human)}</td></tr>
+              <tr><td>Penulis 1 vs Model</td><td>${fmtK(s.v1_kappa.p1_vs_model)}</td></tr>
+              <tr><td>Penulis 2 vs Model</td><td>${fmtK(s.v1_kappa.p2_vs_model)}</td></tr>
+            </tbody></table>
+            <p><strong>Lembar 2 (47 Eksklusi FT):</strong> Setuju: ${s.v2_stats.setuju}, Tidak setuju: ${s.v2_stats.tidak_setuju}, Total: ${s.v2_stats.total}</p>
+            <p><strong>Lembar 3 (50 Kode Mandiri C1 vs Kunci Awal):</strong></p>
+            <table class="summary-table"><thead><tr><th>Variabel</th><th>Dinilai</th><th>Kecocokan</th></tr></thead><tbody>
+              ${Object.entries(s.v3_agreement).map(([c, v]) => `<tr><td>${esc(c)}</td><td>${v.n}</td><td>${v.n ? v.pct + '% (' + v.match + '/' + v.n + ')' : '-'}</td></tr>`).join('')}
+            </tbody></table>`;
+        } catch (err) { $('summary-body').innerHTML = `<p>Gagal memuat ringkasan: ${esc(err.message)}</p>`; }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        const tag = e.target?.tagName?.toUpperCase() || '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || $('summary-modal').open) return;
+        const k = e.key.toLowerCase();
+        if (k === 'j' || e.key === 'ArrowRight') { e.preventDefault(); move(1); }
+        else if (k === 'k' || e.key === 'ArrowLeft') { e.preventDefault(); move(-1); }
+        else if (st.sheetId === 'v1' && st.activeNo) {
+          if (k === 'e') { e.preventDefault(); saveRow(st.activeNo, { [st.revCol]: 'eligible' }, true); }
+          if (k === 'x') { e.preventDefault(); saveRow(st.activeNo, { [st.revCol]: 'ineligible' }, true); }
+          if (k === 't') { e.preventDefault(); toggleTr(); }
+        } else if (st.sheetId === 'v2' && st.activeNo) {
+          if (k === 'y') { e.preventDefault(); saveRow(st.activeNo, { setuju_eksklusi_penulis_2: 'Y' }, true); }
+          if (k === 't') { e.preventDefault(); saveRow(st.activeNo, { setuju_eksklusi_penulis_2: 'T' }, false); }
+        }
+      });
+
+      loadTr();
+      loadSheet('v1');
+    })();
+  </script>
+</body>
+</html>
